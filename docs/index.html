@@ -605,7 +605,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
   </header>
@@ -624,7 +624,7 @@
               BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip" download data-i="hero.cta_dl">Descargar para Windows · v1.0.0</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.0.0</a>
               <a class="btn" href="#install" data-i="hero.cta_guide">Guía de Instalación y SHA-256</a>
             </div>
             <div class="meta-strip">
@@ -936,31 +936,31 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             <div class="install-list">
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
-                <h4 data-i="in1.t">Descarga el paquete verificado</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-v1.0.0-Windows.zip</code> desde la sección de Releases y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
+                <h4 data-i="in1.t">Descarga el instalador oficial (.exe)</h4>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.0.0.exe</code> (137,8 MB) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
-                <h4 data-i="in2.t">Extrae en una carpeta local</h4>
-                <p data-i="in2.p">Descomprime el archivo en una ruta limpia (por ejemplo <code>C:\BibleCinemaOS-Studio\</code>) donde el programa guardará tus proyectos, Biblia y vídeos.</p>
+                <h4 data-i="in2.t">Elige idioma y acepta los Términos de Uso</h4>
+                <p data-i="in2.p">El asistente de instalación está disponible en <strong>Español, English y Português (Brasil)</strong>, muestra los Términos de Uso (EULA) e instala sin requerir contraseña de administrador.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 03</div>
-                <h4 data-i="in3.t">Ejecuta BibleCinemaOS.exe</h4>
-                <p data-i="in3.p">Haz doble clic en <code>BibleCinemaOS.exe</code>. El estudio abrirá en ventana nativa en español de España (puedes cambiar a EN o PT en la barra lateral).</p>
+                <h4 data-i="in3.t">Accesos directos y FFmpeg automático</h4>
+                <p data-i="in3.p">El asistente crea el acceso directo en el Escritorio y el Menú Inicio, registra el desinstalador de Windows y ofrece instalar <code>FFmpeg</code> automáticamente mediante <code>winget</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 04</div>
-                <h4 data-i="in4.t">FFmpeg, Claves y MCP</h4>
-                <p data-i="in4.p">Para renderizar MP4, instala FFmpeg (<code>winget install Gyan.FFmpeg</code> o copia <code>ffmpeg.exe</code> en <code>bin/</code>). Configura tus claves en <strong>Configuración → Claves API (.env)</strong> o vincula MCP en <strong>IAs y MCP</strong>.</p>
+                <h4 data-i="in4.t">Abre el Estudio y vincula tus IAs</h4>
+                <p data-i="in4.p">Al terminar, el programa se abre listo para usar en Modo Gratuito ($0), o configura tus claves en <strong>Configuración → Claves API (.env)</strong> y vincula MCP en <strong>IAs y MCP</strong>.</p>
               </div>
             </div>
 
             <div class="panel" style="margin-bottom:24px;">
               <h3 data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
-              <pre class="code-block">Get-FileHash .\BibleCinemaOS-Studio-v1.0.0-Windows.zip -Algorithm SHA256
+              <pre class="code-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.0.0.exe -Algorithm SHA256
 # Esperado v1.0.0:
-# ec389174837245fa0a9e604a2d64eaf3199cb1ae5192bcf36cb7c4ab9db9b5a9</pre>
+# f4191e91bf91c0aeab36be5b288f419a2285ede700af211ca6f53d66935af688</pre>
             </div>
 
             <details>
@@ -981,7 +981,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             </details>
 
             <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip" download data-i="foot.dl">Descargar BibleCinemaOS Studio Pro v1.0.0</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.0.0)</a>
               <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="foot.repo">Repositorio de Documentación y Releases</a>
             </div>
           </div>

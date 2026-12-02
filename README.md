@@ -3,7 +3,7 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa Windows (`.exe` · v1.0.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip
+- **Descarga directa del Instalador Windows (`.exe` · v1.0.0 · 137,8 MB):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe
 - **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.0.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
@@ -62,15 +62,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente **[`BibleCinemaOS-Studio-v1.0.0-Windows.zip`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip)** (194,7 MB).
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.0.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe)** (137,8 MB).
 2. *(Opcional)* Verifica el hash en PowerShell:
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-v1.0.0-Windows.zip -Algorithm SHA256
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.0.0.exe -Algorithm SHA256
    # Esperado v1.0.0:
-   # ec389174837245fa0a9e604a2d64eaf3199cb1ae5192bcf36cb7c4ab9db9b5a9
+   # f4191e91bf91c0aeab36be5b288f419a2285ede700af211ca6f53d66935af688
    ```
-3. Descomprime en una carpeta local (ej.: `C:\BibleCinemaOS-Studio\`) y ejecuta **`BibleCinemaOS.exe`**.
-4. Para renderizar MP4, asegúrate de contar con FFmpeg (`winget install Gyan.FFmpeg` o coloca `ffmpeg.exe` en `bin/` junto al ejecutable).
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.0.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente).
 
 ---
 
