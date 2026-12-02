@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BibleCinemaOS Studio Pro — Estudio Autónomo de Cine Bíblico con IA y MCP</title>
+  <meta name="description" content="Estudio desktop profesional para producir series de cine bíblico en 16:9 y 9:16. Manual, automático o dirigido por Claude, Gemini y ChatGPT vía MCP." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <style>
+    :root {
+      --bg: #080a0f;
+      --bg-2: #0f121b;
+      --surface: #141824;
+      --surface-2: #1b2030;
+      --border: rgba(255, 255, 255, 0.085);
+      --gold: #e5b254;
+      --gold-2: #f6d58b;
+      --gold-soft: rgba(229, 178, 84, 0.14);
+      --gold-border: rgba(229, 178, 84, 0.36);
+      --crimson: #a62b3a;
+      --emerald: #2fd18e;
+      --text: #f3f5fb;
+      --text-2: #b9c1d4;
+      --muted: #848da3;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(960px 460px at 50% -10%, rgba(229, 178, 84, 0.16), transparent 65%),
+        radial-gradient(640px 420px at 85% 18%, rgba(166, 43, 58, 0.12), transparent 60%),
+        var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 10, 15, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 40px; height: 40px; }
+    .brand-t { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: 1.4px; font-size: 15px; }
+    .brand-s { font-size: 10px; letter-spacing: 2.2px; color: var(--gold); font-weight: 700; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13.5px; color: var(--text-2); font-weight: 500; }
+    .nav-links a:hover { color: var(--gold-2); }
+    .nav-right { display: flex; align-items: center; gap: 10px; }
+
+    .lang-group {
+      display: inline-flex;
+      gap: 3px;
+      padding: 3px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: linear-gradient(135deg, var(--gold), #c88f31); color: #120d04; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 13.5px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      transition: transform 0.12s, filter 0.15s, border-color 0.15s;
+      cursor: pointer;
+    }
+    .btn:hover { border-color: var(--gold-border); transform: translateY(-1px); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-2), var(--gold) 55%, #c78d2e);
+      color: #140e04;
+      border-color: transparent;
+      box-shadow: 0 10px 28px rgba(229, 178, 84, 0.25);
+    }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .btn-sm { padding: 8px 14px; font-size: 12.5px; }
+
+    /* Hero */
+    .hero { padding: 72px 0 44px; text-align: center; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-2);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.1;
+      margin: 0 auto 18px;
+      max-width: 880px;
+      letter-spacing: -0.4px;
+    }
+    .hero h1 span {
+      background: linear-gradient(135deg, #fff2c6, var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p.lead {
+      max-width: 720px;
+      margin: 0 auto 28px;
+      color: var(--text-2);
+      font-size: 17px;
+    }
+    .hero-cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 42px; }
+
+    .hero-frame {
+      border-radius: 18px;
+      padding: 10px;
+      background: linear-gradient(180deg, rgba(229, 178, 84, 0.22), rgba(255, 255, 255, 0.04));
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+    }
+    .hero-frame img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--border); }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 38px; }
+    .sec-head h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(25px, 3.2vw, 36px);
+      margin: 0 0 10px;
+    }
+    .sec-head p { margin: 0; color: var(--text-2); font-size: 15.5px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent), var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: border-color 0.16s, transform 0.14s;
+    }
+    .card:hover { border-color: var(--gold-border); transform: translateY(-2px); }
+    .card-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--text-2); font-size: 14px; }
+
+    .shot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .shot-card img { width: 100%; display: block; border-bottom: 1px solid var(--border); }
+    .shot-card .cap { padding: 16px 20px; }
+    .shot-card .cap h4 { margin: 0 0 4px; font-size: 15.5px; }
+    .shot-card .cap p { margin: 0; color: var(--muted); font-size: 13px; }
+
+    .steps { counter-reset: st; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      position: relative;
+    }
+    .step-num {
+      width: 32px; height: 32px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--gold-soft); border: 1px solid var(--gold-border);
+      color: var(--gold-2); font-weight: 800; font-size: 14px; margin-bottom: 12px;
+    }
+    .step h4 { margin: 0 0 6px; font-size: 15px; }
+    .step p { margin: 0; color: var(--text-2); font-size: 13px; }
+
+    .cta-box {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(229, 178, 84, 0.14), rgba(166, 43, 58, 0.10)), var(--surface);
+      border: 1px solid var(--gold-border);
+      border-radius: 22px;
+      padding: 48px 28px;
+    }
+    .cta-box h2 { font-family: Georgia, serif; font-size: clamp(24px, 3vw, 34px); margin: 0 0 10px; }
+    .cta-box p { color: var(--text-2); max-width: 620px; margin: 0 auto 24px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 44px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .grid-3, .grid-2, .steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/logo.svg" alt="BibleCinemaOS Logo" />
+        <div>
+          <div class="brand-t">BIBLECINEMA</div>
+          <div class="brand-s">STUDIO PRO</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#modes" data-i="nav.modes">Estudio 3 en 1</a>
+        <a href="#engines" data-i="nav.engines">Motores IA</a>
+        <a href="#gallery" data-i="nav.gallery">Capturas</a>
+        <a href="#install" data-i="nav.install">Instalación</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-group">
+          <button class="lang-btn active" onclick="setLang('es')">ES</button>
+          <button class="lang-btn" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" onclick="setLang('pt')">PT</button>
+        </div>
+        <a class="btn btn-gold btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest" data-i="nav.dl">Descargar v1.0.0</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow" data-i="hero.eyebrow">App Desktop Nativa Windows · ES / EN / PT · MCP Integrado</div>
+        <h1 data-i="hero.h1">Tu Estudio Completo de <span>Cine Bíblico con IA</span></h1>
+        <p class="lead" data-i="hero.lead">
+          Produce episodios en 16:9 y cortes verticales 9:16 con consistencia de personajes, subtítulos sin solapamiento, control de presupuesto USD, QA con Whisper y exportación a DaVinci Resolve — operando manualmente, automáticamente o dando órdenes por chat a Claude, Gemini y ChatGPT.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest" data-i="hero.cta1">Descargar para Windows (.exe · v1.0.0)</a>
+          <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="hero.cta2">Ver Documentación en GitHub</a>
+        </div>
+        <div class="hero-frame">
+          <img id="hero-img" src="assets/studio-es.png" alt="BibleCinemaOS Studio Pro Interface" />
+        </div>
+      </div>
+    </section>
+
+    <section id="modes">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i="m.title">Estudio 3 en 1: Tú Eliges Cómo Trabajar</h2>
+          <p data-i="m.sub">Control artesanal plano a plano, flujo automático con coste controlado o dirección completa desde tu IA favorita.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-badge" data-i="m.c1.b">Modo Manual</span>
+            <h3 data-i="m.c1.t">Control Visual Plano a Plano</h3>
+            <p data-i="m.c1.p">Edita diálogos, prompts visuales, cámara y subtítulos inline. Revisa cada fotograma clave y regenera un solo plano sin rehacer el episodio completo.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge" data-i="m.c2.b">Modo Automático</span>
+            <h3 data-i="m.c2.t">Pipeline en 2 Fases + QA Whisper</h3>
+            <p data-i="m.c2.p">Guionista Multi-IA (OpenAI + auditoría bíblica Claude), Fase 1 económica (Audio + Keyframes), Fase 2 (Vídeo + MP4), freno financiero max_budget_usd y auditoría Whisper.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge" data-i="m.c3.b">Servidor MCP Oficial</span>
+            <h3 data-i="m.c3.t">Dirigido por Claude, Gemini y ChatGPT</h3>
+            <p data-i="m.c3.p">Instalación en 1 clic para Claude Desktop/Code, Gemini CLI/Antigravity y ChatGPT (Codex + Conector Streamable HTTP /mcp) con 20 herramientas reales del estudio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="engines">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i="e.title">Cambia de Motor con 1 Clic</h2>
+          <p data-i="e.sub">Empieza gratis en tu propio ordenador y salta a la nube o a tu GPU dedicada sin reescribir ningún proyecto.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-badge">$0.00</span>
+            <h3 data-i="e.c1.t">Modo Gratuito Local</h3>
+            <p data-i="e.c1.p">Edge-TTS en español castellano + Motor Cinema 2.5D con paralaje OpenCV/rembg + clips locales + mezcla profesional a -14 LUFS.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge" data-i="e.c2.b">Nube Cinema Pro</span>
+            <h3 data-i="e.c2.t">Higgsfield + ElevenLabs v3</h3>
+            <p data-i="e.c2.p">Enrutamiento inteligente: primeros planos hablados a Higgsfield Speak v2 (Lipsync), planos abiertos/acción a Seedance/Kling I2V, keyframes Soul y voces ElevenLabs v3.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge">Self-Hosted GPU</span>
+            <h3 data-i="e.c3.t">ComfyUI + Chatterbox (RTX / RunPod)</h3>
+            <p data-i="e.c3.p">Conecta tu GPU local o RunPod/Vast.ai con plantillas listas para Flux, Wan 2.2 / LTX-2.5 y clonación de voz local Chatterbox a coste fijo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i="g.title">Interfaz Real en 3 Idiomas</h2>
+          <p data-i="g.sub">Español de España nativo, inglés y portugués de Brasil — con tema oscuro Cinema, tema claro Editorial y explicaciones en cada ajuste.</p>
+        </div>
+        <div class="grid-2">
+          <div class="shot-card">
+            <img src="assets/mcp-hub.png" alt="Central de IAs y MCP" />
+            <div class="cap">
+              <h4 data-i="g.s1.t">Central de IAs y MCP (1 Clic)</h4>
+              <p data-i="g.s1.p">Presets Higgsfield / GPU Local / Gratuito e instalador automático para Claude, Gemini y ChatGPT.</p>
+            </div>
+          </div>
+          <div class="shot-card">
+            <img src="assets/settings-es.png" alt="Configuración en Español" />
+            <div class="cap">
+              <h4 data-i="g.s2.t">Configuración Organizada en 6 Sub-pestañas</h4>
+              <p data-i="g.s2.p">General e Idioma, Motores y Presupuesto, Higgsfield/ElevenLabs, GPU Local, Claves API (.env) y Auto-Updater.</p>
+            </div>
+          </div>
+          <div class="shot-card">
+            <img src="assets/settings-en.png" alt="English Settings" />
+            <div class="cap">
+              <h4 data-i="g.s3.t">English UI — Higgsfield &amp; ElevenLabs Models</h4>
+              <p data-i="g.s3.p">Instant live language switching without restarting the application.</p>
+            </div>
+          </div>
+          <div class="shot-card">
+            <img src="assets/settings-pt.png" alt="Português do Brasil" />
+            <div class="cap">
+              <h4 data-i="g.s4.t">Português (Brasil) — Motores e Orçamento</h4>
+              <p data-i="g.s4.p">Cada campo explica claramente sua função, com freio financeiro max_budget_usd e Whisper QA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i="i.title">Cómo Empezar en 4 Pasos</h2>
+          <p data-i="i.sub">Sin consola negra, sin editar JSON a mano y listo para producción en minutos.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h4 data-i="i.s1.t">Descarga y Descomprime</h4>
+            <p data-i="i.s1.p">Baja BibleCinemaOS-Studio-v1.0.0-Windows.zip desde Releases y extráelo en una carpeta local.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h4 data-i="i.s2.t">Abre BibleCinemaOS.exe</h4>
+            <p data-i="i.s2.p">Haz doble clic en el ejecutable nativo. Se abrirá la ventana WebView2 con un proyecto de ejemplo listo.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h4 data-i="i.s3.t">Elige Motor o Vincula MCP</h4>
+            <p data-i="i.s3.p">Usa el modo gratuito local ($0), añade tus claves Higgsfield/ElevenLabs en .env o vincula Claude/Gemini/ChatGPT en 1 clic.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h4 data-i="i.s4.t">Renderiza, Audita y Exporta</h4>
+            <p data-i="i.s4.p">Genera tu episodio en 16:9 o 9:16, ejecuta el QA automático con Whisper y exporta cortes o paquete DaVinci Resolve.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-box">
+          <h2 data-i="cta.t">Listo para Dirigir tu Próxima Serie Bíblica</h2>
+          <p data-i="cta.p">Descarga el ejecutable nativo para Windows v1.0.0 verificado con SHA-256 y empieza hoy mismo.</p>
+          <a class="btn btn-gold" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest" data-i="cta.b">Descargar BibleCinemaOS Studio Pro v1.0.0</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      BibleCinemaOS Studio Pro v1.0.0 · © 2026 SrSatriano · Español (España) · English · Português (Brasil)
+    </div>
+  </footer>
+
+  <script>
+    const D = {
+      es: {
+        "nav.modes": "Estudio 3 en 1", "nav.engines": "Motores IA", "nav.gallery": "Capturas", "nav.install": "Instalación", "nav.dl": "Descargar v1.0.0",
+        "hero.eyebrow": "App Desktop Nativa Windows · ES / EN / PT · MCP Integrado",
+        "hero.h1": "Tu Estudio Completo de <span>Cine Bíblico con IA</span>",
+        "hero.lead": "Produce episodios en 16:9 y cortes verticales 9:16 con consistencia de personajes, subtítulos sin solapamiento, control de presupuesto USD, QA con Whisper y exportación a DaVinci Resolve — operando manualmente, automáticamente o dando órdenes por chat a Claude, Gemini y ChatGPT.",
+        "hero.cta1": "Descargar para Windows (.exe · v1.0.0)", "hero.cta2": "Ver Documentación en GitHub",
+        "m.title": "Estudio 3 en 1: Tú Eliges Cómo Trabajar", "m.sub": "Control artesanal plano a plano, flujo automático con coste controlado o dirección completa desde tu IA favorita.",
+        "m.c1.b": "Modo Manual", "m.c1.t": "Control Visual Plano a Plano", "m.c1.p": "Edita diálogos, prompts visuales, cámara y subtítulos inline. Revisa cada fotograma clave y regenera un solo plano sin rehacer el episodio completo.",
+        "m.c2.b": "Modo Automático", "m.c2.t": "Pipeline en 2 Fases + QA Whisper", "m.c2.p": "Guionista Multi-IA (OpenAI + auditoría bíblica Claude), Fase 1 económica (Audio + Keyframes), Fase 2 (Vídeo + MP4), freno financiero max_budget_usd y auditoría Whisper.",
+        "m.c3.b": "Servidor MCP Oficial", "m.c3.t": "Dirigido por Claude, Gemini y ChatGPT", "m.c3.p": "Instalación en 1 clic para Claude Desktop/Code, Gemini CLI/Antigravity y ChatGPT (Codex + Conector Streamable HTTP /mcp) con 20 herramientas reales del estudio.",
+        "e.title": "Cambia de Motor con 1 Clic", "e.sub": "Empieza gratis en tu propio ordenador y salta a la nube o a tu GPU dedicada sin reescribir ningún proyecto.",
+        "e.c1.t": "Modo Gratuito Local", "e.c1.p": "Edge-TTS en español castellano + Motor Cinema 2.5D con paralaje OpenCV/rembg + clips locales + mezcla profesional a -14 LUFS.",
+        "e.c2.b": "Nube Cinema Pro", "e.c2.t": "Higgsfield + ElevenLabs v3", "e.c2.p": "Enrutamiento inteligente: primeros planos hablados a Higgsfield Speak v2 (Lipsync), planos abiertos/acción a Seedance/Kling I2V, keyframes Soul y voces ElevenLabs v3.",
+        "e.c3.t": "ComfyUI + Chatterbox (RTX / RunPod)", "e.c3.p": "Conecta tu GPU local o RunPod/Vast.ai con plantillas listas para Flux, Wan 2.2 / LTX-2.5 y clonación de voz local Chatterbox a coste fijo.",
+        "g.title": "Interfaz Real en 3 Idiomas", "g.sub": "Español de España nativo, inglés y portugués de Brasil — con tema oscuro Cinema, tema claro Editorial y explicaciones en cada ajuste.",
+        "g.s1.t": "Central de IAs y MCP (1 Clic)", "g.s1.p": "Presets Higgsfield / GPU Local / Gratuito e instalador automático para Claude, Gemini y ChatGPT.",
+        "g.s2.t": "Configuración Organizada en 6 Sub-pestañas", "g.s2.p": "General e Idioma, Motores y Presupuesto, Higgsfield/ElevenLabs, GPU Local, Claves API (.env) y Auto-Updater.",
+        "g.s3.t": "English UI — Higgsfield & ElevenLabs Models", "g.s3.p": "Instant live language switching without restarting the application.",
+        "g.s4.t": "Português (Brasil) — Motores e Orçamento", "g.s4.p": "Cada campo explica claramente sua função, com freio financeiro max_budget_usd e Whisper QA.",
+        "i.title": "Cómo Empezar en 4 Pasos", "i.sub": "Sin consola negra, sin editar JSON a mano y listo para producción en minutos.",
+        "i.s1.t": "Descarga y Descomprime", "i.s1.p": "Baja BibleCinemaOS-Studio-v1.0.0-Windows.zip desde Releases y extráelo en una carpeta local.",
+        "i.s2.t": "Abre BibleCinemaOS.exe", "i.s2.p": "Haz doble clic en el ejecutable nativo. Se abrirá la ventana WebView2 con un proyecto de ejemplo listo.",
+        "i.s3.t": "Elige Motor o Vincula MCP", "i.s3.p": "Usa el modo gratuito local ($0), añade tus claves Higgsfield/ElevenLabs en .env o vincula Claude/Gemini/ChatGPT en 1 clic.",
+        "i.s4.t": "Renderiza, Audita y Exporta", "i.s4.p": "Genera tu episodio en 16:9 o 9:16, ejecuta el QA automático con Whisper y exporta cortes o paquete DaVinci Resolve.",
+        "cta.t": "Listo para Dirigir tu Próxima Serie Bíblica", "cta.p": "Descarga el ejecutable nativo para Windows v1.0.0 verificado con SHA-256 y empieza hoy mismo.", "cta.b": "Descargar BibleCinemaOS Studio Pro v1.0.0"
+      },
+      en: {
+        "nav.modes": "3-in-1 Studio", "nav.engines": "AI Engines", "nav.gallery": "Screenshots", "nav.install": "Quick Start", "nav.dl": "Download v1.0.0",
+        "hero.eyebrow": "Native Windows Desktop App · ES / EN / PT · Built-in MCP Server",
+        "hero.h1": "Your Complete <span>AI Biblical Cinema Studio</span>",
+        "hero.lead": "Produce 16:9 episodes and 9:16 vertical cuts with locked character consistency, collision-free subtitles, USD budget caps, Whisper QA, and DaVinci Resolve export — manually, automatically, or directed via chat by Claude, Gemini, and ChatGPT.",
+        "hero.cta1": "Download for Windows (.exe · v1.0.0)", "hero.cta2": "Read Docs on GitHub",
+        "m.title": "3-in-1 Studio: Work Your Way", "m.sub": "Shot-by-shot manual control, automated 2-stage pipeline, or full AI direction via MCP.",
+        "m.c1.b": "Manual Mode", "m.c1.t": "Visual Shot-by-Shot Control", "m.c1.p": "Edit dialogue, visual prompts, camera moves, and subtitles inline. Review keyframes and regenerate any single shot without rebuilding the episode.",
+        "m.c2.b": "Automated Mode", "m.c2.t": "2-Stage Pipeline + Whisper QA", "m.c2.p": "Multi-AI Scriptwriter (OpenAI + Claude biblical auditor), low-cost Stage 1 (Audio + Keyframes), Stage 2 (Video + MP4), max_budget_usd cap, and Whisper verification.",
+        "m.c3.b": "Official MCP Server", "m.c3.t": "Directed by Claude, Gemini & ChatGPT", "m.c3.p": "1-click setup for Claude Desktop/Code, Gemini CLI/Antigravity, and ChatGPT (Codex + Streamable HTTP /mcp) exposing 20 real studio tools.",
+        "e.title": "Switch Engines in 1 Click", "e.sub": "Start free on your own PC and scale to cloud cinema or dedicated GPU with zero rework.",
+        "e.c1.t": "Free Local Mode", "e.c1.p": "Edge-TTS Castilian voices + OpenCV/rembg 2.5D parallax engine + local clips + broadcast -14 LUFS mix.",
+        "e.c2.b": "Cloud Cinema Pro", "e.c2.t": "Higgsfield + ElevenLabs v3", "e.c2.p": "Smart routing: spoken close-ups to Higgsfield Speak v2 Lipsync, wide/action shots to Seedance/Kling I2V, Soul keyframes, and ElevenLabs v3 voices.",
+        "e.c3.t": "ComfyUI + Chatterbox (RTX / RunPod)", "e.c3.p": "Connect your local RTX GPU or RunPod/Vast.ai with ready templates for Flux, Wan 2.2 / LTX-2.5, and local Chatterbox voice cloning.",
+        "g.title": "Real Interface in 3 Languages", "g.sub": "Native Castilian Spanish, English, and Brazilian Portuguese — Dark Cinema & Light Editorial themes with inline explanations.",
+        "g.s1.t": "AI & MCP Hub (1-Click Setup)", "g.s1.p": "Higgsfield / Local GPU / Free presets and automatic MCP installer for Claude, Gemini, and ChatGPT.",
+        "g.s2.t": "Settings Organized in 6 Sub-tabs", "g.s2.p": "General & Language, Engines & Budget, Higgsfield/ElevenLabs, Local GPU, API Keys (.env), and Auto-Updater.",
+        "g.s3.t": "English UI — Higgsfield & ElevenLabs Models", "g.s3.p": "Instant live language switching without restarting the application.",
+        "g.s4.t": "Português (Brasil) — Motores e Orçamento", "g.s4.p": "Every field includes a clear explanation, budget guardrails, and Whisper QA settings.",
+        "i.title": "Get Started in 4 Steps", "i.sub": "Zero terminal windows, no manual JSON editing, ready in minutes.",
+        "i.s1.t": "Download & Extract", "i.s1.p": "Download BibleCinemaOS-Studio-v1.0.0-Windows.zip from Releases and extract it locally.",
+        "i.s2.t": "Launch BibleCinemaOS.exe", "i.s2.p": "Double-click the native desktop app. Opens cleanly in WebView2 with a starter episode.",
+        "i.s3.t": "Pick Engine or Link MCP", "i.s3.p": "Use Free Local Mode ($0), add Higgsfield/ElevenLabs keys in .env, or link Claude/Gemini/ChatGPT in 1 click.",
+        "i.s4.t": "Render, Audit & Export", "i.s4.p": "Render 16:9 or 9:16 episodes, run automatic Whisper QA, and export Shorts or DaVinci Resolve XML/EDL.",
+        "cta.t": "Ready to Direct Your Next Biblical Series", "cta.p": "Download the SHA-256 verified Windows v1.0.0 desktop executable today.", "cta.b": "Download BibleCinemaOS Studio Pro v1.0.0"
+      },
+      pt: {
+        "nav.modes": "Estúdio 3 em 1", "nav.engines": "Motores IA", "nav.gallery": "Telas", "nav.install": "Instalação", "nav.dl": "Baixar v1.0.0",
+        "hero.eyebrow": "App Desktop Nativo Windows · ES / EN / PT · MCP Integrado",
+        "hero.h1": "Seu Estúdio Completo de <span>Cinema Bíblico com IA</span>",
+        "hero.lead": "Produza episódios em 16:9 e cortes verticais 9:16 com consistência de personagens, legendas sem colisão, teto de orçamento USD, QA com Whisper e exportação DaVinci Resolve — operando manualmente, automaticamente ou comandando por chat no Claude, Gemini e ChatGPT.",
+        "hero.cta1": "Baixar para Windows (.exe · v1.0.0)", "hero.cta2": "Ver Documentação no GitHub",
+        "m.title": "Estúdio 3 em 1: Você Escolhe Como Trabalhar", "m.sub": "Controle visual plano a plano, fluxo automático com custo controlado ou direção completa pela sua IA favorita.",
+        "m.c1.b": "Modo Manual", "m.c1.t": "Controle Visual Plano a Plano", "m.c1.p": "Edite falas, prompts visuais, câmera e legendas direto na tela. Revise keyframes e regere um único plano sem refazer o episódio inteiro.",
+        "m.c2.b": "Modo Automático", "m.c2.t": "Pipeline em 2 Etapas + QA Whisper", "m.c2.p": "Roteirista Multi-IA (OpenAI + auditoria bíblica Claude), Etapa 1 econômica (Áudio + Keyframes), Etapa 2 (Vídeo + MP4), freio financeiro max_budget_usd e QA Whisper.",
+        "m.c3.b": "Servidor MCP Oficial", "m.c3.t": "Dirigido por Claude, Gemini e ChatGPT", "m.c3.p": "Instalação em 1 clique para Claude Desktop/Code, Gemini CLI/Antigravity e ChatGPT (Codex + Conector Streamable HTTP /mcp) com 20 ferramentas reais.",
+        "e.title": "Troque de Motor com 1 Clique", "e.sub": "Comece grátis no seu próprio PC e escale para nuvem ou GPU dedicada sem reescrever nenhum projeto.",
+        "e.c1.t": "Modo Gratuito Local", "e.c1.p": "Edge-TTS + Motor Cinema 2.5D com paralaxe OpenCV/rembg + clipes locais + mixagem profissional a -14 LUFS.",
+        "e.c2.b": "Nuvem Cinema Pro", "e.c2.t": "Higgsfield + ElevenLabs v3", "e.c2.p": "Roteamento inteligente: closes falados para Higgsfield Speak v2 (Lipsync), planos abertos/ação para Seedance/Kling I2V, keyframes Soul e vozes ElevenLabs v3.",
+        "e.c3.t": "ComfyUI + Chatterbox (RTX / RunPod)", "e.c3.p": "Conecte sua GPU local ou RunPod/Vast.ai com templates prontos para Flux, Wan 2.2 / LTX-2.5 e clonagem de voz local Chatterbox.",
+        "g.title": "Interface Real em 3 Idiomas", "g.sub": "Espanhol da Espanha nativo, Inglês e Português do Brasil — tema escuro Cinema, tema claro Editorial e explicações em cada ajuste.",
+        "g.s1.t": "Central de IAs & MCP (1 Clique)", "g.s1.p": "Presets Higgsfield / GPU Local / Gratuito e instalador automático para Claude, Gemini e ChatGPT.",
+        "g.s2.t": "Configurações em 6 Sub-abas Limpas", "g.s2.p": "Geral & Idioma, Motores & Orçamento, Higgsfield/ElevenLabs, GPU Local, Chaves API (.env) e Auto-Updater.",
+        "g.s3.t": "English UI — Higgsfield & ElevenLabs Models", "g.s3.p": "Troca instantânea de idioma sem reiniciar o aplicativo.",
+        "g.s4.t": "Português (Brasil) — Motores e Orçamento", "g.s4.p": "Cada campo explica claramente sua função, com freio financeiro max_budget_usd e Whisper QA.",
+        "i.title": "Como Começar em 4 Passos", "i.sub": "Zero janela preta de terminal, sem editar JSON na mão e pronto para produzir em minutos.",
+        "i.s1.t": "Baixe e Extraia", "i.s1.p": "Baixe BibleCinemaOS-Studio-v1.0.0-Windows.zip em Releases e extraia em uma pasta local.",
+        "i.s2.t": "Abra BibleCinemaOS.exe", "i.s2.p": "Dê duplo clique no executável nativo. Ele abre em janela própria WebView2 já com um projeto exemplo.",
+        "i.s3.t": "Escolha Motor ou Vincule MCP", "i.s3.p": "Use o modo gratuito ($0), adicione chaves Higgsfield/ElevenLabs no .env ou vincule Claude/Gemini/ChatGPT em 1 clique.",
+        "i.s4.t": "Renderize, Audite e Exporte", "i.s4.p": "Gere seu episódio em 16:9 ou 9:16, rode o QA automático Whisper e exporte cortes ou pacote DaVinci Resolve.",
+        "cta.t": "Pronto para Dirigir sua Próxima Série Bíblica", "cta.p": "Baixe o executável nativo Windows v1.0.0 verificado com SHA-256 e comece hoje mesmo.", "cta.b": "Baixar BibleCinemaOS Studio Pro v1.0.0"
+      }
+    };
+    function setLang(l) {
+      const m = D[l] || D.es;
+      document.documentElement.lang = l === "en" ? "en-US" : (l === "pt" ? "pt-BR" : "es-ES");
+      document.querySelectorAll("[data-i]").forEach(el => {
+        const k = el.getAttribute("data-i");
+        if (m[k]) el.innerHTML = m[k];
+      });
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.textContent.toLowerCase() === l));
+    }
+  </script>
+</body>
+</html>
