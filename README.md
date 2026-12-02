@@ -3,7 +3,8 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Última versión compilada (Windows `.exe` · SHA-256):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest
+- **Descarga directa Windows (`.exe` · v1.0.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.0.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
@@ -61,7 +62,7 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga **`BibleCinemaOS-Studio-v1.0.0-Windows.zip`** en [Releases](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest).
+1. Descarga directamente **[`BibleCinemaOS-Studio-v1.0.0-Windows.zip`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-v1.0.0-Windows.zip)** (194,7 MB).
 2. *(Opcional)* Verifica el hash en PowerShell:
    ```powershell
    Get-FileHash .\BibleCinemaOS-Studio-v1.0.0-Windows.zip -Algorithm SHA256
