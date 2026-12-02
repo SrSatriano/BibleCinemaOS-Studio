@@ -1,69 +1,76 @@
 # BibleCinemaOS Studio Pro
 
-<p align="center">
-  <img src="docs/assets/logo.svg" alt="BibleCinemaOS Studio Pro" width="110" />
-</p>
+**Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
-<h3 align="center">Estudio Autónomo de Cine Bíblico para Windows · 16:9 y 9:16 · Manual, Automático o Dirigido por IA (MCP)</h3>
-
-<p align="center">
-  <a href="https://srsatriano.github.io/BibleCinemaOS-Studio/"><strong>Ver Página Oficial (ES / EN / PT)</strong></a> ·
-  <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest"><strong>Descargar para Windows (.exe)</strong></a>
-</p>
+- **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
+- **Última versión compilada (Windows `.exe` · SHA-256):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest
+- **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![BibleCinemaOS Studio Pro — Estudio de Producción](docs/assets/studio-es.png)
+![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
 
-## ¿Qué es BibleCinemaOS Studio Pro?
+## 1. Enfoque del Estudio
 
-**BibleCinemaOS Studio Pro** es una aplicación de escritorio nativa para Windows diseñada para producir episodios y series cinematográficas bíblicas (en formato **16:9 1080p** para YouTube/TV y **9:16 Vertical** para Shorts/Reels/TikTok), combinando rigor narrativo, consistencia de personajes y control financiero total.
+BibleCinemaOS Studio Pro está diseñado para resolver los cuatro problemas habituales al producir episodios narrativos largos con herramientas de vídeo y voz:
 
-Funciona como un **Estudio 3 en 1**:
-1. **Modo Manual:** edita planos, diálogos, cámara, fotogramas clave y subtítulos desde una interfaz visual premium.
-2. **Modo Automático Interno:** genera escaletas por Actos con **OpenAI**, audita el rigor bíblico y arqueológico con **Claude**, renderiza en 2 fases (primero Audio + Keyframes económicos, luego Vídeo + MP4) y verifica las voces con **Whisper**.
-3. **Dirigido por IA vía MCP:** vincula **Claude Desktop / Code**, **Gemini CLI / Antigravity** o **ChatGPT** con 1 clic para que tu asistente de IA controle las **20 herramientas del estudio** directamente por chat.
-
----
-
-## Características Principales
-
-| Área | Capacidades incluidas |
-|---|---|
-| **Idiomas Nativos** | **Español de España (`es-ES`)** nativo + cambio instantáneo a **English (`en-US`)** y **Português do Brasil (`pt-BR`)** |
-| **Motores Flexibles** | **Modo Gratuito Local ($0):** Edge-TTS + Motor 2.5D OpenCV · **Nube Pro:** Higgsfield (Soul, Seedance/Kling I2V, Speak v2 Lipsync) + ElevenLabs v3 · **GPU Local / RunPod:** ComfyUI (Flux, Wan 2.2, LTX-2.5) + Chatterbox |
-| **Central MCP & IAs** | Servidor MCP STDIO integrado en `BibleCinemaOS.exe --mcp-stdio` + Endpoint Streamable HTTP (`/mcp`) con autenticación Bearer Token opcional + Instalador 1 clic |
-| **Control Financiero** | Estimación previa en USD por fase (`dry-run`), límite máximo `max_budget_usd` y botón de cancelación segura preservando caché |
-| **QA Automático** | Análisis técnico `ffprobe`, sonoridad (`-14 LUFS`), Hoja de Contacto 3×3 y auditoría de diálogos con **Whisper** |
-| **Exportación Pro** | Cortes **9:16** con reencuadre facial inteligente por plano, cortes **16:9** con subtítulos `.ass` sin colisiones y exportación completa para **DaVinci Resolve** (`XML` FCP7, `EDL`, `SRT` y 4 pistas separadas V1/A1/A2/A3) |
+1. **Consistencia de personajes y voces:** la *Biblia de la Serie* (`bible/series_bible.json`) fija descripciones físicas, imágenes de referencia, localizaciones, voces y bandas sonoras para todos los capítulos.
+2. **Control real del gasto antes de renderizar:** antes de ejecutar un episodio, el estimador calcula duración, enrutamiento plano a plano y coste en USD; la ejecución en **dos fases** permite generar primero audio y fotogramas clave (etapa económica) y solo después activar vídeo, con tope automático `max_budget_usd` y pausa segura con caché.
+3. **Tres formas de operar según el momento:**
+   - **Manual:** edición inline de diálogos, prompts, cámara y subtítulos, con aprobación y regeneración individual por plano.
+   - **Pipeline del sistema:** guionista Multi-IA por actos (OpenAI + auditoría histórica/teológica con Claude), mezcla a `-14 LUFS`, quemado de subtítulos `.ass` y auditoría con Whisper.
+   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con 20 herramientas para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
+4. **Entrega profesional:** cortes verticales `9:16` con reencuadre facial por plano, cortes `16:9` con subtítulos sin colisión y paquetes completos para **DaVinci Resolve** (`FCP7 xmeml v5`, `CMX 3600 .edl`, `.srt` y 4 pistas separadas `V1 / A1 / A2 / A3`).
 
 ---
 
-## Capturas de la Interfaz
+## 2. Comparativa de Motores Soportados
 
-### Central de IAs y MCP (Claude, Gemini, ChatGPT y Presets Higgsfield / GPU Local)
+| Modo / Preset | Imagen (Keyframes) | Vídeo / Animación | Voces | Coste Operativo |
+|---|---|---|---|---|
+| **Modo Gratuito Local** | Carpeta local / Clips propios / Pollinations | Motor Cinema 2.5D (OpenCV + paralaje) o clips nativos | Edge-TTS (`es-ES`) | **$0.00 / episodio** |
+| **Nube Cinema Pro** | Higgsfield Soul (`higgsfield-ai/soul/standard`) | Híbrido: Higgsfield Speak v2 (Lipsync) + Seedance/Kling (I2V) + 2.5D en detalles | ElevenLabs `eleven_v3` | Por uso (con límite `max_budget_usd`) |
+| **GPU Local / RunPod** | ComfyUI (`flux_keyframe.json`) | ComfyUI (`wan22_i2v.json` / `ltx25_i2v.json`) | Chatterbox Multilingual TTS | Coste fijo en RTX local o alquiler por hora |
+
+---
+
+## 3. Integración MCP (Claude, Gemini y ChatGPT)
+
+Desde la pestaña **IAs y MCP** puedes vincular el estudio en 1 clic (con copia de seguridad `.bak` automática que respeta tus demás servidores MCP):
+
+| Cliente | Transporte | Archivo / Endpoint |
+|---|---|---|
+| **Claude Desktop** | STDIO | `%APPDATA%\Claude\claude_desktop_config.json` |
+| **Claude Code (CLI)** | STDIO | `%USERPROFILE%\.claude.json` |
+| **Gemini CLI** | STDIO | `%USERPROFILE%\.gemini\settings.json` |
+| **Antigravity (Gemini)** | STDIO | `%USERPROFILE%\.gemini\antigravity\mcp_config.json` |
+| **ChatGPT Codex CLI** | STDIO | `%USERPROFILE%\.codex\config.toml` |
+| **ChatGPT App / Web** | Streamable HTTP | `http://127.0.0.1:8765/mcp` (soporte `MCP_AUTH_TOKEN` + túnel HTTPS) |
+
 ![Central de IAs y MCP](docs/assets/mcp-hub.png)
 
-### Configuración Organizada en 6 Sub-pestañas con Explicaciones (ES / EN / PT)
+---
+
+## 4. Configuración Organizada (6 Sub-pestañas)
+
+La pestaña **Configuración** organiza cada parámetro en seis apartados con explicaciones directas debajo de cada campo: *General e Idioma*, *Motores y Presupuesto*, *Higgsfield y ElevenLabs*, *GPU Local (ComfyUI)*, *Claves API (`.env`)* y *Sistema y Actualizaciones*.
+
 ![Configuración del Estudio](docs/assets/settings-es.png)
 
 ---
 
-## Instalación Rápida en Windows
+## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga **`BibleCinemaOS-Studio-v1.0.0-Windows.zip`** en la sección [Releases](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest).
-2. Descomprime la carpeta en tu PC (por ejemplo, `C:\BibleCinemaOS-Studio\`).
-3. Haz doble clic en **`BibleCinemaOS.exe`** (ventana nativa sin consola negra).
-4. *(Opcional)* Para exportar vídeos MP4 asegúrate de tener `FFmpeg` en tu PC (si usas `winget install Gyan.FFmpeg` o colocas `ffmpeg.exe` dentro de la carpeta `bin/` junto al ejecutable, se detecta automáticamente).
-5. Ve a **IAs y MCP** para vincular Claude, Gemini o ChatGPT con 1 clic, o a **Configuración → Claves API (.env)** para activar Higgsfield / ElevenLabs / OpenAI / Claude.
-
----
-
-## English & Português (Resumo)
-
-- **English:** BibleCinemaOS Studio Pro is a native Windows desktop studio for biblical cinema production (`16:9` & `9:16`), featuring Castilian Spanish (`es-ES`), English (`en-US`), and Brazilian Portuguese (`pt-BR`) UI, 2-stage cost-controlled rendering, Whisper QA, DaVinci Resolve export, Higgsfield/ElevenLabs/ComfyUI support, and a built-in 20-tool MCP server for Claude, Gemini, and ChatGPT. Visit the [Official Showcase Page](https://srsatriano.github.io/BibleCinemaOS-Studio/) or download the [Latest Windows Release](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest).
-- **Português (BR):** O BibleCinemaOS Studio Pro é um estúdio desktop nativo para Windows focado em produção de cinema bíblico (`16:9` e `9:16`), com interface em Espanhol (`es-ES`), Inglês (`en-US`) e Português (`pt-BR`), presets 1-clique (Gratuito Local, Higgsfield + ElevenLabs e GPU Local ComfyUI + Chatterbox), servidor MCP integrado para Claude/Gemini/ChatGPT, QA Whisper e exportação DaVinci Resolve. Acesse a [Página Oficial](https://srsatriano.github.io/BibleCinemaOS-Studio/) ou baixe o executável em [Releases](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest).
+1. Descarga **`BibleCinemaOS-Studio-v1.0.0-Windows.zip`** en [Releases](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest).
+2. *(Opcional)* Verifica el hash en PowerShell:
+   ```powershell
+   Get-FileHash .\BibleCinemaOS-Studio-v1.0.0-Windows.zip -Algorithm SHA256
+   # Esperado v1.0.0:
+   # ec389174837245fa0a9e604a2d64eaf3199cb1ae5192bcf36cb7c4ab9db9b5a9
+   ```
+3. Descomprime en una carpeta local (ej.: `C:\BibleCinemaOS-Studio\`) y ejecuta **`BibleCinemaOS.exe`**.
+4. Para renderizar MP4, asegúrate de contar con FFmpeg (`winget install Gyan.FFmpeg` o coloca `ffmpeg.exe` en `bin/` junto al ejecutable).
 
 ---
 
-*© 2026 BibleCinemaOS Studio Pro · Software comercial con código fuente privado. Este repositorio público aloja la documentación oficial, la página de presentación y los binarios compilados.*
+*Software comercial con código fuente privado. Este repositorio público aloja exclusivamente la documentación oficial, la página de presentación y los binarios compilados verificados.*
