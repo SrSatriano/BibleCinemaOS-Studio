@@ -3,13 +3,15 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.0.0 · 137,8 MB):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.0.0
+- **Descarga directa del Instalador Windows (`.exe` · v1.1.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.1.0/BibleCinemaOS-Studio-Setup-1.1.0.exe
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.1.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
 ![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
+
+> **Novedades v1.1.0:** Línea de Tiempo Visual proporcional a 24 fps con códigos SMPTE, Paleta de Comandos Rápidos (`Ctrl+K`), búsqueda/filtros en Storyboard, botón nativo `Abrir Carpeta` en Windows Explorer, traducción 100% en `ES / EN / PT` y contraste optimizado en el Tema Claro Editorial.
 
 ## 1. Enfoque del Estudio
 
@@ -62,14 +64,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.0.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe)** (137,8 MB).
-2. *(Opcional)* Verifica el hash en PowerShell:
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.1.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.1.0/BibleCinemaOS-Studio-Setup-1.1.0.exe)** (137,8 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.1.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.1.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.0.0.exe -Algorithm SHA256
-   # Esperado v1.0.0:
-   # f4191e91bf91c0aeab36be5b288f419a2285ede700af211ca6f53d66935af688
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.1.0.exe -Algorithm SHA256
+   # Esperado v1.1.0:
+   # 4a60763a24bb51568773426c795d1edc91e33ff08996982f8bc040291ff5003e
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.0.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente).
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.1.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente).
 
 ---
 

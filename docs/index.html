@@ -376,24 +376,25 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 13.5px;
+      font-size: 12.8px;
       text-align: left;
     }
     th, td {
-      padding: 14px 16px;
+      padding: 12px 11px;
       border-bottom: 1px solid var(--line);
       vertical-align: top;
     }
     thead th {
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 10.5px;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       color: var(--muted);
       background: var(--bg-inset);
     }
     tbody tr:last-child td { border-bottom: 0; }
-    tbody td:first-child { font-weight: 600; color: var(--ivory); white-space: nowrap; }
+    tbody td:first-child { font-weight: 600; color: var(--ivory); min-width: 118px; }
+    table code { word-break: break-word; overflow-wrap: anywhere; }
     .pill-ok {
       display: inline-block;
       font-family: var(--font-mono);
@@ -536,6 +537,157 @@
     .inst-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--ivory); }
     .inst-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
 
+    /* Interactive Theme Compare Slider (Topaz Video AI inspired) */
+    .compare-wrap {
+      margin-top: 26px;
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg-elev);
+    }
+    .compare-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 11px 16px;
+      background: #0d0f13;
+      border-bottom: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .compare-head strong { color: var(--ivory); }
+    .compare-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1440 / 960;
+      user-select: none;
+      overflow: hidden;
+      background: #07080a;
+    }
+    .compare-stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+    .compare-overlay {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+    }
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: var(--brass-bright);
+      pointer-events: none;
+      box-shadow: 0 0 18px rgba(0, 0, 0, 0.8);
+    }
+    .compare-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--brass);
+      color: #110d06;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+    }
+    .compare-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      margin: 0;
+    }
+    .compare-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+      color: var(--ivory);
+    }
+
+    /* Interactive Episode Cost Calculator */
+    .calc-panel {
+      margin-top: 24px;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+    }
+    .calc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .calc-head h3 { margin: 0; font-family: var(--font-serif); font-size: 24px; color: var(--ivory); }
+    .calc-controls {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .calc-slider-row { display: flex; flex-direction: column; gap: 8px; min-width: 220px; }
+    .calc-slider-row input[type="range"] { width: 100%; accent-color: var(--brass); cursor: pointer; }
+    .calc-modes { display: flex; gap: 6px; flex-wrap: wrap; }
+    .calc-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .calc-kpi {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .calc-kpi small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+    .calc-kpi strong {
+      display: block;
+      margin-top: 4px;
+      font-size: 19px;
+      color: var(--ivory);
+      font-family: var(--font-mono);
+    }
+    .calc-kpi.gold strong { color: var(--brass-bright); }
+    @media (max-width: 980px) {
+      .calc-controls { grid-template-columns: 1fr; }
+      .calc-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
     /* Lightbox */
     .lightbox {
       position: fixed;
@@ -578,6 +730,18 @@
       .pipe-row { grid-template-columns: 44px 1fr; }
       .pipe-desc { grid-column: 1 / -1; }
     }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 14px; }
+      .topbar { gap: 8px; height: 60px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand img { width: 28px; height: 28px; }
+      .brand-name { font-size: 14.5px; letter-spacing: 0.04em; }
+      .brand-sub { font-size: 8.5px; letter-spacing: 0.08em; }
+      .nav-actions { gap: 6px; }
+      .lang-btn { padding: 5px 6px; font-size: 10.5px; }
+      .nav-actions .btn-sm { padding: 6px 9px; font-size: 11px; }
+      .calc-kpis { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -587,7 +751,7 @@
         <img src="assets/logo.svg" alt="BibleCinemaOS Studio Pro" />
         <div>
           <div class="brand-name">BIBLECINEMA</div>
-          <div class="brand-sub">STUDIO PRO · v1.0.0</div>
+          <div class="brand-sub">STUDIO PRO · v1.1.0</div>
         </div>
       </a>
 
@@ -605,7 +769,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.1.0/BibleCinemaOS-Studio-Setup-1.1.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
   </header>
@@ -624,7 +788,7 @@
               BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.0.0</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.1.0/BibleCinemaOS-Studio-Setup-1.1.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.1.0</a>
               <a class="btn" href="#install" data-i="hero.cta_guide">Guía de Instalación y SHA-256</a>
             </div>
             <div class="meta-strip">
@@ -639,20 +803,39 @@
         <div class="monitor">
           <div class="monitor-bar">
             <div class="monitor-tabs" role="tablist">
-              <button type="button" class="m-tab active" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">01 · Estudio de Producción</button>
-              <button type="button" class="m-tab" data-shot="mcp" onclick="showShot('mcp')" data-i="mon.t2">02 · Central de IAs y MCP</button>
-              <button type="button" class="m-tab" data-shot="set_es" onclick="showShot('set_es')" data-i="mon.t3">03 · Configuración (ES)</button>
-              <button type="button" class="m-tab" data-shot="set_en" onclick="showShot('set_en')" data-i="mon.t4">04 · Higgsfield &amp; Models (EN)</button>
-              <button type="button" class="m-tab" data-shot="set_pt" onclick="showShot('set_pt')" data-i="mon.t5">05 · Motores e Orçamento (PT)</button>
+              <button type="button" class="m-tab active" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">01 · Estudio</button>
+              <button type="button" class="m-tab" data-shot="timeline" onclick="showShot('timeline')" data-i="mon.t_tl">02 · Timeline 24 fps &amp; QA</button>
+              <button type="button" class="m-tab" data-shot="cmd" onclick="showShot('cmd')" data-i="mon.t_cmd">03 · Paleta Ctrl+K</button>
+              <button type="button" class="m-tab" data-shot="mcp" onclick="showShot('mcp')" data-i="mon.t2">04 · Central MCP</button>
+              <button type="button" class="m-tab" data-shot="set_es" onclick="showShot('set_es')" data-i="mon.t3">05 · Configuración (ES)</button>
+              <button type="button" class="m-tab" data-shot="set_en" onclick="showShot('set_en')" data-i="mon.t4">06 · Higgsfield (EN)</button>
             </div>
             <div class="monitor-tc">REC.709 · 24.00 FPS · -14 LUFS</div>
           </div>
           <div class="monitor-viewport" onclick="openLightbox()">
             <img id="mon-img" src="assets/studio-es.png" alt="BibleCinemaOS Studio Pro" />
           </div>
-          <div class="monitor-caption">
+            <div class="monitor-caption">
             <span id="mon-cap"><strong data-i="mon.c1_t">Estudio de Producción:</strong> <span data-i="mon.c1_d">estimación de coste antes de renderizar, ejecución en 2 fases, barra de progreso en vivo, reproductor master y edición inline plano a plano.</span></span>
             <span style="font-family:var(--font-mono); font-size:11.5px;" data-i="mon.zoom">Haz clic en la captura para ampliar</span>
+          </div>
+        </div>
+
+        <!-- Interactive Dark / Light Theme Comparison Slider -->
+        <div class="compare-wrap">
+          <div class="compare-head">
+            <span class="compare-badge" data-i="cmp.dark">← Tema Oscuro (Cine)</span>
+            <span><strong data-i="cmp.t">Tema Oscuro (Cine) ↔ Tema Claro (Editorial)</strong> — <span data-i="cmp.s">Arrastra la barra vertical para comparar ambos temas integrados sin parpadeo.</span></span>
+            <span class="compare-badge" data-i="cmp.light">Tema Claro (Editorial) →</span>
+          </div>
+          <div class="compare-stage" id="compare-stage">
+            <img src="assets/studio-light.png" alt="Tema Claro Editorial" />
+            <div class="compare-overlay" id="compare-overlay">
+              <img src="assets/studio-es.png" alt="Tema Oscuro Cine" />
+            </div>
+            <div class="compare-divider" id="compare-divider"></div>
+            <div class="compare-handle" id="compare-handle">↔</div>
+            <input type="range" min="5" max="95" value="52" class="compare-range" id="compare-range" aria-label="Comparar tema oscuro y tema claro" />
           </div>
         </div>
       </div>
@@ -744,8 +927,9 @@
             <p data-i="s2.sub">No tienes que rehacer tus guiones ni tu Biblia al pasar de pruebas gratuitas a producción en la nube o GPU propia. Todo cambia con un preset.</p>
           </div>
 
-          <div class="table-wrap">
-            <table>
+          <div>
+            <div class="table-wrap">
+              <table>
               <thead>
                 <tr>
                   <th data-i="tb.mode">Modo / Preset</th>
@@ -783,6 +967,32 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+
+          <!-- Interactive Episode Cost & Routing Estimator -->
+          <div class="calc-panel">
+            <div class="calc-head">
+              <h3 data-i="calc.h">Calculadora Orientativa de Episodio y Presupuesto</h3>
+              <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--brass);" id="calc-dur-label">5 min · ~60 planos</span>
+            </div>
+            <div class="calc-controls">
+              <div class="calc-slider-row">
+                <label style="font-size:12.5px; color:var(--muted);" data-i="calc.dur">Duración del episodio (1 a 30 minutos):</label>
+                <input type="range" id="calc-min" min="1" max="30" value="5" step="1" />
+              </div>
+              <div class="calc-modes">
+                <button type="button" class="m-tab active" data-cmode="free" onclick="setCalcMode('free')" data-i="calc.m1">Gratuito ($0)</button>
+                <button type="button" class="m-tab" data-cmode="cloud" onclick="setCalcMode('cloud')" data-i="calc.m2">Higgsfield + ElevenLabs</button>
+                <button type="button" class="m-tab" data-cmode="gpu" onclick="setCalcMode('gpu')" data-i="calc.m3">GPU Local / RunPod</button>
+              </div>
+            </div>
+            <div class="calc-kpis">
+              <div class="calc-kpi"><small data-i="calc.k1">Planos Estimados</small><strong id="ck-shots">60</strong></div>
+              <div class="calc-kpi"><small data-i="calc.k2">Enrutamiento Inteligente</small><strong id="ck-route" style="font-size:13px;">100% Local 2.5D</strong></div>
+              <div class="calc-kpi"><small data-i="calc.k3">Fase 1 (Audio + KF)</small><strong id="ck-s1">$0.00</strong></div>
+              <div class="calc-kpi gold"><small data-i="calc.k4">Estimación Total</small><strong id="ck-total">$0.00</strong></div>
+            </div>
+          </div>
           </div>
         </div>
       </div>
@@ -937,7 +1147,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
                 <h4 data-i="in1.t">Descarga el instalador oficial (.exe)</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.0.0.exe</code> (137,8 MB) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.1.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
@@ -958,9 +1168,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
 
             <div class="panel" style="margin-bottom:24px;">
               <h3 data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
-              <pre class="code-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.0.0.exe -Algorithm SHA256
-# Esperado v1.0.0:
-# f4191e91bf91c0aeab36be5b288f419a2285ede700af211ca6f53d66935af688</pre>
+              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.1.0.exe -Algorithm SHA256
+# Esperado v1.1.0 (137,8 MB):
+# 4a60763a24bb51568773426c795d1edc91e33ff08996982f8bc040291ff5003e</pre>
             </div>
 
             <details>
@@ -981,7 +1191,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             </details>
 
             <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.0.0/BibleCinemaOS-Studio-Setup-1.0.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.0.0)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.1.0/BibleCinemaOS-Studio-Setup-1.1.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.1.0)</a>
               <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="foot.repo">Repositorio de Documentación y Releases</a>
             </div>
           </div>
@@ -992,7 +1202,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
 
   <footer>
     <div class="wrap foot-inner">
-      <div>BibleCinemaOS Studio Pro · v1.0.0 · © 2026 SrSatriano</div>
+      <div>BibleCinemaOS Studio Pro · v1.1.0 · © 2026 SrSatriano</div>
       <div class="foot-links">
         <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio">GitHub</a>
         <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest">Releases (SHA-256)</a>
@@ -1009,9 +1219,21 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
     const SHOTS = {
       studio: {
         src: "assets/studio-es.png",
-        es: ["Estudio de Producción:", "estimación de coste antes de renderizar, ejecución en 2 fases, barra de progreso en vivo, reproductor master y edición inline plano a plano."],
-        en: ["Production Studio:", "pre-render USD cost breakdown, 2-stage execution, live progress bar, master video player, and inline shot editing."],
-        pt: ["Estúdio de Produção:", "estimativa de custo antes de renderizar, execução em 2 etapas, progresso em tempo real, player master e edição inline por plano."]
+        es: ["Estudio de Producción:", "estimación de coste antes de renderizar, ejecución en 2 fases, barra de progreso en vivo, reproductor master y botón Abrir Carpeta."],
+        en: ["Production Studio:", "pre-render USD cost breakdown, 2-stage execution, live progress bar, master player, and Open Folder shortcut."],
+        pt: ["Estúdio de Produção:", "estimativa de custo antes de renderizar, execução em 2 etapas, progresso em tempo real, player master e atalho Abrir Pasta."]
+      },
+      timeline: {
+        src: "assets/timeline-v110.png",
+        es: ["Línea de Tiempo 24 fps & QA Whisper:", "strip proporcional por motor (Clip Nativo, Lipsync, I2V, 2.5D), código SMPTE, filtros por estado y auditoría de diálogos con Whisper."],
+        en: ["24 fps Timeline Strip & Whisper QA:", "proportional engine track bar (Native Clip, Lipsync, I2V, 2.5D), SMPTE timecode, storyboard filters, and Whisper script audit."],
+        pt: ["Timeline 24 fps & QA Whisper:", "barra proporcional por motor (Clipe Nativo, Lipsync, I2V, 2.5D), timecode SMPTE, filtros no storyboard e auditoria Whisper."]
+      },
+      cmd: {
+        src: "assets/cmd-palette.png",
+        es: ["Paleta de Comandos Rápidos (Ctrl+K):", "salta entre pestañas, activa presets (Gratuito, Higgsfield, ComfyUI), cambia idioma (ES/EN/PT) o abre DaVinci y QA al instante."],
+        en: ["Quick Command Palette (Ctrl+K):", "jump between tabs, switch engine presets (Free, Higgsfield, ComfyUI), toggle themes/languages, or trigger QA & DaVinci in seconds."],
+        pt: ["Paleta de Comandos Rápidos (Ctrl+K):", "salte entre abas, alterne presets (Gratuito, Higgsfield, ComfyUI), mude tema/idioma ou dispare QA e DaVinci sem sair do teclado."]
       },
       mcp: {
         src: "assets/mcp-hub.png",
@@ -1030,12 +1252,6 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         es: ["Interfaz en Inglés — Higgsfield y ElevenLabs:", "cambio de idioma instantáneo en vivo y ajuste directo de modelos Soul, Seedance I2V, Speak v2 Lipsync y ElevenLabs v3."],
         en: ["English UI — Higgsfield & ElevenLabs:", "live language switching without restart and direct configuration of Soul, Seedance I2V, Speak v2 Lipsync, and ElevenLabs v3."],
         pt: ["Interface em Inglês — Higgsfield & ElevenLabs:", "troca de idioma ao vivo sem reiniciar e ajuste direto dos modelos Soul, Seedance I2V, Speak v2 Lipsync e ElevenLabs v3."]
-      },
-      set_pt: {
-        src: "assets/settings-pt.png",
-        es: ["Interfaz en Portugués (Brasil) — Motores y Presupuesto:", "selección de proveedores, freno financiero max_budget_usd, hilos paralelos seguros y modelo Whisper para QA."],
-        en: ["Brazilian Portuguese UI — Engines & Budget:", "provider routing, max_budget_usd safety cap, safe thread concurrency, and Whisper QA model selector."],
-        pt: ["Português (Brasil) — Motores e Orçamento:", "escolha de provedores, freio financeiro max_budget_usd, workers paralelos seguros e modelo Whisper para QA."]
       }
     };
 
@@ -1045,9 +1261,12 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "hero.kicker": "Estudio de Escritorio Nativo · Windows 10/11",
         "hero.title": "Producción de cine bíblico, <em>del guion a la sala de montaje.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.",
-        "hero.cta_dl": "Descargar para Windows · v1.0.0", "hero.cta_guide": "Guía de Instalación y SHA-256",
+        "hero.cta_dl": "Descargar Instalador Windows · v1.1.0", "hero.cta_guide": "Guía de Instalación y SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interfaz:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Estudio de Producción", "mon.t2": "02 · Central de IAs y MCP", "mon.t3": "03 · Configuración (ES)", "mon.t4": "04 · Higgsfield & Models (EN)", "mon.t5": "05 · Motores e Orçamento (PT)", "mon.zoom": "Haz clic en la captura para ampliar",
+        "mon.t1": "01 · Estudio", "mon.t_tl": "02 · Timeline 24 fps & QA", "mon.t_cmd": "03 · Paleta Ctrl+K", "mon.t2": "04 · Central MCP", "mon.t3": "05 · Configuración (ES)", "mon.t4": "06 · Higgsfield (EN)", "mon.zoom": "Haz clic en la captura para ampliar",
+        "cmp.t": "Tema Oscuro (Cine) ↔ Tema Claro (Editorial)", "cmp.s": "Arrastra la barra vertical para comparar ambos temas integrados sin parpadeo.", "cmp.dark": "Tema Oscuro (Cine)", "cmp.light": "Tema Claro (Editorial)",
+        "calc.h": "Calculadora Orientativa de Episodio y Presupuesto", "calc.dur": "Duración del episodio (1 a 30 minutos):", "calc.m1": "Gratuito ($0)", "calc.m2": "Higgsfield + ElevenLabs", "calc.m3": "GPU Local / RunPod",
+        "calc.k1": "Planos Estimados", "calc.k2": "Enrutamiento Inteligente", "calc.k3": "Fase 1 (Audio + KF)", "calc.k4": "Estimación Total",
         "s1.title": "Del texto al montaje final sin perder el control", "s1.sub": "El estudio separa cada etapa con caché en disco y reanudación automática: si ajustas una frase o un encuadre, solo se regenera ese plano.",
         "m1.tag": "Operación Manual", "m1.h": "Dirección artesanal", "m1.p": "Ideal para quienes desean revisar y pulir cada escena antes de gastar un solo céntimo en generación de vídeo.",
         "m1.l1": "Edición inline de diálogos, prompts y movimiento de cámara.", "m1.l2": "Aprobación visual plano a plano en la parrilla de storyboard.", "m1.l3": "Regeneración individual de un plano sin tocar el resto.",
@@ -1069,22 +1288,25 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "s4.title": "Estándares reales de imagen, sonido y seguridad", "s4.sub": "Cada decisión técnica está pensada para entregar archivos listos para YouTube, Shorts/Reels y salas de montaje profesionales.",
         "sp.v.h": "Vídeo y Subtítulos", "sp.a.h": "Audio y Mezcla Broadcast", "sp.d.h": "Postproducción (DaVinci Resolve)", "sp.s.h": "Arquitectura, Privacidad y Updates",
         "s5.title": "Instalación en Windows y preguntas frecuentes", "s5.sub": "El ejecutable viene listo para abrir en Windows 10/11 con Edge WebView2 integrado. No requiere instalar Python.",
-        "in1.t": "Descarga el paquete verificado", "in2.t": "Extrae en una carpeta local", "in3.t": "Ejecuta BibleCinemaOS.exe", "in4.t": "FFmpeg, Claves y MCP",
+        "in1.t": "Descarga el instalador oficial (.exe)", "in2.t": "Elige idioma y acepta los Términos de Uso", "in3.t": "Accesos directos y FFmpeg automático", "in4.t": "Abre el Estudio y vincula tus IAs",
         "sha.t": "Verificación de Integridad (Windows PowerShell)",
         "faq1.q": "¿Necesito pagar suscripciones de IA para empezar a usar el programa?",
         "faq2.q": "¿Dónde se guardan mis claves de Higgsfield, ElevenLabs, OpenAI o Claude?",
         "faq3.q": "¿Mis proyectos o mi Biblia se borran cuando actualizo a una nueva versión?",
         "faq4.q": "¿Cómo evito que una IA o un render largo gaste más presupuesto del previsto?",
-        "foot.dl": "Descargar BibleCinemaOS Studio Pro v1.0.0", "foot.repo": "Repositorio de Documentación y Releases"
+        "foot.dl": "Descargar Instalador Windows (.exe · v1.1.0)", "foot.repo": "Repositorio de Documentación y Releases"
       },
       en: {
         "nav.workflow": "Workflow", "nav.engines": "Engines", "nav.mcp": "MCP Integration", "nav.specs": "Specifications", "nav.install": "Install & FAQ", "nav.download": "Download (.exe)",
         "hero.kicker": "Native Desktop Studio · Windows 10/11",
         "hero.title": "Biblical cinema production, <em>from script to editing suite.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro brings together a Series Bible, structured act-by-act scripting, two-stage cost-controlled rendering, Whisper dialogue verification, 9:16 vertical cuts, and direct DaVinci Resolve export in one local Windows application.",
-        "hero.cta_dl": "Download for Windows · v1.0.0", "hero.cta_guide": "Installation Guide & SHA-256",
+        "hero.cta_dl": "Download Windows Installer · v1.1.0", "hero.cta_guide": "Installation Guide & SHA-256",
         "meta.format_k": "Formats:", "meta.lang_k": "UI:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Production Studio", "mon.t2": "02 · AI & MCP Hub", "mon.t3": "03 · Settings (ES)", "mon.t4": "04 · Higgsfield & Models (EN)", "mon.t5": "05 · Engines & Budget (PT)", "mon.zoom": "Click screenshot to enlarge",
+        "mon.t1": "01 · Studio", "mon.t_tl": "02 · 24 fps Timeline & QA", "mon.t_cmd": "03 · Ctrl+K Palette", "mon.t2": "04 · MCP Hub", "mon.t3": "05 · Settings (ES)", "mon.t4": "06 · Higgsfield (EN)", "mon.zoom": "Click screenshot to enlarge",
+        "cmp.t": "Dark Theme (Cinema) ↔ Light Theme (Editorial)", "cmp.s": "Drag the vertical handle to compare both flash-free built-in themes.", "cmp.dark": "Dark Theme (Cinema)", "cmp.light": "Light Theme (Editorial)",
+        "calc.h": "Episode Length & Budget Estimator", "calc.dur": "Episode duration (1 to 30 minutes):", "calc.m1": "Free ($0)", "calc.m2": "Higgsfield + ElevenLabs", "calc.m3": "Local GPU / RunPod",
+        "calc.k1": "Estimated Shots", "calc.k2": "Smart Routing", "calc.k3": "Stage 1 (Audio + KF)", "calc.k4": "Estimated Total",
         "s1.title": "From script to final cut without losing control", "s1.sub": "Every stage is disk-cached and resumable: adjust a line or camera angle and regenerate only that single shot.",
         "m1.tag": "Manual Operation", "m1.h": "Hands-on direction", "m1.p": "Built for directors who want to inspect every face, line, and framing before committing video generation credits.",
         "m1.l1": "Inline editing of lines, visual prompts, and camera moves.", "m1.l2": "Shot-by-shot visual approval on the storyboard grid.", "m1.l3": "Single-shot regeneration without rebuilding the episode.",
@@ -1106,22 +1328,25 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "s4.title": "Real picture, sound, and security specifications", "s4.sub": "Engineered to deliver clean masters ready for YouTube, vertical platforms, and professional NLE timelines.",
         "sp.v.h": "Video & Subtitles", "sp.a.h": "Broadcast Audio Mix", "sp.d.h": "DaVinci Resolve Handoff", "sp.s.h": "Architecture, Privacy & Updates",
         "s5.title": "Windows installation & frequently asked questions", "s5.sub": "Compiled native executable for Windows 10/11 with Edge WebView2. No Python installation required.",
-        "in1.t": "Download verified archive", "in2.t": "Extract to a local folder", "in3.t": "Launch BibleCinemaOS.exe", "in4.t": "FFmpeg, Keys & MCP",
+        "in1.t": "Download official installer (.exe)", "in2.t": "Pick language & accept EULA", "in3.t": "Shortcuts & auto FFmpeg setup", "in4.t": "Launch Studio & link your AIs",
         "sha.t": "Integrity Verification (Windows PowerShell)",
         "faq1.q": "Do I need paid AI subscriptions to start using the studio?",
         "faq2.q": "Where are my Higgsfield, ElevenLabs, OpenAI, or Claude keys stored?",
         "faq3.q": "Will updating to a newer version overwrite my projects or Series Bible?",
         "faq4.q": "How do I prevent an AI or a long render from exceeding my budget?",
-        "foot.dl": "Download BibleCinemaOS Studio Pro v1.0.0", "foot.repo": "Documentation & Releases Repository"
+        "foot.dl": "Download Windows Installer (.exe · v1.1.0)", "foot.repo": "Documentation & Releases Repository"
       },
       pt: {
         "nav.workflow": "Fluxo de Trabalho", "nav.engines": "Motores", "nav.mcp": "Integração MCP", "nav.specs": "Especificações", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
         "hero.kicker": "Estúdio Desktop Nativo · Windows 10/11",
         "hero.title": "Produção de cinema bíblico, <em>do roteiro à ilha de edição.</em>",
         "hero.desc": "O BibleCinemaOS Studio Pro reúne em um único aplicativo local a Bíblia de personagens, roteirização por atos, renderização em duas etapas com teto financeiro, auditoria de falas com Whisper, cortes verticais 9:16 e exportação direta para o DaVinci Resolve.",
-        "hero.cta_dl": "Baixar para Windows · v1.0.0", "hero.cta_guide": "Guia de Instalação e SHA-256",
+        "hero.cta_dl": "Baixar Instalador Windows · v1.1.0", "hero.cta_guide": "Guia de Instalação e SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interface:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Estúdio de Produção", "mon.t2": "02 · Central de IAs & MCP", "mon.t3": "03 · Configurações (ES)", "mon.t4": "04 · Higgsfield & Models (EN)", "mon.t5": "05 · Motores e Orçamento (PT)", "mon.zoom": "Clique na tela para ampliar",
+        "mon.t1": "01 · Estúdio", "mon.t_tl": "02 · Timeline 24 fps & QA", "mon.t_cmd": "03 · Paleta Ctrl+K", "mon.t2": "04 · Central MCP", "mon.t3": "05 · Configurações (ES)", "mon.t4": "06 · Higgsfield (EN)", "mon.zoom": "Clique na tela para ampliar",
+        "cmp.t": "Tema Escuro (Cinema) ↔ Tema Claro (Editorial)", "cmp.s": "Arraste a barra vertical para comparar os dois temas integrados sem flash.", "cmp.dark": "Tema Escuro (Cinema)", "cmp.light": "Tema Claro (Editorial)",
+        "calc.h": "Calculadora Orientativa de Episódio e Orçamento", "calc.dur": "Duração do episódio (1 a 30 minutos):", "calc.m1": "Gratuito ($0)", "calc.m2": "Higgsfield + ElevenLabs", "calc.m3": "GPU Local / RunPod",
+        "calc.k1": "Planos Estimados", "calc.k2": "Roteamento Inteligente", "calc.k3": "Etapa 1 (Áudio + KF)", "calc.k4": "Estimativa Total",
         "s1.title": "Do roteiro ao corte final sem perder o controle", "s1.sub": "Cada etapa fica salva em cache no disco com retomada automática: se ajustar uma fala ou enquadramento, apenas aquele plano é regerado.",
         "m1.tag": "Operação Manual", "m1.h": "Direção artesanal", "m1.p": "Ideal para quem quer revisar cada rosto, fala e enquadramento antes de gastar qualquer crédito com geração de vídeo.",
         "m1.l1": "Edição inline de falas, prompts visuais e movimento de câmera.", "m1.l2": "Aprovação visual plano a plano na grade de storyboard.", "m1.l3": "Regeração individual de um plano sem refazer o episódio.",
@@ -1143,18 +1368,19 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "s4.title": "Padrões reais de imagem, som e segurança", "s4.sub": "Projetado para entregar arquivos finais prontos para YouTube, Shorts/Reels e ilhas de edição profissionais.",
         "sp.v.h": "Vídeo e Legendas", "sp.a.h": "Mixagem de Áudio Broadcast", "sp.d.h": "Entrega DaVinci Resolve", "sp.s.h": "Arquitetura, Privacidade e Updates",
         "s5.title": "Instalação no Windows e perguntas frequentes", "s5.sub": "Executável nativo compilado para Windows 10/11 com Edge WebView2 integrado. Não exige instalar Python.",
-        "in1.t": "Baixe o pacote verificado", "in2.t": "Extraia em uma pasta local", "in3.t": "Abra BibleCinemaOS.exe", "in4.t": "FFmpeg, Chaves e MCP",
+        "in1.t": "Baixe o instalador oficial (.exe)", "in2.t": "Escolha idioma e aceite os Termos", "in3.t": "Atalhos e FFmpeg automático", "in4.t": "Abra o Estúdio e vincule suas IAs",
         "sha.t": "Verificação de Integridade (Windows PowerShell)",
         "faq1.q": "Preciso pagar assinaturas de IA para começar a usar o programa?",
         "faq2.q": "Onde ficam salvas minhas chaves da Higgsfield, ElevenLabs, OpenAI ou Claude?",
         "faq3.q": "Meus projetos ou minha Bíblia somem quando atualizo para uma nova versão?",
         "faq4.q": "Como evito que uma IA ou um render longo gaste acima do meu orçamento?",
-        "foot.dl": "Baixar BibleCinemaOS Studio Pro v1.0.0", "foot.repo": "Repositório de Documentação e Releases"
+        "foot.dl": "Baixar Instalador Windows (.exe · v1.1.0)", "foot.repo": "Repositório de Documentação e Releases"
       }
     };
 
     let currentLang = "es";
     let currentShot = "studio";
+    let calcMode = "free";
 
     function showShot(id) {
       currentShot = id;
@@ -1162,7 +1388,42 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
       document.getElementById("mon-img").src = s.src;
       const cap = s[currentLang] || s.es;
       document.getElementById("mon-cap").innerHTML = `<strong>${cap[0]}</strong> ${cap[1]}`;
-      document.querySelectorAll(".m-tab").forEach(b => b.classList.toggle("active", b.dataset.shot === id));
+      document.querySelectorAll(".m-tab[data-shot]").forEach(b => b.classList.toggle("active", b.dataset.shot === id));
+    }
+
+    function updateCalc() {
+      const mins = Number(document.getElementById("calc-min").value || 5);
+      const shots = Math.round(mins * 12);
+      const nLip = Math.round(shots * 0.25);
+      const nI2v = Math.round(shots * 0.55);
+      const n25d = shots - nLip - nI2v;
+      const lbl = document.getElementById("calc-dur-label");
+      const shWord = currentLang === "en" ? "shots" : "planos";
+      lbl.textContent = `${mins} min · ~${shots} ${shWord}`;
+      document.getElementById("ck-shots").textContent = String(shots);
+
+      if (calcMode === "free") {
+        document.getElementById("ck-route").textContent = `100% 2.5D / Clips`;
+        document.getElementById("ck-s1").textContent = "$0.00";
+        document.getElementById("ck-total").textContent = "$0.00";
+      } else if (calcMode === "cloud") {
+        // Matches engine/cost_estimator.py exact rates ($0.03/img, $0.24/1k chars, $0.12/s lipsync, $0.09/s i2v)
+        const s1 = shots * 0.03 + mins * 0.18;
+        const s2 = mins * 60 * (0.25 * 0.12 + 0.55 * 0.09);
+        document.getElementById("ck-route").textContent = `${nLip} Lip · ${nI2v} I2V · ${n25d} 2.5D`;
+        document.getElementById("ck-s1").textContent = `$${s1.toFixed(2)}`;
+        document.getElementById("ck-total").textContent = `$${(s1 + s2).toFixed(2)}`;
+      } else {
+        document.getElementById("ck-route").textContent = `${nLip + nI2v} GPU · ${n25d} 2.5D`;
+        document.getElementById("ck-s1").textContent = "$0.00";
+        document.getElementById("ck-total").textContent = currentLang === "en" ? "Fixed GPU" : (currentLang === "pt" ? "Custo Fixo GPU" : "Coste Fijo GPU");
+      }
+    }
+
+    function setCalcMode(mode) {
+      calcMode = mode;
+      document.querySelectorAll(".m-tab[data-cmode]").forEach(b => b.classList.toggle("active", b.dataset.cmode === mode));
+      updateCalc();
     }
 
     function setLang(l) {
@@ -1175,7 +1436,21 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
       });
       document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
       showShot(currentShot);
+      updateCalc();
     }
+
+    const cmpRange = document.getElementById("compare-range");
+    if (cmpRange) {
+      cmpRange.addEventListener("input", () => {
+        const pct = cmpRange.value;
+        document.getElementById("compare-overlay").style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        document.getElementById("compare-divider").style.left = `${pct}%`;
+        document.getElementById("compare-handle").style.left = `${pct}%`;
+      });
+    }
+    const calcMin = document.getElementById("calc-min");
+    if (calcMin) calcMin.addEventListener("input", updateCalc);
+    updateCalc();
 
     function openLightbox() {
       document.getElementById("lb-img").src = document.getElementById("mon-img").src;
