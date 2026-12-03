@@ -961,7 +961,7 @@
         <img src="assets/logo.svg" alt="BibleCinemaOS Studio Pro" />
         <div>
           <div class="brand-name">BIBLECINEMA</div>
-          <div class="brand-sub">STUDIO PRO · v1.3.0</div>
+          <div class="brand-sub">STUDIO PRO · v1.4.0</div>
         </div>
       </a>
 
@@ -980,7 +980,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.3.0/BibleCinemaOS-Studio-Setup-1.3.0.exe" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.4.0/BibleCinemaOS-Studio-Setup-1.4.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
     <div class="read-rail" id="read-rail"></div>
@@ -1000,7 +1000,7 @@
               BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.3.0/BibleCinemaOS-Studio-Setup-1.3.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.3.0</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.4.0/BibleCinemaOS-Studio-Setup-1.4.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.4.0</a>
               <a class="btn" href="#install" data-i="hero.cta_guide">Guía de Instalación y SHA-256</a>
             </div>
             <div class="meta-strip">
@@ -1015,7 +1015,8 @@
         <div class="monitor">
           <div class="monitor-bar">
             <div class="monitor-tabs" role="tablist">
-              <button type="button" class="m-tab active" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">01 · Estudio v1.2</button>
+              <button type="button" class="m-tab active" data-shot="voices" onclick="showShot('voices')" data-i="mon.t_voices">01 · Voces y Clonación</button>
+              <button type="button" class="m-tab" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">02 · Estudio</button>
               <button type="button" class="m-tab" data-shot="inspector" onclick="showShot('inspector')" data-i="mon.t_insp">02 · Inspector Lateral</button>
               <button type="button" class="m-tab" data-shot="batch" onclick="showShot('batch')" data-i="mon.t_batch">03 · Lote &amp; Lista</button>
               <button type="button" class="m-tab" data-shot="shortcuts" onclick="showShot('shortcuts')" data-i="mon.t_kb">04 · Atajos &amp; Ctrl+K</button>
@@ -1030,7 +1031,7 @@
             </div>
           </div>
           <div class="monitor-viewport" onclick="openLightbox()">
-            <img id="mon-img" src="assets/studio-es.png" alt="BibleCinemaOS Studio Pro" />
+            <img id="mon-img" src="assets/voices-es.png" alt="BibleCinemaOS Studio Pro" />
           </div>
             <div class="monitor-caption">
             <span id="mon-cap"><strong data-i="mon.c1_t">Estudio de Producción:</strong> <span data-i="mon.c1_d">franja de estado en vivo, línea de tiempo 24 fps, estimación de coste en 2 fases y barra de telemetría persistente.</span></span>
@@ -1398,7 +1399,20 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
           <div class="changelog-list">
             <article class="cl-item latest">
               <div class="cl-head">
-                <span class="cl-ver">v1.3.0 · ACTUAL</span>
+                <span class="cl-ver">v1.4.0 · ACTUAL</span>
+                <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-03</span>
+              </div>
+              <h3 data-i="cl.v14.h">Estudio de Voces y Clonación por Personaje (Chatterbox, VoiceStudio, ElevenLabs &amp; Edge-TTS)</h3>
+              <ul>
+                <li data-i="cl.v14.l1"><strong>Clonación Local sin Cuotas (<code>Chatterbox :8766</code> + <code>VoiceStudio :8080</code>):</strong> autodetecta tu servidor local de clonación, permite iniciarlo en 1 clic, importa muestras de referencia y sintetiza diálogos en <code>ES / EN / PT</code> con control de <code>Exageración</code>, <code>CFG</code> y <code>Temperatura</code>.</li>
+                <li data-i="cl.v14.l2"><strong>Reparto Vocal por Personaje Integrado al Motor:</strong> asigna una muestra clonada (<code>assets/voices/</code>) o motor propio a cada personaje de la Biblia (David, Betsabé, Natán, Saúl, Samuel, Narradora); el motor de episodios aplica cada voz automáticamente con filtro <strong>Claridad Vocal DSP</strong>.</li>
+                <li data-i="cl.v14.l3"><strong>Cabina ADR en Vivo + Preparador de Muestras (-16 LUFS):</strong> limpia silencios, convierte a 24 kHz mono, evalúa la calidad de clonación (<code>6–20 s</code>), muestra forma de onda real y guarda el historial de tomas en <code>output/voices/</code>.</li>
+              </ul>
+            </article>
+
+            <article class="cl-item">
+              <div class="cl-head">
+                <span class="cl-ver">v1.3.0</span>
                 <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-03</span>
               </div>
               <h3 data-i="cl.v13.h">Pantalla de Carga Cinema Instantánea y Auto-Updater Automático</h3>
@@ -1473,7 +1487,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
                 <h4 data-i="in1.t">Descarga el instalador oficial (.exe)</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.3.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.4.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
@@ -1497,9 +1511,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                 <h3 style="margin:0;" data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
                 <button type="button" class="copy-btn" onclick="copyCodeBlock('sha-verify-block', this)" data-i="btn.copy">Copiar</button>
               </div>
-              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.3.0.exe -Algorithm SHA256
-# Esperado v1.3.0 (137,9 MB):
-# 0cece318bd6a14af7b7ae8fb4025fefd19360b68dfe7bab6ab6e844b60e648a1</pre>
+              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.4.0.exe -Algorithm SHA256
+# Esperado v1.4.0 (137,9 MB):
+# 7a48ea76042097fd1c18ab38eb59877f8e37f4a829f389893da49a4a07f27721</pre>
             </div>
 
             <details>
@@ -1520,7 +1534,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             </details>
 
             <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.3.0/BibleCinemaOS-Studio-Setup-1.3.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.3.0)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.4.0/BibleCinemaOS-Studio-Setup-1.4.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.4.0)</a>
               <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="foot.repo">Repositorio de Documentación y Releases</a>
             </div>
           </div>
@@ -1531,7 +1545,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
 
   <footer>
     <div class="wrap foot-inner">
-      <div>BibleCinemaOS Studio Pro · v1.3.0 · © 2026 SrSatriano</div>
+      <div>BibleCinemaOS Studio Pro · v1.4.0 · © 2026 SrSatriano</div>
       <div class="foot-links">
         <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio">GitHub</a>
         <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest">Releases (SHA-256)</a>
@@ -1546,8 +1560,14 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
   </div>
 
   <script>
-    const SHOT_ORDER = ["studio", "inspector", "batch", "shortcuts", "mcp", "set_es", "set_en"];
+    const SHOT_ORDER = ["voices", "studio", "inspector", "batch", "shortcuts", "mcp", "set_es", "set_en"];
     const SHOTS = {
+      voices: {
+        src: "assets/voices-es.png",
+        es: ["Estudio de Voces y Clonación (v1.4):", "clonación local sin cuotas con Voz Offline (Chatterbox :8766) y VoiceStudio, reparto vocal por personaje en la Biblia, limpiador de muestras (-16 LUFS) y cabina ADR con forma de onda en vivo."],
+        en: ["Voice Cloning & Casting Studio (v1.4):", "zero-quota local cloning via Voz Offline (Chatterbox :8766) & VoiceStudio, per-character Series Bible casting, sample cleaner (-16 LUFS), and live ADR booth with amplitude waveform."],
+        pt: ["Estúdio de Vozes e Clonagem (v1.4):", "clonagem local sem cota via Voz Offline (Chatterbox :8766) e VoiceStudio, elenco vocal por personagem na Bíblia, preparador de amostras (-16 LUFS) e cabine ADR com forma de onda ao vivo."]
+      },
       studio: {
         src: "assets/studio-es.png",
         es: ["Estudio de Producción v1.2:", "franja de estado en vivo, línea de tiempo 24 fps con SMPTE, estimación de coste en 2 fases y barra de telemetría persistente."],
@@ -1622,9 +1642,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "hero.kicker": "Estudio de Escritorio Nativo · Windows 10/11",
         "hero.title": "Producción de cine bíblico, <em>del guion a la sala de montaje.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.",
-        "hero.cta_dl": "Descargar Instalador Windows · v1.3.0", "hero.cta_guide": "Guía de Instalación y SHA-256",
+        "hero.cta_dl": "Descargar Instalador Windows · v1.4.0", "hero.cta_guide": "Guía de Instalación y SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interfaz:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Estudio v1.2", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atajos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configuración (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Haz clic para ampliar · ← / →",
+        "mon.t_voices": "01 · Voces y Clonación", "mon.t1": "02 · Estudio", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atajos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configuración (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Haz clic para ampliar · ← / →",
         "cmp.t": "Tema Oscuro (Cine) ↔ Tema Claro (Editorial)", "cmp.s": "Arrastra la barra vertical para comparar ambos temas integrados sin parpadeo.", "cmp.dark": "← Tema Oscuro (Cine)", "cmp.light": "Tema Claro (Editorial) →",
         "sim.h": "Simulador Interactivo de Enrutamiento por Plano (24 fps)", "sim.sub": "Haz clic en cualquier segmento de la línea de tiempo",
         "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Pistas DaVinci + QA",
@@ -1651,7 +1671,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "s4.title": "Estándares reales de imagen, sonido y seguridad", "s4.sub": "Cada decisión técnica está pensada para entregar archivos listos para YouTube, Shorts/Reels y salas de montaje profesionales.",
         "sp.v.h": "Vídeo y Subtítulos", "sp.a.h": "Audio y Mezcla Broadcast", "sp.d.h": "Postproducción (DaVinci Resolve)", "sp.s.h": "Arquitectura, Privacidad y Updates",
         "cl.title": "Evolución continua del estudio", "cl.sub": "Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO, instalador multilingüe y suma SHA-256 publicada.",
-        "cl.v13.h": "Pantalla de Carga Cinema Instantánea y Auto-Updater Automático",
+        "cl.v14.h": "Estudio de Voces y Clonación por Personaje (Chatterbox, VoiceStudio, ElevenLabs & Edge-TTS)", "cl.v14.l1": "<strong>Clonación Local sin Cuotas (<code>Chatterbox :8766</code> + <code>VoiceStudio :8080</code>):</strong> autodetecta tu servidor local de clonación, permite iniciarlo en 1 clic, importa muestras de referencia y sintetiza diálogos en <code>ES / EN / PT</code> con control de <code>Exageración</code>, <code>CFG</code> y <code>Temperatura</code>.", "cl.v14.l2": "<strong>Reparto Vocal por Personaje Integrado al Motor:</strong> asigna una muestra clonada (<code>assets/voices/</code>) o motor propio a cada personaje de la Biblia (David, Betsabé, Natán, Saúl, Samuel, Narradora); el motor de episodios aplica cada voz automáticamente con filtro <strong>Claridad Vocal DSP</strong>.", "cl.v14.l3": "<strong>Cabina ADR en Vivo + Preparador de Muestras (-16 LUFS):</strong> limpia silencios, convierte a 24 kHz mono, evalúa la calidad de clonación (<code>6–20 s</code>), muestra forma de onda real y guarda el historial de tomas en <code>output/voices/</code>.", "cl.v13.h": "Pantalla de Carga Cinema Instantánea y Auto-Updater Automático",
         "cl.v13.l1": "<strong>Splash Screen Nativo (&lt; 100 ms):</strong> ventana Win32 sin bordes con arte editorial, visor anamórfico <code>2.39:1</code>, barra dorada animada a 60 fps y estado en vivo en <code>ES / EN / PT</code>.",
         "cl.v13.l2": "<strong>Aviso Automático de Nueva Versión:</strong> comprueba en segundo plano al iniciar y cada 15 minutos; muestra aviso superior para actualizar en 1 clic.",
         "cl.v13.l3": "<strong>Autoatualización Silenciosa con Progreso Real y SHA-256:</strong> descarga el instalador oficial con barra en MB/%, valida <code>SHA256SUMS.txt</code> y reinicia conservando proyectos y claves.",
@@ -1671,7 +1691,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Freno Financiero", "tr3.s": "Modo gratuito $0 y tope max_budget_usd configurable.",
         "tr4.t": "Integridad SHA-256", "tr4.s": "Auto-Updater con respaldo automático y checksum público.",
         "s5.title": "Instalación en Windows y preguntas frecuentes", "s5.sub": "El ejecutable viene listo para abrir en Windows 10/11 con Edge WebView2 integrado. No requiere instalar Python.",
-        "in1.t": "Descarga el instalador oficial (.exe)", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.3.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Descarga el instalador oficial (.exe)", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.4.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
         "in2.t": "Elige idioma y acepta los Términos de Uso", "in2.p": "El asistente de instalación está disponible en <strong>Español, English y Português (Brasil)</strong>, muestra los Términos de Uso (EULA) e instala sin requerir contraseña de administrador.",
         "in3.t": "Accesos directos y FFmpeg automático", "in3.p": "El asistente crea el acceso directo en el Escritorio y el Menú Inicio, registra el desinstalador de Windows y ofrece instalar <code>FFmpeg</code> automáticamente mediante <code>winget</code>.",
         "in4.t": "Abre el Estudio y vincula tus IAs", "in4.p": "Al terminar, el programa se abre listo para usar en Modo Gratuito ($0), o configura tus claves en <strong>Configuración → Claves API (.env)</strong> y vincula MCP en <strong>IAs y MCP</strong>.",
@@ -1684,7 +1704,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "No. El sistema de actualización opera con lista blanca estricta de archivos de código, realiza una copia de seguridad automática en <code>backups/</code>, migra nuevas claves de configuración sin sobrescribir tus ajustes y nunca toca <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code> ni <code>output/</code>.",
         "faq4.q": "¿Cómo evito que una IA o un render largo gaste más presupuesto del previsto?",
         "faq4.a": "En <strong>Configuración → Motores y Presupuesto</strong> puedes fijar un tope en dólares (<code>max_budget_usd</code>). Además, la ejecución separada en Fase 1 (Audio + Keyframes) y Fase 2 (Vídeo + MP4) junto con el botón Cancelar/Pausar te permiten revisar todo antes de consumir créditos de vídeo.",
-        "foot.dl": "Descargar Instalador Windows (.exe · v1.3.0)", "foot.repo": "Repositorio de Documentación y Releases"
+        "foot.dl": "Descargar Instalador Windows (.exe · v1.4.0)", "foot.repo": "Repositorio de Documentación y Releases"
       },
       en: {
         "nav.workflow": "Workflow", "nav.engines": "Engines", "nav.mcp": "MCP Integration", "nav.specs": "Specifications", "nav.changelog": "Changelog", "nav.install": "Install & FAQ", "nav.download": "Download (.exe)",
@@ -1692,9 +1712,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "hero.kicker": "Native Desktop Studio · Windows 10/11",
         "hero.title": "Biblical cinema production, <em>from script to editing suite.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro brings together a Series Bible, structured act-by-act scripting, two-stage cost-controlled rendering, Whisper dialogue verification, 9:16 vertical cuts, and direct DaVinci Resolve export in one local Windows application.",
-        "hero.cta_dl": "Download Windows Installer · v1.3.0", "hero.cta_guide": "Installation Guide & SHA-256",
+        "hero.cta_dl": "Download Windows Installer · v1.4.0", "hero.cta_guide": "Installation Guide & SHA-256",
         "meta.format_k": "Formats:", "meta.lang_k": "UI:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Studio v1.2", "mon.t_insp": "02 · Slide-Over Inspector", "mon.t_batch": "03 · Batch & List View", "mon.t_kb": "04 · Shortcuts & Ctrl+K", "mon.t2": "05 · MCP Hub", "mon.t3": "06 · Settings (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Click to zoom · ← / →",
+        "mon.t_voices": "01 · Voices & Cloning", "mon.t1": "02 · Studio", "mon.t_insp": "02 · Slide-Over Inspector", "mon.t_batch": "03 · Batch & List View", "mon.t_kb": "04 · Shortcuts & Ctrl+K", "mon.t2": "05 · MCP Hub", "mon.t3": "06 · Settings (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Click to zoom · ← / →",
         "cmp.t": "Dark Theme (Cinema) ↔ Light Theme (Editorial)", "cmp.s": "Drag the vertical handle to compare both flash-free built-in themes.", "cmp.dark": "← Dark Theme (Cinema)", "cmp.light": "Light Theme (Editorial) →",
         "sim.h": "Interactive Shot Routing Simulator (24 fps)", "sim.sub": "Click any segment on the 24 fps timeline below",
         "sim.k_free": "Free Mode ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "Local GPU (ComfyUI)", "sim.k_nle": "DaVinci Tracks + QA",
@@ -1741,7 +1761,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Budget Guardrail", "tr3.s": "Zero-cost free mode plus hard max_budget_usd limit.",
         "tr4.t": "SHA-256 Verified", "tr4.s": "Auto-Updater with automatic backups and public checksums.",
         "s5.title": "Windows installation & frequently asked questions", "s5.sub": "Compiled native executable for Windows 10/11 with Edge WebView2. No Python installation required.",
-        "in1.t": "Download official installer (.exe)", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.3.0.exe</code> directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Download official installer (.exe)", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.4.0.exe</code> directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
         "in2.t": "Pick language & accept EULA", "in2.p": "The installer wizard supports <strong>Español, English, and Português (Brasil)</strong>, displays the Terms of Use (EULA), and installs without admin rights.",
         "in3.t": "Shortcuts & auto FFmpeg setup", "in3.p": "Creates Desktop and Start Menu shortcuts, registers Windows Uninstall, and offers optional one-click <code>FFmpeg</code> setup via <code>winget</code>.",
         "in4.t": "Launch Studio & link your AIs", "in4.p": "Opens ready to produce in Free Local Mode ($0), or add API keys in <strong>Settings → API Keys (.env)</strong> and link MCP under <strong>AIs & MCP</strong>.",
@@ -1754,7 +1774,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "No. The Auto-Updater operates on a strict code-only whitelist, takes an automatic backup in <code>backups/</code>, deep-merges new config keys, and never touches <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code>, or <code>output/</code>.",
         "faq4.q": "How do I prevent an AI or a long render from exceeding my budget?",
         "faq4.a": "Set a hard USD cap (<code>max_budget_usd</code>) under <strong>Settings → Engines & Budget</strong>. Plus, splitting execution into Stage 1 (Audio + Keyframes) and Stage 2 (Video + MP4) with safe cancellation lets you review everything first.",
-        "foot.dl": "Download Windows Installer (.exe · v1.3.0)", "foot.repo": "Documentation & Releases Repository"
+        "foot.dl": "Download Windows Installer (.exe · v1.4.0)", "foot.repo": "Documentation & Releases Repository"
       },
       pt: {
         "nav.workflow": "Fluxo de Trabalho", "nav.engines": "Motores", "nav.mcp": "Integração MCP", "nav.specs": "Especificações", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
@@ -1762,9 +1782,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "hero.kicker": "Estúdio Desktop Nativo · Windows 10/11",
         "hero.title": "Produção de cinema bíblico, <em>do roteiro à ilha de edição.</em>",
         "hero.desc": "O BibleCinemaOS Studio Pro reúne em um único aplicativo local a Bíblia de personagens, roteirização por atos, renderização em duas etapas com teto financeiro, auditoria de falas com Whisper, cortes verticais 9:16 e exportação direta para o DaVinci Resolve.",
-        "hero.cta_dl": "Baixar Instalador Windows · v1.3.0", "hero.cta_guide": "Guia de Instalação e SHA-256",
+        "hero.cta_dl": "Baixar Instalador Windows · v1.4.0", "hero.cta_guide": "Guia de Instalação e SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interface:", "meta.mcp_k": "MCP:",
-        "mon.t1": "01 · Estúdio v1.2", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atalhos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configurações (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Clique para ampliar · ← / →",
+        "mon.t_voices": "01 · Vozes e Clonagem", "mon.t1": "02 · Estúdio", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atalhos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configurações (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Clique para ampliar · ← / →",
         "cmp.t": "Tema Escuro (Cinema) ↔ Tema Claro (Editorial)", "cmp.s": "Arraste a barra vertical para comparar os dois temas integrados sem flash.", "cmp.dark": "← Tema Escuro (Cinema)", "cmp.light": "Tema Claro (Editorial) →",
         "sim.h": "Simulador Interativo de Roteamento por Plano (24 fps)", "sim.sub": "Clique em qualquer bloco da linha do tempo abaixo",
         "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Trilhas DaVinci + QA",
@@ -1791,7 +1811,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "s4.title": "Padrões reais de imagem, som e segurança", "s4.sub": "Projetado para entregar arquivos finais prontos para YouTube, Shorts/Reels e ilhas de edição profissionais.",
         "sp.v.h": "Vídeo e Legendas", "sp.a.h": "Mixagem de Áudio Broadcast", "sp.d.h": "Entrega DaVinci Resolve", "sp.s.h": "Arquitetura, Privacidade e Updates",
         "cl.title": "Evolução contínua do estúdio", "cl.sub": "Cada versão é compilada com smoke-test automatizado, validação MCP STDIO, instalador trilíngue e assinatura SHA-256 pública.",
-        "cl.v13.h": "Tela de Carregamento Cinema Instantânea e Auto-Updater Automático",
+        "cl.v14.h": "Estúdio de Vozes e Clonagem por Personagem (Chatterbox, VoiceStudio, ElevenLabs & Edge-TTS)", "cl.v14.l1": "<strong>Clonagem Local sem Cota (<code>Chatterbox :8766</code> + <code>VoiceStudio :8080</code>):</strong> detecta automaticamente seu servidor local de clonagem, inicia em 1 clique, importa referências e sintetiza falas em <code>ES / EN / PT</code> com controle de <code>Exagero</code>, <code>CFG</code> e <code>Temperatura</code>.", "cl.v14.l2": "<strong>Elenco Vocal por Personagem Integrado ao Motor:</strong> vincule uma amostra clonada (<code>assets/voices/</code>) ou motor próprio para cada personagem da Bíblia (Davi, Bate-Seba, Natã, Saul, Samuel, Narradora); o motor de episódios aplica tudo automaticamente com filtro <strong>Clareza Vocal DSP</strong>.", "cl.v14.l3": "<strong>Cabine ADR ao Vivo + Preparador de Amostras (-16 LUFS):</strong> recorta silêncios, converte para 24 kHz mono, avalia qualidade da amostra (<code>6–20 s</code>), exibe forma de onda real e salva o histórico em <code>output/voices/</code>.", "cl.v13.h": "Tela de Carregamento Cinema Instantânea e Auto-Updater Automático",
         "cl.v13.l1": "<strong>Splash Screen Nativo (&lt; 100 ms):</strong> janela Win32 sem bordas com arte editorial, visor anamórfico <code>2.39:1</code>, barra dourada animada a 60 fps e status ao vivo em <code>ES / EN / PT</code>.",
         "cl.v13.l2": "<strong>Aviso Automático de Nova Versão:</strong> verifica silenciosamente ao abrir e a cada 15 minutos; exibe faixa no topo para atualizar com 1 clique.",
         "cl.v13.l3": "<strong>Autoatualização Silenciosa com Progresso Real e SHA-256:</strong> baixa o instalador oficial com progresso em MB/%, valida <code>SHA256SUMS.txt</code> e reinicia já atualizado preservando projetos e chaves.",
@@ -1811,7 +1831,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Freio Financeiro", "tr3.s": "Modo gratuito $0 e teto max_budget_usd configurável.",
         "tr4.t": "Integridade SHA-256", "tr4.s": "Auto-Updater com backup automático e checksum público.",
         "s5.title": "Instalação no Windows e perguntas frequentes", "s5.sub": "Executável nativo compilado para Windows 10/11 com Edge WebView2 integrado. Não exige instalar Python.",
-        "in1.t": "Baixe o instalador oficial (.exe)", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.3.0.exe</code> diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Baixe o instalador oficial (.exe)", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.4.0.exe</code> diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
         "in2.t": "Escolha idioma e aceite os Termos", "in2.p": "O assistente funciona em <strong>Español, English e Português (Brasil)</strong>, exibe os Termos de Uso (EULA) e instala sem exigir senha de administrador.",
         "in3.t": "Atalhos e FFmpeg automático", "in3.p": "Cria atalhos na Área de Trabalho e Menu Iniciar, registra o desinstalador do Windows e oferece instalar o <code>FFmpeg</code> via <code>winget</code>.",
         "in4.t": "Abra o Estúdio e vincule suas IAs", "in4.p": "Ao concluir, abre pronto para usar no Modo Gratuito ($0), ou insira chaves em <strong>Configurações → Chaves API (.env)</strong> e conecte MCP em <strong>IAs & MCP</strong>.",
@@ -1824,7 +1844,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "Não. O Auto-Updater usa lista branca estrita de código, cria backup automático em <code>backups/</code>, migra novas chaves de configuração e nunca apaga <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code> nem <code>output/</code>.",
         "faq4.q": "Como evito que uma IA ou um render longo gaste acima do meu orçamento?",
         "faq4.a": "Em <strong>Configurações → Motores e Orçamento</strong> você define o limite em dólares (<code>max_budget_usd</code>). Além disso, a execução em Etapa 1 (Áudio + Keyframes) e Etapa 2 (Vídeo + MP4) com cancelamento seguro permite revisar tudo antes.",
-        "foot.dl": "Baixar Instalador Windows (.exe · v1.3.0)", "foot.repo": "Repositório de Documentação e Releases"
+        "foot.dl": "Baixar Instalador Windows (.exe · v1.4.0)", "foot.repo": "Repositório de Documentação e Releases"
       }
     };
 
