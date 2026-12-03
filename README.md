@@ -3,15 +3,15 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.4.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.4.0/BibleCinemaOS-Studio-Setup-1.4.0.exe
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.4.0
+- **Descarga directa del Instalador Windows (`.exe` · v1.5.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.5.0/BibleCinemaOS-Studio-Setup-1.5.0.exe
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.5.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![Pantalla de Carga Cinema Instantánea — BibleCinemaOS Studio Pro v1.4.0](docs/assets/splash-v130.png)
+![Pantalla de Carga Cinema Instantánea — BibleCinemaOS Studio Pro v1.5.0](docs/assets/splash-v130.png)
 
-> **Novedades v1.4.0:** Pantalla de carga nativa instantánea (`< 100 ms`, Win32 GDI a 60 fps con visor anamórfico `2.39:1` y barra dorada en vivo), aviso proactivo automático cuando hay una nueva versión disponible y autoatualización silenciosa en 1 clic con descarga en tiempo real (MB/%), validación `SHA-256` y preservación total de tus datos.
+> **Novedades v1.5.0:** Pantalla de carga nativa instantánea (`< 100 ms`, Win32 GDI a 60 fps con visor anamórfico `2.39:1` y barra dorada en vivo), aviso proactivo automático cuando hay una nueva versión disponible y autoatualización silenciosa en 1 clic con descarga en tiempo real (MB/%), validación `SHA-256` y preservación total de tus datos.
 
 ![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
 
@@ -68,14 +68,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.4.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.4.0/BibleCinemaOS-Studio-Setup-1.4.0.exe)** (137,9 MB).
-2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.4.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.4.0):
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.5.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.5.0/BibleCinemaOS-Studio-Setup-1.5.0.exe)** (137,9 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.5.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.5.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.4.0.exe -Algorithm SHA256
-   # Esperado v1.4.0:
-   # 7a48ea76042097fd1c18ab38eb59877f8e37f4a829f389893da49a4a07f27721
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.5.0.exe -Algorithm SHA256
+   # Esperado v1.5.0:
+   # 38ed3a6012049f45abe4c60a49414908f91775b0e47bb0be5283a2ce3d8a9f98
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.4.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente). A partir de la v1.4.0, futuras actualizaciones se detectan y se instalan automáticamente en 1 clic desde la propia aplicación.
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.5.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente). A partir de la v1.5.0, futuras actualizaciones se detectan y se instalan automáticamente en 1 clic desde la propia aplicación.
 
 ---
 
