@@ -3,15 +3,17 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.2.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.2.0/BibleCinemaOS-Studio-Setup-1.2.0.exe
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.2.0
+- **Descarga directa del Instalador Windows (`.exe` · v1.3.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.3.0/BibleCinemaOS-Studio-Setup-1.3.0.exe
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.3.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
+![Pantalla de Carga Cinema Instantánea — BibleCinemaOS Studio Pro v1.3.0](docs/assets/splash-v130.png)
 
-> **Novedades v1.2.0:** Inspector Lateral Deslizante (Slide-Over) con vista previa 16:9 al vivo y navegación `Alt+←/→`, reordenación (`↑`/`↓`) y duplicación de planos en 1 clic, barra flotante de acciones en lote (aprobar o exportar cortes 9:16/16:9), vista Lista Compacta para capítulos largos, Franja de Estado del Estudio, barra de telemetría persistente y guía de atajos (`?`).
+> **Novedades v1.3.0:** Pantalla de carga nativa instantánea (`< 100 ms`, Win32 GDI a 60 fps con visor anamórfico `2.39:1` y barra dorada en vivo), aviso proactivo automático cuando hay una nueva versión disponible y autoatualización silenciosa en 1 clic con descarga en tiempo real (MB/%), validación `SHA-256` y preservación total de tus datos.
+
+![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
 
 ![Inspector Lateral Deslizante — BibleCinemaOS Studio Pro v1.2.0](docs/assets/inspector-drawer.png)
 
@@ -66,14 +68,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.2.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.2.0/BibleCinemaOS-Studio-Setup-1.2.0.exe)** (137,8 MB).
-2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.2.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.2.0):
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.3.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.3.0/BibleCinemaOS-Studio-Setup-1.3.0.exe)** (137,9 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.3.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.3.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.2.0.exe -Algorithm SHA256
-   # Esperado v1.2.0:
-   # f24f0af48316f4085a92264f8d6a3f79fc8cdd11aa98c51217cf22dd79f62597
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.3.0.exe -Algorithm SHA256
+   # Esperado v1.3.0:
+   # 0cece318bd6a14af7b7ae8fb4025fefd19360b68dfe7bab6ab6e844b60e648a1
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.2.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente).
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.3.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente). A partir de la v1.3.0, futuras actualizaciones se detectan y se instalan automáticamente en 1 clic desde la propia aplicación.
 
 ---
 
