@@ -3,15 +3,17 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.6.1):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.6.1/BibleCinemaOS-Studio-Setup-1.6.1.exe
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.6.1
+- **Descarga directa del Instalador Windows (`.exe` · v1.7.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe
+- **Manual Oficial Paso a Paso (PDF · Español, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
+- **Manual Oficial Passo a Passo (PDF · Português, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.7.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![Pantalla de Carga Cinema Instantánea — BibleCinemaOS Studio Pro v1.6.0](docs/assets/splash-v130.png)
+![Manual Oficial Integrado y Verificador de PC — BibleCinemaOS Studio Pro v1.7.0](docs/assets/manual-v170.png)
 
-> **Novedades v1.6.1:** Pantalla de carga nativa instantánea (`< 100 ms`, Win32 GDI a 60 fps con visor anamórfico `2.39:1` y barra dorada en vivo), aviso proactivo automático cuando hay una nueva versión disponible y autoatualización silenciosa en 1 clic con descarga en tiempo real (MB/%), validación `SHA-256` y preservación total de tus datos.
+> **Novedades v1.7.0:** Manual Oficial completo **De Cero al 100 %** integrado dentro del aplicativo (`Alt+9`) y empaquetado en PDF editorial de 12 páginas (`ES` y `PT`, con acceso directo en el Menú Inicio), **Verificación Automática del Ordenador** (detecta CPU, RAM, GPU/CUDA, disco y FFmpeg) y **Asistente de Primer Uso (Onboarding Wizard)** de 2 minutos pensado para usuarios sin conocimientos técnicos.
 
 ![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
 
@@ -68,14 +70,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.6.1.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.6.1/BibleCinemaOS-Studio-Setup-1.6.1.exe)** (157,8 MB).
-2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.6.1](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.6.1):
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.7.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe)** (160,2 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.7.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.7.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.6.1.exe -Algorithm SHA256
-   # Esperado v1.6.1:
-   # dc385ec3547cd23acb7f440e09f41514b15c93af502537f56ae1d9561fcbd45e
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.7.0.exe -Algorithm SHA256
+   # Esperado v1.7.0:
+   # b0c03cf5033859050b2f1fe52dbd7427ba12c62acfb84a0d83347b24998ee531
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.6.1.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos, desinstalador de Windows y opción para instalar FFmpeg vía `winget` automáticamente). A partir de la v1.6.1, futuras actualizaciones se detectan y se instalan automáticamente en 1 clic desde la propia aplicación.
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.7.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos al programa y al Manual Oficial PDF en el Menú Inicio, registra el desinstalador de Windows y ofrece instalar FFmpeg vía `winget` automáticamente).
 
 ---
 

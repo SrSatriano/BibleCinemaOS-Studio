@@ -961,7 +961,7 @@
         <img src="assets/logo.svg" alt="BibleCinemaOS Studio Pro" />
         <div>
           <div class="brand-name">BIBLECINEMA</div>
-          <div class="brand-sub">STUDIO PRO · v1.6.1</div>
+          <div class="brand-sub">STUDIO PRO · v1.7.0</div>
         </div>
       </a>
 
@@ -969,7 +969,7 @@
         <a href="#workflow" data-i="nav.workflow">Flujo de Trabajo</a>
         <a href="#engines" data-i="nav.engines">Motores</a>
         <a href="#mcp" data-i="nav.mcp">Integración MCP</a>
-        <a href="#specs" data-i="nav.specs">Especificaciones</a>
+        <a href="#manual" data-i="nav.manual">Manual PDF</a>
         <a href="#changelog" data-i="nav.changelog">Novedades</a>
         <a href="#install" data-i="nav.install">Instalación</a>
       </nav>
@@ -980,7 +980,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.6.1/BibleCinemaOS-Studio-Setup-1.6.1.exe" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
     <div class="read-rail" id="read-rail"></div>
@@ -1000,7 +1000,8 @@
               BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.6.1/BibleCinemaOS-Studio-Setup-1.6.1.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.6.1</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.7.0</a>
+              <a class="btn" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="hero.cta_manual">Manual Oficial Paso a Paso (PDF)</a>
               <a class="btn" href="#install" data-i="hero.cta_guide">Guía de Instalación y SHA-256</a>
             </div>
             <div class="meta-strip">
@@ -1015,14 +1016,13 @@
         <div class="monitor">
           <div class="monitor-bar">
             <div class="monitor-tabs" role="tablist">
-              <button type="button" class="m-tab active" data-shot="voices" onclick="showShot('voices')" data-i="mon.t_voices">01 · Voces y Clonación</button>
-              <button type="button" class="m-tab" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">02 · Estudio</button>
-              <button type="button" class="m-tab" data-shot="inspector" onclick="showShot('inspector')" data-i="mon.t_insp">02 · Inspector Lateral</button>
-              <button type="button" class="m-tab" data-shot="batch" onclick="showShot('batch')" data-i="mon.t_batch">03 · Lote &amp; Lista</button>
-              <button type="button" class="m-tab" data-shot="shortcuts" onclick="showShot('shortcuts')" data-i="mon.t_kb">04 · Atajos &amp; Ctrl+K</button>
-              <button type="button" class="m-tab" data-shot="mcp" onclick="showShot('mcp')" data-i="mon.t2">05 · Central MCP</button>
-              <button type="button" class="m-tab" data-shot="set_es" onclick="showShot('set_es')" data-i="mon.t3">06 · Configuración (ES)</button>
-              <button type="button" class="m-tab" data-shot="set_en" onclick="showShot('set_en')" data-i="mon.t4">07 · Higgsfield (EN)</button>
+              <button type="button" class="m-tab active" data-shot="studio" onclick="showShot('studio')" data-i="mon.t1">01 · Estudio</button>
+              <button type="button" class="m-tab" data-shot="manual" onclick="showShot('manual')" data-i="mon.t_manual">02 · Manual Oficial</button>
+              <button type="button" class="m-tab" data-shot="clips" onclick="showShot('clips')" data-i="mon.t_clips">03 · Clips &amp; Vegas 15</button>
+              <button type="button" class="m-tab" data-shot="voices" onclick="showShot('voices')" data-i="mon.t_voices">04 · Voces y Clonación</button>
+              <button type="button" class="m-tab" data-shot="inspector" onclick="showShot('inspector')" data-i="mon.t_insp">05 · Inspector</button>
+              <button type="button" class="m-tab" data-shot="mcp" onclick="showShot('mcp')" data-i="mon.t2">06 · Central MCP</button>
+              <button type="button" class="m-tab" data-shot="set_es" onclick="showShot('set_es')" data-i="mon.t3">07 · Configuración</button>
             </div>
             <div style="display:flex; align-items:center; gap:8px;">
               <button type="button" class="mon-nav-btn" onclick="stepShot(-1)" title="Anterior (←)" aria-label="Anterior">←</button>
@@ -1031,7 +1031,7 @@
             </div>
           </div>
           <div class="monitor-viewport" onclick="openLightbox()">
-            <img id="mon-img" src="assets/voices-es.png" alt="BibleCinemaOS Studio Pro" />
+            <img id="mon-img" src="assets/studio-es.png" alt="BibleCinemaOS Studio Pro" />
           </div>
             <div class="monitor-caption">
             <span id="mon-cap"><strong data-i="mon.c1_t">Estudio de Producción:</strong> <span data-i="mon.c1_d">franja de estado en vivo, línea de tiempo 24 fps, estimación de coste en 2 fases y barra de telemetría persistente.</span></span>
@@ -1387,11 +1387,92 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
     </section>
 
     <!-- ================= 05 · HISTORIAL DE VERSIONES (CHANGELOG VIVO) ================= -->
+    <!-- ================= 05 · MANUAL OFICIAL PASO A PASO (PDF) Y DISTRIBUCIÓN GLOBAL ================= -->
+    <section id="manual">
+      <div class="wrap">
+        <div class="sec-grid">
+          <div class="sec-index">
+            <div class="sec-num">05 / MANUAL OFICIAL</div>
+            <h2 data-i="man.title">Manual completo de cero al 100 % (sin tecnicismos)</h2>
+            <p data-i="man.sub">Incluido dentro de la propia aplicación (con verificación automática de tu PC) y listo para descargar o imprimir en formato PDF editorial de 12 páginas.</p>
+          </div>
+
+          <div>
+            <div class="modes-grid" style="margin-bottom:24px;">
+              <div class="mode-col">
+                <div class="mode-tag" data-i="man.c1.tag">EDICIÓN ESPAÑOL (NATIVA)</div>
+                <h3 data-i="man.c1.h">Manual Oficial en Español</h3>
+                <p data-i="man.c1.p">12 páginas ilustradas con capturas reales: requisitos del ordenador, instalación en Windows, Modo $0, canales YouTube, Sony Vegas 15, clonación de voz y MCP.</p>
+                <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap;">
+                  <a class="btn btn-primary btn-sm" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="man.c1.open">Leer PDF (ES)</a>
+                  <a class="btn btn-sm" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" download data-i="man.dl">Descargar PDF</a>
+                </div>
+              </div>
+              <div class="mode-col">
+                <div class="mode-tag" data-i="man.c2.tag">EDIÇÃO PORTUGUÊS (BR/PT)</div>
+                <h3 data-i="man.c2.h">Manual Oficial em Português</h3>
+                <p data-i="man.c2.p">Guia completo passo a passo do zero ao 100%: requisitos do PC, aluguel de GPU na nuvem vs placa física, Google Flow $0, ElevenLabs, Vegas 15 e referência rápida.</p>
+                <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap;">
+                  <a class="btn btn-primary btn-sm" href="manual/Manual-Oficial-BibleCinemaOS-PT.pdf" target="_blank" rel="noopener" data-i="man.c2.open">Ler PDF (PT)</a>
+                  <a class="btn btn-sm" href="manual/Manual-Oficial-BibleCinemaOS-PT.pdf" download data-i="man.dl">Baixar PDF</a>
+                </div>
+              </div>
+              <div class="mode-col">
+                <div class="mode-tag" data-i="man.c3.tag">DISTRIBUCIÓN INTERNACIONAL</div>
+                <h3 data-i="man.c3.h">Licencias y Partners (Europa / Global)</h3>
+                <p data-i="man.c3.p">Arquitectura 100 % local compatible con RGPD (UE), instalador trilingüe y documentación oficial lista para productoras, ministerios y distribuidores autorizados.</p>
+                <ul style="margin-top:10px;">
+                  <li data-i="man.c3.l1"><strong>Creadores / Ministerios:</strong> inicio inmediato en Modo $0 o con tus APIs.</li>
+                  <li data-i="man.c3.l2"><strong>Estudios y Partners:</strong> soporte técnico, marca comercial y despliegues internacionales.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h3 style="margin-top:0;" data-i="man.req.title">Requisitos del Ordenador (Resumen Rápido del Capítulo 01)</h3>
+              <div class="table-wrap" style="margin-top:12px;">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-i="man.req.h1">Perfil de Uso</th>
+                      <th data-i="man.req.h2">CPU y RAM</th>
+                      <th data-i="man.req.h3">Tarjeta Gráfica (GPU)</th>
+                      <th data-i="man.req.h4">Sistema</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Modo Gratuito ($0) / Nube</strong></td>
+                      <td>Intel i5 / Ryzen 5 · 8–16 GB RAM</td>
+                      <td>Cualquiera (integrada o básica de 2 GB)</td>
+                      <td>Windows 10/11 64 bits · 5 GB</td>
+                    </tr>
+                    <tr>
+                      <td><strong>GPU Alquilada (RunPod / Vast.ai)</strong></td>
+                      <td>Cualquier PC estándar · 8–16 GB RAM</td>
+                      <td>RTX 4090 / A100 alquilada por hora en remoto</td>
+                      <td>Windows 10/11 64 bits · Internet</td>
+                    </tr>
+                    <tr>
+                      <td><strong>GPU Física Local 24/7</strong></td>
+                      <td>Intel i7 / Xeon / Ryzen 7 · 32+ GB RAM</td>
+                      <td>NVIDIA RTX con CUDA (12–24 GB VRAM)</td>
+                      <td>Windows 10/11 64 bits · SSD 40+ GB</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="changelog">
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
-            <div class="sec-num">05 / HISTORIAL DE VERSIONES</div>
+            <div class="sec-num">06 / HISTORIAL DE VERSIONES</div>
             <h2 data-i="cl.title">Evolución continua del estudio</h2>
             <p data-i="cl.sub">Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO, instalador multilingüe y suma SHA-256 publicada.</p>
           </div>
@@ -1399,7 +1480,20 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
           <div class="changelog-list">
             <article class="cl-item latest">
               <div class="cl-head">
-                <span class="cl-ver">v1.6.1 · ACTUAL</span>
+                <span class="cl-ver">v1.7.0 · ACTUAL</span>
+                <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-09</span>
+              </div>
+              <h3 data-i="cl.v17.h">Manual Oficial De Cero al 100 % (Integrado + PDF), Verificador de PC y Asistente de Inicio</h3>
+              <ul>
+                <li data-i="cl.v17.l1"><strong>Manual Oficial Interactivo (<code>Alt+9</code>) + PDFs de 12 páginas (ES y PT):</strong> guía completa sin tecnicismos integrada en el programa, empaquetada en el Menú Inicio del instalador y descargable desde esta web.</li>
+                <li data-i="cl.v17.l2"><strong>Verificación Automática del Ordenador (<code>/api/system/specs</code>):</strong> detecta Windows 10/11, CPU, RAM, GPU/CUDA, disco libre y FFmpeg para recomendar el modo ideal ($0, Nube, GPU Alquilada o GPU Física).</li>
+                <li data-i="cl.v17.l3"><strong>Asistente de Primer Uso (Onboarding Wizard):</strong> configuración guiada en 2 minutos al abrir por primera vez para elegir idioma, tema, modo de producción y acceso directo al flujo deseado.</li>
+              </ul>
+            </article>
+
+            <article class="cl-item">
+              <div class="cl-head">
+                <span class="cl-ver">v1.6.1</span>
                 <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-09</span>
               </div>
               <h3>Estudio Reorganizado por Secciones, Importador Directo ($0), Citas y Palabras Destacadas, Clips Limpios y Exportación Sony Vegas 15</h3>
@@ -1496,7 +1590,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
-            <div class="sec-num">06 / INSTALACIÓN Y FAQ</div>
+            <div class="sec-num">07 / INSTALACIÓN Y FAQ</div>
             <h2 data-i="s5.title">Instalación en Windows y preguntas frecuentes</h2>
             <p data-i="s5.sub">El ejecutable viene listo para abrir en Windows 10/11 con Edge WebView2 integrado. No requiere instalar Python.</p>
           </div>
@@ -1513,7 +1607,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
                 <h4 data-i="in1.t">Descarga el instalador oficial (.exe)</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.6.1.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.7.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
@@ -1537,9 +1631,9 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                 <h3 style="margin:0;" data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
                 <button type="button" class="copy-btn" onclick="copyCodeBlock('sha-verify-block', this)" data-i="btn.copy">Copiar</button>
               </div>
-              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.6.1.exe -Algorithm SHA256
-# Esperado v1.6.1 (157,8 MB):
-# dc385ec3547cd23acb7f440e09f41514b15c93af502537f56ae1d9561fcbd45e</pre>
+              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.7.0.exe -Algorithm SHA256
+# Esperado v1.7.0 (160,2 MB):
+# b0c03cf5033859050b2f1fe52dbd7427ba12c62acfb84a0d83347b24998ee531</pre>
             </div>
 
             <details>
@@ -1560,7 +1654,8 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             </details>
 
             <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.6.1/BibleCinemaOS-Studio-Setup-1.6.1.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.6.1)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.7.0)</a>
+              <a class="btn" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="hero.cta_manual">Manual Oficial Paso a Paso (PDF)</a>
               <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="foot.repo">Repositorio de Documentación y Releases</a>
             </div>
           </div>
@@ -1571,9 +1666,10 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
 
   <footer>
     <div class="wrap foot-inner">
-      <div>BibleCinemaOS Studio Pro · v1.6.1 · © 2026 SrSatriano</div>
+      <div>BibleCinemaOS Studio Pro · v1.7.0 · © 2026 SrSatriano</div>
       <div class="foot-links">
-        <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio">GitHub</a>
+        <a href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener">Manual PDF (ES)</a>
+        <a href="manual/Manual-Oficial-BibleCinemaOS-PT.pdf" target="_blank" rel="noopener">Manual PDF (PT)</a>
         <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest">Releases (SHA-256)</a>
         <a href="#changelog" data-i="nav.changelog">Novedades</a>
         <a href="#install" data-i="nav.install">Instalación y FAQ</a>
@@ -1586,8 +1682,20 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
   </div>
 
   <script>
-    const SHOT_ORDER = ["voices", "studio", "inspector", "batch", "shortcuts", "mcp", "set_es", "set_en"];
+    const SHOT_ORDER = ["studio", "manual", "clips", "voices", "inspector", "mcp", "set_es"];
     const SHOTS = {
+      manual: {
+        src: "assets/manual-v170.png",
+        es: ["Manual Oficial Integrado + Verificador de PC (v1.7):", "guía completa de 9 capítulos sin tecnicismos, buscador en vivo, descarga directa de PDF (ES/PT) y diagnóstico automático de CPU, RAM, GPU y FFmpeg."],
+        en: ["Built-In Official Manual + PC Specs Check (v1.7):", "9-chapter plain-language guide, instant search, 1-click PDF launch (ES/PT), and automatic local CPU, RAM, GPU & FFmpeg readiness check."],
+        pt: ["Manual Oficial Embutido + Verificador de PC (v1.7):", "guia completo de 9 capítulos sem tecnês, busca ao vivo, abertura rápida do PDF (ES/PT) e detecção automática de CPU, RAM, GPU e FFmpeg."]
+      },
+      clips: {
+        src: "assets/clips-v160.png",
+        es: ["Estudio de Clips y Transiciones Limpias (v1.6):", "5 plantillas cinematográficas en 1 clic (incluyendo Bosque Azul 8s con barrido óptico bokeh) exportando MP4 1080p 24fps limpios para Sony Vegas 15."],
+        en: ["Clean Clips & Transitions Studio (v1.6):", "5 one-click cinema templates (including 8s Blue-Hour Forest Trunk Wipe) rendering clean 1080p 24fps MP4s ready for Sony Vegas 15."],
+        pt: ["Estúdio de Clipes e Transições Limpas (v1.6):", "5 modelos cinematográficos 1 clique (incluindo Bosque Azul 8s com barrido óptico bokeh) exportando MP4 1080p 24fps limpos para o Sony Vegas 15."]
+      },
       voices: {
         src: "assets/voices-es.png",
         es: ["Estudio de Voces y Clonación (v1.4):", "clonación local sin cuotas con Voz Offline (Chatterbox :8766) y VoiceStudio, reparto vocal por personaje en la Biblia, limpiador de muestras (-16 LUFS) y cabina ADR con forma de onda en vivo."],
@@ -1663,14 +1771,25 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
 
     const TEXT = {
       es: {
-        "nav.workflow": "Flujo de Trabajo", "nav.engines": "Motores", "nav.mcp": "Integración MCP", "nav.specs": "Especificaciones", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
+        "nav.workflow": "Flujo de Trabajo", "nav.engines": "Motores", "nav.mcp": "Integración MCP", "nav.manual": "Manual PDF", "nav.specs": "Especificaciones", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
         "hero.kicker": "Estudio de Escritorio Nativo · Windows 10/11",
         "hero.title": "Producción de cine bíblico, <em>del guion a la sala de montaje.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.",
-        "hero.cta_dl": "Descargar Instalador Windows · v1.6.1", "hero.cta_guide": "Guía de Instalación y SHA-256",
+        "hero.cta_dl": "Descargar Instalador Windows · v1.7.0", "hero.cta_manual": "Manual Oficial Paso a Paso (PDF)", "hero.cta_guide": "Guía de Instalación y SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interfaz:", "meta.mcp_k": "MCP:",
-        "mon.t_voices": "01 · Voces y Clonación", "mon.t1": "02 · Estudio", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atajos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configuración (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Haz clic para ampliar · ← / →",
+        "mon.t_manual": "02 · Manual Oficial", "mon.t_clips": "03 · Clips & Vegas 15", "mon.t_voices": "04 · Voces y Clonación", "mon.t1": "01 · Estudio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Lote & Lista", "mon.t_kb": "Atajos & Ctrl+K", "mon.t2": "06 · Central MCP", "mon.t3": "07 · Configuración", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Haz clic para ampliar · ← / →",
+        "man.title": "Manual completo de cero al 100 % (sin tecnicismos)", "man.sub": "Incluido dentro de la propia aplicación (con verificación automática de tu PC) y listo para descargar o imprimir en formato PDF editorial de 12 páginas.",
+        "man.c1.tag": "EDICIÓN ESPAÑOL (NATIVA)", "man.c1.h": "Manual Oficial en Español", "man.c1.p": "12 páginas ilustradas con capturas reales: requisitos del ordenador, instalación en Windows, Modo $0, canales YouTube, Sony Vegas 15, clonación de voz y MCP.", "man.c1.open": "Leer PDF (ES)",
+        "man.c2.tag": "EDIÇÃO PORTUGUÊS (BR/PT)", "man.c2.h": "Manual Oficial em Português", "man.c2.p": "Guia completo passo a passo do zero ao 100%: requisitos do PC, aluguel de GPU na nuvem vs placa física, Google Flow $0, ElevenLabs, Vegas 15 e referência rápida.", "man.c2.open": "Ler PDF (PT)",
+        "man.dl": "Descargar PDF",
+        "man.c3.tag": "DISTRIBUCIÓN INTERNACIONAL", "man.c3.h": "Licencias y Partners (Europa / Global)", "man.c3.p": "Arquitectura 100 % local compatible con RGPD (UE), instalador trilingüe y documentación oficial lista para productoras, ministerios y distribuidores autorizados.",
+        "man.c3.l1": "<strong>Creadores / Ministerios:</strong> inicio inmediato en Modo $0 o con tus APIs.", "man.c3.l2": "<strong>Estudios y Partners:</strong> soporte técnico, marca comercial y despliegues internacionales.",
+        "man.req.title": "Requisitos del Ordenador (Resumen Rápido del Capítulo 01)", "man.req.h1": "Perfil de Uso", "man.req.h2": "CPU y RAM", "man.req.h3": "Tarjeta Gráfica (GPU)", "man.req.h4": "Sistema",
+        "cl.v17.h": "Manual Oficial De Cero al 100 % (Integrado + PDF), Verificador de PC y Asistente de Inicio",
+        "cl.v17.l1": "<strong>Manual Oficial Interactivo (<code>Alt+9</code>) + PDFs de 12 páginas (ES y PT):</strong> guía completa sin tecnicismos integrada en el programa, empaquetada en el Menú Inicio del instalador y descargable desde esta web.",
+        "cl.v17.l2": "<strong>Verificación Automática del Ordenador (<code>/api/system/specs</code>):</strong> detecta Windows 10/11, CPU, RAM, GPU/CUDA, disco libre y FFmpeg para recomendar el modo ideal ($0, Nube, GPU Alquilada o GPU Física).",
+        "cl.v17.l3": "<strong>Asistente de Primer Uso (Onboarding Wizard):</strong> configuración guiada en 2 minutos al abrir por primera vez para elegir idioma, tema, modo de producción y acceso directo al flujo deseado.",
         "cmp.t": "Tema Oscuro (Cine) ↔ Tema Claro (Editorial)", "cmp.s": "Arrastra la barra vertical para comparar ambos temas integrados sin parpadeo.", "cmp.dark": "← Tema Oscuro (Cine)", "cmp.light": "Tema Claro (Editorial) →",
         "sim.h": "Simulador Interactivo de Enrutamiento por Plano (24 fps)", "sim.sub": "Haz clic en cualquier segmento de la línea de tiempo",
         "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Pistas DaVinci + QA",
@@ -1717,7 +1836,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Freno Financiero", "tr3.s": "Modo gratuito $0 y tope max_budget_usd configurable.",
         "tr4.t": "Integridad SHA-256", "tr4.s": "Auto-Updater con respaldo automático y checksum público.",
         "s5.title": "Instalación en Windows y preguntas frecuentes", "s5.sub": "El ejecutable viene listo para abrir en Windows 10/11 con Edge WebView2 integrado. No requiere instalar Python.",
-        "in1.t": "Descarga el instalador oficial (.exe)", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.6.1.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Descarga el instalador oficial (.exe)", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.7.0.exe</code> directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
         "in2.t": "Elige idioma y acepta los Términos de Uso", "in2.p": "El asistente de instalación está disponible en <strong>Español, English y Português (Brasil)</strong>, muestra los Términos de Uso (EULA) e instala sin requerir contraseña de administrador.",
         "in3.t": "Accesos directos y FFmpeg automático", "in3.p": "El asistente crea el acceso directo en el Escritorio y el Menú Inicio, registra el desinstalador de Windows y ofrece instalar <code>FFmpeg</code> automáticamente mediante <code>winget</code>.",
         "in4.t": "Abre el Estudio y vincula tus IAs", "in4.p": "Al terminar, el programa se abre listo para usar en Modo Gratuito ($0), o configura tus claves en <strong>Configuración → Claves API (.env)</strong> y vincula MCP en <strong>IAs y MCP</strong>.",
@@ -1730,17 +1849,28 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "No. El sistema de actualización opera con lista blanca estricta de archivos de código, realiza una copia de seguridad automática en <code>backups/</code>, migra nuevas claves de configuración sin sobrescribir tus ajustes y nunca toca <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code> ni <code>output/</code>.",
         "faq4.q": "¿Cómo evito que una IA o un render largo gaste más presupuesto del previsto?",
         "faq4.a": "En <strong>Configuración → Motores y Presupuesto</strong> puedes fijar un tope en dólares (<code>max_budget_usd</code>). Además, la ejecución separada en Fase 1 (Audio + Keyframes) y Fase 2 (Vídeo + MP4) junto con el botón Cancelar/Pausar te permiten revisar todo antes de consumir créditos de vídeo.",
-        "foot.dl": "Descargar Instalador Windows (.exe · v1.6.1)", "foot.repo": "Repositorio de Documentación y Releases"
+        "foot.dl": "Descargar Instalador Windows (.exe · v1.7.0)", "foot.repo": "Repositorio de Documentación y Releases"
       },
       en: {
-        "nav.workflow": "Workflow", "nav.engines": "Engines", "nav.mcp": "MCP Integration", "nav.specs": "Specifications", "nav.changelog": "Changelog", "nav.install": "Install & FAQ", "nav.download": "Download (.exe)",
+        "nav.workflow": "Workflow", "nav.engines": "Engines", "nav.mcp": "MCP Integration", "nav.manual": "Manual PDF", "nav.specs": "Specifications", "nav.changelog": "Changelog", "nav.install": "Install & FAQ", "nav.download": "Download (.exe)",
         "btn.copy": "Copy", "btn.copied": "Copied ✓",
         "hero.kicker": "Native Desktop Studio · Windows 10/11",
         "hero.title": "Biblical cinema production, <em>from script to editing suite.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro brings together a Series Bible, structured act-by-act scripting, two-stage cost-controlled rendering, Whisper dialogue verification, 9:16 vertical cuts, and direct DaVinci Resolve export in one local Windows application.",
-        "hero.cta_dl": "Download Windows Installer · v1.6.1", "hero.cta_guide": "Installation Guide & SHA-256",
+        "hero.cta_dl": "Download Windows Installer · v1.7.0", "hero.cta_manual": "Official User Manual (PDF)", "hero.cta_guide": "Installation Guide & SHA-256",
         "meta.format_k": "Formats:", "meta.lang_k": "UI:", "meta.mcp_k": "MCP:",
-        "mon.t_voices": "01 · Voices & Cloning", "mon.t1": "02 · Studio", "mon.t_insp": "02 · Slide-Over Inspector", "mon.t_batch": "03 · Batch & List View", "mon.t_kb": "04 · Shortcuts & Ctrl+K", "mon.t2": "05 · MCP Hub", "mon.t3": "06 · Settings (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Click to zoom · ← / →",
+        "mon.t_manual": "02 · Official Manual", "mon.t_clips": "03 · Clips & Vegas 15", "mon.t_voices": "04 · Voices & Cloning", "mon.t1": "01 · Studio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Batch & List", "mon.t_kb": "Shortcuts & Ctrl+K", "mon.t2": "06 · MCP Hub", "mon.t3": "07 · Settings", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Click to zoom · ← / →",
+        "man.title": "Zero-to-100% Official Manual (plain language)", "man.sub": "Embedded directly inside the app (with automatic local PC readiness checks) and downloadable as a print-ready 12-page PDF handbook.",
+        "man.c1.tag": "SPANISH EDITION (NATIVE)", "man.c1.h": "Official Manual — Español", "man.c1.p": "12 illustrated pages with real app screenshots: PC specs, Windows setup, Free ($0) Mode, YouTube workflows, Sony Vegas 15, voice cloning, and MCP.", "man.c1.open": "Open PDF (ES)",
+        "man.c2.tag": "PORTUGUESE EDITION", "man.c2.h": "Official Manual — Português", "man.c2.p": "Complete beginner-to-pro handbook: hardware requirements, cloud GPU rental vs physical GPU, Google Flow $0, ElevenLabs, Vegas 15, and quick reference.", "man.c2.open": "Open PDF (PT)",
+        "man.dl": "Download PDF",
+        "man.c3.tag": "GLOBAL DISTRIBUTION", "man.c3.h": "Licensing & Partners (Europe / Worldwide)", "man.c3.p": "100% local GDPR-ready architecture, trilingual Windows installer, and official documentation built for studios, ministries, and international distributors.",
+        "man.c3.l1": "<strong>Creators & Ministries:</strong> start immediately in $0 Mode or with your APIs.", "man.c3.l2": "<strong>Studios & Partners:</strong> commercial licensing, technical support & global rollout.",
+        "man.req.title": "PC Requirements (Chapter 01 Quick Summary)", "man.req.h1": "Production Profile", "man.req.h2": "CPU & RAM", "man.req.h3": "Graphics Card (GPU)", "man.req.h4": "OS & Storage",
+        "cl.v17.h": "Zero-to-100% Official Manual (Built-In + PDF), PC Specs Check & Onboarding Wizard",
+        "cl.v17.l1": "<strong>Interactive In-App Manual (<code>Alt+9</code>) + 12-Page Editorial PDFs (ES & PT):</strong> plain-English handbook built into the studio, Start Menu shortcuts, and direct web download.",
+        "cl.v17.l2": "<strong>Automatic Local PC Check (<code>/api/system/specs</code>):</strong> detects Windows 10/11, CPU, RAM, GPU/CUDA, free disk, and FFmpeg to recommend the ideal mode ($0, Cloud, Rental GPU, or Local GPU).",
+        "cl.v17.l3": "<strong>First-Run Onboarding Wizard:</strong> 2-minute guided setup on first launch to choose language, theme, production mode, and jump straight into your workflow.",
         "cmp.t": "Dark Theme (Cinema) ↔ Light Theme (Editorial)", "cmp.s": "Drag the vertical handle to compare both flash-free built-in themes.", "cmp.dark": "← Dark Theme (Cinema)", "cmp.light": "Light Theme (Editorial) →",
         "sim.h": "Interactive Shot Routing Simulator (24 fps)", "sim.sub": "Click any segment on the 24 fps timeline below",
         "sim.k_free": "Free Mode ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "Local GPU (ComfyUI)", "sim.k_nle": "DaVinci Tracks + QA",
@@ -1787,7 +1917,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Budget Guardrail", "tr3.s": "Zero-cost free mode plus hard max_budget_usd limit.",
         "tr4.t": "SHA-256 Verified", "tr4.s": "Auto-Updater with automatic backups and public checksums.",
         "s5.title": "Windows installation & frequently asked questions", "s5.sub": "Compiled native executable for Windows 10/11 with Edge WebView2. No Python installation required.",
-        "in1.t": "Download official installer (.exe)", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.6.1.exe</code> directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Download official installer (.exe)", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.7.0.exe</code> directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
         "in2.t": "Pick language & accept EULA", "in2.p": "The installer wizard supports <strong>Español, English, and Português (Brasil)</strong>, displays the Terms of Use (EULA), and installs without admin rights.",
         "in3.t": "Shortcuts & auto FFmpeg setup", "in3.p": "Creates Desktop and Start Menu shortcuts, registers Windows Uninstall, and offers optional one-click <code>FFmpeg</code> setup via <code>winget</code>.",
         "in4.t": "Launch Studio & link your AIs", "in4.p": "Opens ready to produce in Free Local Mode ($0), or add API keys in <strong>Settings → API Keys (.env)</strong> and link MCP under <strong>AIs & MCP</strong>.",
@@ -1800,17 +1930,28 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "No. The Auto-Updater operates on a strict code-only whitelist, takes an automatic backup in <code>backups/</code>, deep-merges new config keys, and never touches <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code>, or <code>output/</code>.",
         "faq4.q": "How do I prevent an AI or a long render from exceeding my budget?",
         "faq4.a": "Set a hard USD cap (<code>max_budget_usd</code>) under <strong>Settings → Engines & Budget</strong>. Plus, splitting execution into Stage 1 (Audio + Keyframes) and Stage 2 (Video + MP4) with safe cancellation lets you review everything first.",
-        "foot.dl": "Download Windows Installer (.exe · v1.6.1)", "foot.repo": "Documentation & Releases Repository"
+        "foot.dl": "Download Windows Installer (.exe · v1.7.0)", "foot.repo": "Documentation & Releases Repository"
       },
       pt: {
-        "nav.workflow": "Fluxo de Trabalho", "nav.engines": "Motores", "nav.mcp": "Integração MCP", "nav.specs": "Especificações", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
+        "nav.workflow": "Fluxo de Trabalho", "nav.engines": "Motores", "nav.mcp": "Integração MCP", "nav.manual": "Manual PDF", "nav.specs": "Especificações", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
         "hero.kicker": "Estúdio Desktop Nativo · Windows 10/11",
         "hero.title": "Produção de cinema bíblico, <em>do roteiro à ilha de edição.</em>",
         "hero.desc": "O BibleCinemaOS Studio Pro reúne em um único aplicativo local a Bíblia de personagens, roteirização por atos, renderização em duas etapas com teto financeiro, auditoria de falas com Whisper, cortes verticais 9:16 e exportação direta para o DaVinci Resolve.",
-        "hero.cta_dl": "Baixar Instalador Windows · v1.6.1", "hero.cta_guide": "Guia de Instalação e SHA-256",
+        "hero.cta_dl": "Baixar Instalador Windows · v1.7.0", "hero.cta_manual": "Manual Oficial Passo a Passo (PDF)", "hero.cta_guide": "Guia de Instalação e SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interface:", "meta.mcp_k": "MCP:",
-        "mon.t_voices": "01 · Vozes e Clonagem", "mon.t1": "02 · Estúdio", "mon.t_insp": "02 · Inspector Lateral", "mon.t_batch": "03 · Lote & Lista", "mon.t_kb": "04 · Atalhos & Ctrl+K", "mon.t2": "05 · Central MCP", "mon.t3": "06 · Configurações (ES)", "mon.t4": "07 · Higgsfield (EN)", "mon.zoom": "Clique para ampliar · ← / →",
+        "mon.t_manual": "02 · Manual Oficial", "mon.t_clips": "03 · Clipes & Vegas 15", "mon.t_voices": "04 · Vozes e Clonagem", "mon.t1": "01 · Estúdio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Lote & Lista", "mon.t_kb": "Atalhos & Ctrl+K", "mon.t2": "06 · Central MCP", "mon.t3": "07 · Configurações", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Clique para ampliar · ← / →",
+        "man.title": "Manual completo do zero ao 100% (sem tecnês)", "man.sub": "Integrado dentro do próprio aplicativo (com verificação automática do seu PC) e pronto para baixar ou imprimir em PDF editorial de 12 páginas.",
+        "man.c1.tag": "EDIÇÃO ESPANHOL (NATIVA)", "man.c1.h": "Manual Oficial em Espanhol", "man.c1.p": "12 páginas ilustradas com capturas reais: requisitos do PC, instalação no Windows, Modo $0, canais YouTube, Sony Vegas 15, clonagem de voz e MCP.", "man.c1.open": "Abrir PDF (ES)",
+        "man.c2.tag": "EDIÇÃO PORTUGUÊS (BR/PT)", "man.c2.h": "Manual Oficial em Português", "man.c2.p": "Guia completo passo a passo do zero ao 100%: requisitos do PC, aluguel de GPU na nuvem vs placa física, Google Flow $0, ElevenLabs, Vegas 15 e referência rápida.", "man.c2.open": "Abrir PDF (PT)",
+        "man.dl": "Baixar PDF",
+        "man.c3.tag": "DISTRIBUIÇÃO INTERNACIONAL", "man.c3.h": "Licenças e Parceiros (Europa / Global)", "man.c3.p": "Arquitetura 100% local compatível com RGPD/LGPD, instalador trilíngue e documentação oficial pronta para produtoras, ministérios e distribuidores autorizados.",
+        "man.c3.l1": "<strong>Criadores e Ministérios:</strong> início imediato no Modo $0 ou com suas APIs.", "man.c3.l2": "<strong>Estúdios e Distribuidores:</strong> licenciamento comercial, suporte técnico e escala global.",
+        "man.req.title": "Requisitos do Computador (Resumo Rápido do Capítulo 01)", "man.req.h1": "Perfil de Produção", "man.req.h2": "CPU e RAM", "man.req.h3": "Placa de Vídeo (GPU)", "man.req.h4": "Sistema",
+        "cl.v17.h": "Manual Oficial Do Zero ao 100% (Integrado + PDF), Verificador de PC e Assistente de Início",
+        "cl.v17.l1": "<strong>Manual Oficial Interativo (<code>Alt+9</code>) + PDFs de 12 páginas (ES e PT):</strong> guia completo sem tecnês embutido no app, atalho no Menu Iniciar e download direto neste site.",
+        "cl.v17.l2": "<strong>Verificação Automática do Computador (<code>/api/system/specs</code>):</strong> detecta Windows 10/11, CPU, RAM, GPU/CUDA, espaço livre e FFmpeg recomendando o modo ideal ($0, Nuvem, GPU Alugada ou Física).",
+        "cl.v17.l3": "<strong>Assistente de Primeiro Uso (Onboarding Wizard):</strong> configuração guiada em 2 minutos ao abrir pela primeira vez escolhendo idioma, tema, modo de produção e destino inicial.",
         "cmp.t": "Tema Escuro (Cinema) ↔ Tema Claro (Editorial)", "cmp.s": "Arraste a barra vertical para comparar os dois temas integrados sem flash.", "cmp.dark": "← Tema Escuro (Cinema)", "cmp.light": "Tema Claro (Editorial) →",
         "sim.h": "Simulador Interativo de Roteamento por Plano (24 fps)", "sim.sub": "Clique em qualquer bloco da linha do tempo abaixo",
         "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Trilhas DaVinci + QA",
@@ -1857,7 +1998,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "tr3.t": "Freio Financeiro", "tr3.s": "Modo gratuito $0 e teto max_budget_usd configurável.",
         "tr4.t": "Integridade SHA-256", "tr4.s": "Auto-Updater com backup automático e checksum público.",
         "s5.title": "Instalação no Windows e perguntas frequentes", "s5.sub": "Executável nativo compilado para Windows 10/11 com Edge WebView2 integrado. Não exige instalar Python.",
-        "in1.t": "Baixe o instalador oficial (.exe)", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.6.1.exe</code> diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Baixe o instalador oficial (.exe)", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.7.0.exe</code> diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
         "in2.t": "Escolha idioma e aceite os Termos", "in2.p": "O assistente funciona em <strong>Español, English e Português (Brasil)</strong>, exibe os Termos de Uso (EULA) e instala sem exigir senha de administrador.",
         "in3.t": "Atalhos e FFmpeg automático", "in3.p": "Cria atalhos na Área de Trabalho e Menu Iniciar, registra o desinstalador do Windows e oferece instalar o <code>FFmpeg</code> via <code>winget</code>.",
         "in4.t": "Abra o Estúdio e vincule suas IAs", "in4.p": "Ao concluir, abre pronto para usar no Modo Gratuito ($0), ou insira chaves em <strong>Configurações → Chaves API (.env)</strong> e conecte MCP em <strong>IAs & MCP</strong>.",
@@ -1870,7 +2011,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
         "faq3.a": "Não. O Auto-Updater usa lista branca estrita de código, cria backup automático em <code>backups/</code>, migra novas chaves de configuração e nunca apaga <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>assets/</code>, <code>work/</code> nem <code>output/</code>.",
         "faq4.q": "Como evito que uma IA ou um render longo gaste acima do meu orçamento?",
         "faq4.a": "Em <strong>Configurações → Motores e Orçamento</strong> você define o limite em dólares (<code>max_budget_usd</code>). Além disso, a execução em Etapa 1 (Áudio + Keyframes) e Etapa 2 (Vídeo + MP4) com cancelamento seguro permite revisar tudo antes.",
-        "foot.dl": "Baixar Instalador Windows (.exe · v1.6.1)", "foot.repo": "Repositório de Documentação e Releases"
+        "foot.dl": "Baixar Instalador Windows (.exe · v1.7.0)", "foot.repo": "Repositório de Documentação e Releases"
       }
     };
 
