@@ -3,19 +3,20 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.7.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe
+- **Descarga directa del Instalador Windows (`.exe` · v1.9.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-Setup-1.9.2.exe
+- **Paquete Portátil Windows (`.zip` · v1.9.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-v1.9.2-Windows.zip
 - **Manual Oficial Paso a Paso (PDF · Español, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
 - **Manual Oficial Passo a Passo (PDF · Português, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.7.0
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.9.2
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![Manual Oficial Integrado y Verificador de PC — BibleCinemaOS Studio Pro v1.7.0](docs/assets/manual-v170.png)
+![Palco 3D, Copiloto Director y Grafo de Nodos — BibleCinemaOS Studio Pro v1.9.2](docs/assets/stage3d-v192.png)
 
-> **Novedades v1.7.0:** Manual Oficial completo **De Cero al 100 %** integrado dentro del aplicativo (`Alt+9`) y empaquetado en PDF editorial de 12 páginas (`ES` y `PT`, con acceso directo en el Menú Inicio), **Verificación Automática del Ordenador** (detecta CPU, RAM, GPU/CUDA, disco y FFmpeg) y **Asistente de Primer Uso (Onboarding Wizard)** de 2 minutos pensado para usuarios sin conocimientos técnicos.
+> **Novedades v1.9.2:** Nueva estación nativa **Tauri 2.0 + Dockview (7 Salas Pro NLE + Ventanas Pop-Out para 2ª Pantalla)**, proyectos 100 % aislados en **SQLite** con 6 paquetes de estilo, **Palco 3D interactivo (Three.js)** con lentes 24–85 mm y captura PNG, **Copiloto Director IA**, **Academia de Cine en 3 niveles**, monitor WebGL **PixiJS v8** con color y línea de tiempo 24 fps, **Wavesurfer.js** + Fish.audio, **OpenTimelineIO (`.otio` + Vegas `.edl`)** y **FFmpeg/FFprobe embutidos** de fábrica.
 
-![Estudio de Producción — BibleCinemaOS Studio Pro](docs/assets/studio-es.png)
+![Sala de Corte WebGL + Línea de Tiempo 24 fps — BibleCinemaOS Studio Pro v1.9.2](docs/assets/cut-pixi-v192.png)
 
 ![Inspector Lateral Deslizante — BibleCinemaOS Studio Pro v1.2.0](docs/assets/inspector-drawer.png)
 
