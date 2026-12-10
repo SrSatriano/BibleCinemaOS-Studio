@@ -961,7 +961,7 @@
         <img src="assets/logo.svg" alt="BibleCinemaOS Studio Pro" />
         <div>
           <div class="brand-name">BIBLECINEMA</div>
-          <div class="brand-sub">STUDIO PRO · v1.8.0</div>
+          <div class="brand-sub">STUDIO PRO · v1.9.0</div>
         </div>
       </a>
 
@@ -980,7 +980,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.8.0/BibleCinemaOS-Studio-Setup-1.8.0.exe" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.0/BibleCinemaOS-Studio-Setup-1.9.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
     <div class="read-rail" id="read-rail"></div>
@@ -1000,8 +1000,8 @@
               BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.8.0/BibleCinemaOS-Studio-Setup-1.8.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.8.0</a>
-              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.8.0/BibleCinemaOS-Studio-v1.8.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.8.0)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.0/BibleCinemaOS-Studio-Setup-1.9.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.9.0</a>
+              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.0/BibleCinemaOS-Studio-v1.9.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.9.0)</a>
               <a class="btn" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="hero.cta_manual">Manual Oficial Paso a Paso (PDF)</a>
               <a class="btn" href="#install" data-i="hero.cta_guide">Guía de Instalación y SHA-256</a>
             </div>
@@ -1481,7 +1481,20 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
           <div class="changelog-list">
             <article class="cl-item latest">
               <div class="cl-head">
-                <span class="cl-ver">v1.8.0 · ACTUAL</span>
+                <span class="cl-ver">v1.9.0 · ACTUAL</span>
+                <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-10</span>
+              </div>
+              <h3 data-i="cl.v19.h">Google Flow Nativo (Edge sin Playwright), Fish.audio, Fichas Visuales de Localizaciones, Arranque Anti-Antivirus y Logs Estructurados</h3>
+              <ul>
+                <li data-i="cl.v19.l1"><strong>Google Flow <code>$0</code> 100 % Nativo en el Ejecutable (Edge CDP):</strong> elimina por completo la dependencia de Playwright dentro del <code>.exe</code> compilado — ahora el inicio de sesión y la generación automática funcionan de fábrica con Microsoft Edge en Windows, con mensajes 100 % en español.</li>
+                <li data-i="cl.v19.l2"><strong>Integración Nativa de Fish.audio + Fichas Visuales de Localizaciones:</strong> nuevo motor de voces IA y clonación con plan gratuito (<code>FISH_AUDIO_API_KEY</code>) y tarjetas visuales en <em>Localizaciones Fijas</em> con descripción, iluminación y fotos de referencia que se adjuntan automáticamente a cada escena (y corrección total del guardado de la Biblia).</li>
+                <li data-i="cl.v19.l3"><strong>Arranque Robusto (60 s), Higgsfield Corregido y Logs por Usuario en Diagnóstico:</strong> corregido el cierre silencioso tras instalar cuando el antivirus escanea el ejecutable, corregido el falso fallo <code>HTTP 405</code> al probar Higgsfield y añadido registro automático de errores saneado (<code>studio_events.log</code>) dentro de <em>Diagnóstico (.zip)</em>.</li>
+              </ul>
+            </article>
+
+            <article class="cl-item">
+              <div class="cl-head">
+                <span class="cl-ver">v1.8.0</span>
                 <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--muted);">2026-12-09</span>
               </div>
               <h3 data-i="cl.v18.h">Estética Estación Pro NLE, Generador de Música Integrado, Auto-Updater Corregido, Multi-IA (Gemini/Claude/OpenAI) y 100 % Español</h3>
@@ -1621,7 +1634,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
                 <h4 data-i="in1.t">Descarga el instalador oficial (.exe)</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.8.0.exe</code> (o el paquete portátil <code>BibleCinemaOS-Studio-v1.8.0-Windows.zip</code>) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.9.0.exe</code> (o el paquete portátil <code>BibleCinemaOS-Studio-v1.9.0-Windows.zip</code>) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
@@ -1645,13 +1658,13 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                 <h3 style="margin:0;" data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
                 <button type="button" class="copy-btn" onclick="copyCodeBlock('sha-verify-block', this)" data-i="btn.copy">Copiar</button>
               </div>
-              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.8.0.exe -Algorithm SHA256
-# Esperado v1.8.0 Instalador (.exe · 167,6 MB):
-# e79642d9f6303f261dd4a48b8dc3838e60f3aaf32b0199f49fe01e5b3ef9e3e4
+              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.9.0.exe -Algorithm SHA256
+# Esperado v1.9.0 Instalador (.exe · 159,8 MB):
+# 807e61ebfc69bda4eac92120644381cbddf4be556834746a9f370c8e646cec9b
 
-Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
-# Esperado v1.8.0 Paquete Portátil (.zip · 219,4 MB):
-# 362429a7d6e852e7d99c822178db1373cb2221a18049d4a4f422238462e19e05</pre>
+Get-FileHash .\BibleCinemaOS-Studio-v1.9.0-Windows.zip -Algorithm SHA256
+# Esperado v1.9.0 Paquete Portátil (.zip · 209,4 MB):
+# 7f40c175973c13fe80e13ec6984a5403e9f9c24a39f0e36ed7974782ceead832</pre>
             </div>
 
             <details>
@@ -1676,8 +1689,8 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
             </details>
 
             <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.8.0/BibleCinemaOS-Studio-Setup-1.8.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.8.0)</a>
-              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.8.0/BibleCinemaOS-Studio-v1.8.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.8.0)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.0/BibleCinemaOS-Studio-Setup-1.9.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.9.0)</a>
+              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.0/BibleCinemaOS-Studio-v1.9.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.9.0)</a>
               <a class="btn" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="hero.cta_manual">Manual Oficial Paso a Paso (PDF)</a>
               <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio" data-i="foot.repo">Repositorio de Documentación y Releases</a>
             </div>
@@ -1689,7 +1702,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
 
   <footer>
     <div class="wrap foot-inner">
-      <div>BibleCinemaOS Studio Pro · v1.8.0 · © 2026 SrSatriano</div>
+      <div>BibleCinemaOS Studio Pro · v1.9.0 · © 2026 SrSatriano</div>
       <div class="foot-links">
         <a href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener">Manual PDF (ES)</a>
         <a href="manual/Manual-Oficial-BibleCinemaOS-PT.pdf" target="_blank" rel="noopener">Manual PDF (PT)</a>
@@ -1799,7 +1812,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "hero.kicker": "Estudio de Escritorio Nativo · Windows 10/11",
         "hero.title": "Producción de cine bíblico, <em>del guion a la sala de montaje.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro reúne en una sola aplicación local la Biblia de personajes, el guion estructurado por actos, el renderizado en dos fases con control de gasto, la auditoría de diálogos con Whisper, los cortes verticales 9:16 y la exportación directa a DaVinci Resolve.",
-        "hero.cta_dl": "Descargar Instalador Windows · v1.8.0", "hero.cta_zip": "Paquete Portátil (.zip · v1.8.0)", "hero.cta_manual": "Manual Oficial Paso a Paso (PDF)", "hero.cta_guide": "Guía de Instalación y SHA-256",
+        "hero.cta_dl": "Descargar Instalador Windows · v1.9.0", "hero.cta_zip": "Paquete Portátil (.zip · v1.9.0)", "hero.cta_manual": "Manual Oficial Paso a Paso (PDF)", "hero.cta_guide": "Guía de Instalación y SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interfaz:", "meta.mcp_k": "MCP:",
         "mon.t_manual": "02 · Manual Oficial", "mon.t_clips": "03 · Clips & Vegas 15", "mon.t_voices": "04 · Voces y Clonación", "mon.t1": "01 · Estudio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Lote & Lista", "mon.t_kb": "Atajos & Ctrl+K", "mon.t2": "06 · Central MCP", "mon.t3": "07 · Configuración", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Haz clic para ampliar · ← / →",
         "man.title": "Manual completo de cero al 100 % (sin tecnicismos)", "man.sub": "Incluido dentro de la propia aplicación (con verificación automática de tu PC) y listo para descargar o imprimir en formato PDF editorial de 12 páginas.",
@@ -1809,6 +1822,10 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "man.c3.tag": "DISTRIBUCIÓN INTERNACIONAL", "man.c3.h": "Licencias y Partners (Europa / Global)", "man.c3.p": "Arquitectura 100 % local compatible con RGPD (UE), instalador trilingüe y documentación oficial lista para productoras, ministerios y distribuidores autorizados.",
         "man.c3.l1": "<strong>Creadores / Ministerios:</strong> inicio inmediato en Modo $0 o con tus APIs.", "man.c3.l2": "<strong>Estudios y Partners:</strong> soporte técnico, marca comercial y despliegues internacionales.",
         "man.req.title": "Requisitos del Ordenador (Resumen Rápido del Capítulo 01)", "man.req.h1": "Perfil de Uso", "man.req.h2": "CPU y RAM", "man.req.h3": "Tarjeta Gráfica (GPU)", "man.req.h4": "Sistema",
+        "cl.v19.h": "Google Flow Nativo (Edge sin Playwright), Fish.audio, Fichas Visuales de Localizaciones, Arranque Anti-Antivirus y Logs Estructurados",
+        "cl.v19.l1": "<strong>Google Flow <code>$0</code> 100 % Nativo en el Ejecutable (Edge CDP):</strong> elimina por completo la dependencia de Playwright dentro del <code>.exe</code> compilado — ahora el inicio de sesión y la generación automática funcionan de fábrica con Microsoft Edge en Windows, con mensajes 100 % en español.",
+        "cl.v19.l2": "<strong>Integración Nativa de Fish.audio + Fichas Visuales de Localizaciones:</strong> nuevo motor de voces IA y clonación con plan gratuito (<code>FISH_AUDIO_API_KEY</code>) y tarjetas visuales en <em>Localizaciones Fijas</em> con descripción, iluminación y fotos de referencia que se adjuntan automáticamente a cada escena (y corrección total del guardado de la Biblia).",
+        "cl.v19.l3": "<strong>Arranque Robusto (60 s), Higgsfield Corregido y Logs por Usuario en Diagnóstico:</strong> corregido el cierre silencioso tras instalar cuando el antivirus escanea el ejecutable, corregido el falso fallo <code>HTTP 405</code> al probar Higgsfield y añadido registro automático de errores saneado (<code>studio_events.log</code>) dentro de <em>Diagnóstico (.zip)</em>.",
         "cl.v18.h": "Estética Estación Pro NLE, Generador de Música Integrado, Auto-Updater Corregido, Multi-IA (Gemini/Claude/OpenAI) y 100 % Español",
         "cl.v18.l1": "<strong>Nuevo Diseño Pro NLE (Grafito Pro + Plata Estudio):</strong> interfaz de estación de montaje profesional (estilo DaVinci / Premiere) eliminando el aspecto genérico de IA, con contraste optimizado en modo oscuro y claro.",
         "cl.v18.l2": "<strong>Generador de Música Integrado (<code>$0</code> Local + ElevenLabs IA):</strong> compone bandas sonoras cinematográficas en 6 climas emocionales masterizadas a <code>-14 LUFS</code> directamente dentro de <em>Biblia y Reparto</em> (y vía MCP <code>biblecinema_generate_music</code>).",
@@ -1863,7 +1880,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "tr3.t": "Freno Financiero", "tr3.s": "Modo gratuito $0 y tope max_budget_usd configurable.",
         "tr4.t": "Integridad SHA-256", "tr4.s": "Auto-Updater con respaldo automático y checksum público.",
         "s5.title": "Instalación en Windows y preguntas frecuentes", "s5.sub": "El ejecutable viene listo para abrir en Windows 10/11 con Edge WebView2 integrado. No requiere instalar Python.",
-        "in1.t": "Descarga el instalador oficial (.exe) o ZIP Portátil", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.8.0.exe</code> (o el paquete portátil <code>BibleCinemaOS-Studio-v1.8.0-Windows.zip</code>) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Descarga el instalador oficial (.exe) o ZIP Portátil", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.9.0.exe</code> (o el paquete portátil <code>BibleCinemaOS-Studio-v1.9.0-Windows.zip</code>) directamente desde esta página y comprueba opcionalmente su firma en <code>SHA256SUMS.txt</code>.",
         "in2.t": "Elige idioma y acepta los Términos de Uso", "in2.p": "El asistente de instalación está disponible en <strong>Español, English y Português (Brasil)</strong>, muestra los Términos de Uso (EULA) e instala sin requerir contraseña de administrador.",
         "in3.t": "Accesos directos y FFmpeg automático", "in3.p": "El asistente crea el acceso directo en el Escritorio y el Menú Inicio, registra el desinstalador de Windows y ofrece instalar <code>FFmpeg</code> automáticamente mediante <code>winget</code>.",
         "in4.t": "Abre el Estudio y vincula tus IAs", "in4.p": "Al terminar, el programa se abre listo para usar en Modo Gratuito ($0), o configura tus claves en <strong>Configuración → Claves API (.env)</strong> y vincula MCP en <strong>IAs y MCP</strong>.",
@@ -1878,7 +1895,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "faq4.a": "En <strong>Configuración → Motores y Presupuesto</strong> puedes fijar un tope en dólares (<code>max_budget_usd</code>). Además, la ejecución separada en Fase 1 (Audio + Keyframes) y Fase 2 (Vídeo + MP4) junto con el botón Cancelar/Pausar te permiten revisar todo antes de consumir créditos de vídeo.",
         "faq5.q": "¿Windows Defender / SmartScreen muestra un aviso azul o bloquea el archivo .exe?",
         "faq5.a": "Es normal en software de escritorio independiente antes del certificado EV comercial. En SmartScreen pulsa <strong>Más información → Ejecutar de todas formas</strong>. Además recomendamos añadir <code>%LOCALAPPDATA%\\BibleCinemaOS</code> a las exclusiones de Windows Defender para acelerar el arranque y el Auto-Updater. También puedes usar el <strong>Paquete Portátil (.zip)</strong> (clic derecho → Propiedades → Desbloquear → Extraer).",
-        "foot.dl": "Descargar Instalador Windows (.exe · v1.8.0)", "foot.repo": "Repositorio de Documentación y Releases"
+        "foot.dl": "Descargar Instalador Windows (.exe · v1.9.0)", "foot.repo": "Repositorio de Documentación y Releases"
       },
       en: {
         "nav.workflow": "Workflow", "nav.engines": "Engines", "nav.mcp": "MCP Integration", "nav.manual": "Manual PDF", "nav.specs": "Specifications", "nav.changelog": "Changelog", "nav.install": "Install & FAQ", "nav.download": "Download (.exe)",
@@ -1886,7 +1903,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "hero.kicker": "Native Desktop Studio · Windows 10/11",
         "hero.title": "Biblical cinema production, <em>from script to editing suite.</em>",
         "hero.desc": "BibleCinemaOS Studio Pro brings together a Series Bible, structured act-by-act scripting, two-stage cost-controlled rendering, Whisper dialogue verification, 9:16 vertical cuts, and direct DaVinci Resolve export in one local Windows application.",
-        "hero.cta_dl": "Download Windows Installer · v1.8.0", "hero.cta_zip": "Portable Package (.zip · v1.8.0)", "hero.cta_manual": "Official User Manual (PDF)", "hero.cta_guide": "Installation Guide & SHA-256",
+        "hero.cta_dl": "Download Windows Installer · v1.9.0", "hero.cta_zip": "Portable Package (.zip · v1.9.0)", "hero.cta_manual": "Official User Manual (PDF)", "hero.cta_guide": "Installation Guide & SHA-256",
         "meta.format_k": "Formats:", "meta.lang_k": "UI:", "meta.mcp_k": "MCP:",
         "mon.t_manual": "02 · Official Manual", "mon.t_clips": "03 · Clips & Vegas 15", "mon.t_voices": "04 · Voices & Cloning", "mon.t1": "01 · Studio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Batch & List", "mon.t_kb": "Shortcuts & Ctrl+K", "mon.t2": "06 · MCP Hub", "mon.t3": "07 · Settings", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Click to zoom · ← / →",
         "man.title": "Zero-to-100% Official Manual (plain language)", "man.sub": "Embedded directly inside the app (with automatic local PC readiness checks) and downloadable as a print-ready 12-page PDF handbook.",
@@ -1896,6 +1913,10 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "man.c3.tag": "GLOBAL DISTRIBUTION", "man.c3.h": "Licensing & Partners (Europe / Worldwide)", "man.c3.p": "100% local GDPR-ready architecture, trilingual Windows installer, and official documentation built for studios, ministries, and international distributors.",
         "man.c3.l1": "<strong>Creators & Ministries:</strong> start immediately in $0 Mode or with your APIs.", "man.c3.l2": "<strong>Studios & Partners:</strong> commercial licensing, technical support & global rollout.",
         "man.req.title": "PC Requirements (Chapter 01 Quick Summary)", "man.req.h1": "Production Profile", "man.req.h2": "CPU & RAM", "man.req.h3": "Graphics Card (GPU)", "man.req.h4": "OS & Storage",
+        "cl.v19.h": "Native Edge CDP Google Flow (Zero Playwright), Fish.audio Voices, Visual Location Cards, 60s Cold-Start Fix & Structured Logs",
+        "cl.v19.l1": "<strong>Native Zero-Dependency Google Flow (Edge CDP):</strong> replaced Playwright with a built-in native Microsoft Edge DevTools Protocol driver so <code>$0</code> Google Flow login checks and generation work out of the box inside the compiled Windows <code>.exe</code>.",
+        "cl.v19.l2": "<strong>Built-In Fish.audio Provider + Visual Location Cards:</strong> new AI voice & cloning engine with a free tier (<code>FISH_AUDIO_API_KEY</code>), plus rich Location cards with description, lighting, and reference photos automatically attached to keyframes (and fixed Bible DOM state sync).",
+        "cl.v19.l3": "<strong>60s Cold-Start Hardening, Higgsfield Probe Fix & Per-User Event Logs:</strong> prevented silent post-install exits during antivirus cold scans, fixed false <code>HTTP 405</code> on Higgsfield credential checks, and bundled secret-scrubbed <code>studio_events.log</code> into <em>Diagnostics (.zip)</em>.",
         "cl.v18.h": "Pro NLE Workstation UI, Built-In Music Generator, Fixed Auto-Updater, Multi-AI (Gemini/Claude/OpenAI) & 100% Localization",
         "cl.v18.l1": "<strong>Pro NLE Redesign (Pro Graphite + Studio Silver):</strong> professional desktop NLE workstation aesthetic (DaVinci / Premiere style) with crisp dark & light high-contrast controls.",
         "cl.v18.l2": "<strong>Built-In Music Generator (<code>$0</code> Local + ElevenLabs AI):</strong> compose instrumental cinematic scores across 6 moods mastered to <code>-14 LUFS</code> directly inside <em>Series Bible</em> (and via MCP <code>biblecinema_generate_music</code>).",
@@ -1950,7 +1971,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "tr3.t": "Budget Guardrail", "tr3.s": "Zero-cost free mode plus hard max_budget_usd limit.",
         "tr4.t": "SHA-256 Verified", "tr4.s": "Auto-Updater with automatic backups and public checksums.",
         "s5.title": "Windows installation & frequently asked questions", "s5.sub": "Compiled native executable for Windows 10/11 with Edge WebView2. No Python installation required.",
-        "in1.t": "Download official installer (.exe) or Portable ZIP", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.8.0.exe</code> (or the portable <code>BibleCinemaOS-Studio-v1.8.0-Windows.zip</code>) directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Download official installer (.exe) or Portable ZIP", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.9.0.exe</code> (or the portable <code>BibleCinemaOS-Studio-v1.9.0-Windows.zip</code>) directly from this page and optionally verify its checksum in <code>SHA256SUMS.txt</code>.",
         "in2.t": "Pick language & accept EULA", "in2.p": "The installer wizard supports <strong>Español, English, and Português (Brasil)</strong>, displays the Terms of Use (EULA), and installs without admin rights.",
         "in3.t": "Shortcuts & auto FFmpeg setup", "in3.p": "Creates Desktop and Start Menu shortcuts, registers Windows Uninstall, and offers optional one-click <code>FFmpeg</code> setup via <code>winget</code>.",
         "in4.t": "Launch Studio & link your AIs", "in4.p": "Opens ready to produce in Free Local Mode ($0), or add API keys in <strong>Settings → API Keys (.env)</strong> and link MCP under <strong>AIs & MCP</strong>.",
@@ -1965,7 +1986,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "faq4.a": "Set a hard USD cap (<code>max_budget_usd</code>) under <strong>Settings → Engines & Budget</strong>. Plus, splitting execution into Stage 1 (Audio + Keyframes) and Stage 2 (Video + MP4) with safe cancellation lets you review everything first.",
         "faq5.q": "Does Windows Defender / SmartScreen show a blue prompt or block the .exe?",
         "faq5.a": "This is expected for independent desktop software prior to commercial EV code signing. In SmartScreen click <strong>More info → Run anyway</strong>. Adding <code>%LOCALAPPDATA%\\BibleCinemaOS</code> to Windows Defender Exclusions speeds up startup and 1-click updates. Or download the <strong>Portable Package (.zip)</strong> (right-click → Properties → Unblock → Extract).",
-        "foot.dl": "Download Windows Installer (.exe · v1.8.0)", "foot.repo": "Documentation & Releases Repository"
+        "foot.dl": "Download Windows Installer (.exe · v1.9.0)", "foot.repo": "Documentation & Releases Repository"
       },
       pt: {
         "nav.workflow": "Fluxo de Trabalho", "nav.engines": "Motores", "nav.mcp": "Integração MCP", "nav.manual": "Manual PDF", "nav.specs": "Especificações", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
@@ -1973,7 +1994,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "hero.kicker": "Estúdio Desktop Nativo · Windows 10/11",
         "hero.title": "Produção de cinema bíblico, <em>do roteiro à ilha de edição.</em>",
         "hero.desc": "O BibleCinemaOS Studio Pro reúne em um único aplicativo local a Bíblia de personagens, roteirização por atos, renderização em duas etapas com teto financeiro, auditoria de falas com Whisper, cortes verticais 9:16 e exportação direta para o DaVinci Resolve.",
-        "hero.cta_dl": "Baixar Instalador Windows · v1.8.0", "hero.cta_zip": "Pacote Portátil (.zip · v1.8.0)", "hero.cta_manual": "Manual Oficial Passo a Passo (PDF)", "hero.cta_guide": "Guia de Instalação e SHA-256",
+        "hero.cta_dl": "Baixar Instalador Windows · v1.9.0", "hero.cta_zip": "Pacote Portátil (.zip · v1.9.0)", "hero.cta_manual": "Manual Oficial Passo a Passo (PDF)", "hero.cta_guide": "Guia de Instalação e SHA-256",
         "meta.format_k": "Formatos:", "meta.lang_k": "Interface:", "meta.mcp_k": "MCP:",
         "mon.t_manual": "02 · Manual Oficial", "mon.t_clips": "03 · Clipes & Vegas 15", "mon.t_voices": "04 · Vozes e Clonagem", "mon.t1": "01 · Estúdio", "mon.t_insp": "05 · Inspector", "mon.t_batch": "Lote & Lista", "mon.t_kb": "Atalhos & Ctrl+K", "mon.t2": "06 · Central MCP", "mon.t3": "07 · Configurações", "mon.t4": "Higgsfield (EN)", "mon.zoom": "Clique para ampliar · ← / →",
         "man.title": "Manual completo do zero ao 100% (sem tecnês)", "man.sub": "Integrado dentro do próprio aplicativo (com verificação automática do seu PC) e pronto para baixar ou imprimir em PDF editorial de 12 páginas.",
@@ -1983,6 +2004,10 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "man.c3.tag": "DISTRIBUIÇÃO INTERNACIONAL", "man.c3.h": "Licenças e Parceiros (Europa / Global)", "man.c3.p": "Arquitetura 100% local compatível com RGPD/LGPD, instalador trilíngue e documentação oficial pronta para produtoras, ministérios e distribuidores autorizados.",
         "man.c3.l1": "<strong>Criadores e Ministérios:</strong> início imediato no Modo $0 ou com suas APIs.", "man.c3.l2": "<strong>Estúdios e Distribuidores:</strong> licenciamento comercial, suporte técnico e escala global.",
         "man.req.title": "Requisitos do Computador (Resumo Rápido do Capítulo 01)", "man.req.h1": "Perfil de Produção", "man.req.h2": "CPU e RAM", "man.req.h3": "Placa de Vídeo (GPU)", "man.req.h4": "Sistema",
+        "cl.v19.h": "Google Flow Nativo (Edge sem Playwright), Fish.audio, Fichas Visuais de Locações, Arranque Anti-Antivírus e Logs Estruturados",
+        "cl.v19.l1": "<strong>Google Flow <code>$0</code> 100 % Nativo no Executável (Edge CDP):</strong> removeu totalmente a dependência do Playwright dentro do <code>.exe</code> compilado — o login único e a geração automática funcionam de fábrica com o Microsoft Edge no Windows.",
+        "cl.v19.l2": "<strong>Integração Nativa do Fish.audio + Fichas Visuais de Locações:</strong> novo motor de vozes IA e clonagem com plano gratuito (<code>FISH_AUDIO_API_KEY</code>) e cartões visuais em <em>Locações Fixas</em> com descrição, iluminação e fotos de referência anexadas automaticamente aos planos (além da correção completa do estado da Bíblia).",
+        "cl.v19.l3": "<strong>Arranque Robusto (60 s), Higgsfield Corrigido e Logs por Usuário no Diagnóstico:</strong> corrigido o fechamento silencioso após a instalação durante varreduras frias do antivírus, corrigido o falso <code>HTTP 405</code> no teste da Higgsfield e incluído log automático saneado (<code>studio_events.log</code>) no <em>Diagnóstico (.zip)</em>.",
         "cl.v18.h": "Visual Estação Pro NLE, Gerador de Música Integrado, Auto-Updater Corrigido, Multi-IA (Gemini/Claude/OpenAI) e 100 % Traduzido",
         "cl.v18.l1": "<strong>Novo Visual Pro NLE (Grafite Pro + Prata Estúdio):</strong> interface de estação profissional de edição de vídeo (estilo DaVinci / Premiere), removendo o aspecto de IA genérica com alto contraste nos modos escuro e claro.",
         "cl.v18.l2": "<strong>Gerador de Música Integrado (<code>$0</code> Local + ElevenLabs IA):</strong> componha trilhas cinematográficas instrumentais em 6 climas masterizadas em <code>-14 LUFS</code> direto dentro da <em>Bíblia da Série</em> (e via MCP <code>biblecinema_generate_music</code>).",
@@ -2037,7 +2062,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "tr3.t": "Freio Financeiro", "tr3.s": "Modo gratuito $0 e teto max_budget_usd configurável.",
         "tr4.t": "Integridade SHA-256", "tr4.s": "Auto-Updater com backup automático e checksum público.",
         "s5.title": "Instalação no Windows e perguntas frequentes", "s5.sub": "Executável nativo compilado para Windows 10/11 com Edge WebView2 integrado. Não exige instalar Python.",
-        "in1.t": "Baixe o instalador oficial (.exe) ou ZIP Portátil", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.8.0.exe</code> (ou o pacote portátil <code>BibleCinemaOS-Studio-v1.8.0-Windows.zip</code>) diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
+        "in1.t": "Baixe o instalador oficial (.exe) ou ZIP Portátil", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.9.0.exe</code> (ou o pacote portátil <code>BibleCinemaOS-Studio-v1.9.0-Windows.zip</code>) diretamente desta página e valide opcionalmente a assinatura em <code>SHA256SUMS.txt</code>.",
         "in2.t": "Escolha idioma e aceite os Termos", "in2.p": "O assistente funciona em <strong>Español, English e Português (Brasil)</strong>, exibe os Termos de Uso (EULA) e instala sem exigir senha de administrador.",
         "in3.t": "Atalhos e FFmpeg automático", "in3.p": "Cria atalhos na Área de Trabalho e Menu Iniciar, registra o desinstalador do Windows e oferece instalar o <code>FFmpeg</code> via <code>winget</code>.",
         "in4.t": "Abra o Estúdio e vincule suas IAs", "in4.p": "Ao concluir, abre pronto para usar no Modo Gratuito ($0), ou insira chaves em <strong>Configurações → Chaves API (.env)</strong> e conecte MCP em <strong>IAs & MCP</strong>.",
@@ -2052,7 +2077,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.8.0-Windows.zip -Algorithm SHA256
         "faq4.a": "Em <strong>Configurações → Motores e Orçamento</strong> você define o limite em dólares (<code>max_budget_usd</code>). Além disso, a execução em Etapa 1 (Áudio + Keyframes) e Etapa 2 (Vídeo + MP4) com cancelamento seguro permite revisar tudo antes.",
         "faq5.q": "O Windows Defender / SmartScreen mostra uma tela azul ou bloqueia o .exe?",
         "faq5.a": "Isso é normal em softwares independentes antes do certificado digital EV comercial. No SmartScreen clique em <strong>Mais informações → Executar assim mesmo</strong>. Recomendamos adicionar <code>%LOCALAPPDATA%\\BibleCinemaOS</code> às exclusões do Windows Defender para acelerar a abertura e o Auto-Updater. Se preferir sem instalador, baixe o <strong>Pacote Portátil (.zip)</strong> (clique direito → Propriedades → Desbloquear → Extrair).",
-        "foot.dl": "Baixar Instalador Windows (.exe · v1.8.0)", "foot.repo": "Repositório de Documentação e Releases"
+        "foot.dl": "Baixar Instalador Windows (.exe · v1.9.0)", "foot.repo": "Repositório de Documentação e Releases"
       }
     };
 
