@@ -12,11 +12,11 @@
 
 ---
 
-![Palco 3D, Copiloto Director y Grafo de Nodos — BibleCinemaOS Studio Pro v1.9.2](docs/assets/stage3d-v192.png)
+![Palco 3D, Copiloto Director y Grafo de Nodos — BibleCinemaOS Studio Pro v1.9.2](docs/assets/v192_04_stage3d_copilot.png)
 
 > **Novedades v1.9.2:** Nueva estación nativa **Tauri 2.0 + Dockview (7 Salas Pro NLE + Ventanas Pop-Out para 2ª Pantalla)**, proyectos 100 % aislados en **SQLite** con 6 paquetes de estilo, **Palco 3D interactivo (Three.js)** con lentes 24–85 mm y captura PNG, **Copiloto Director IA**, **Academia de Cine en 3 niveles**, monitor WebGL **PixiJS v8** con color y línea de tiempo 24 fps, **Wavesurfer.js** + Fish.audio, **OpenTimelineIO (`.otio` + Vegas `.edl`)** y **FFmpeg/FFprobe embutidos** de fábrica.
 
-![Sala de Corte WebGL + Línea de Tiempo 24 fps — BibleCinemaOS Studio Pro v1.9.2](docs/assets/cut-pixi-v192.png)
+![Sala de Corte WebGL + Línea de Tiempo 24 fps — BibleCinemaOS Studio Pro v1.9.2](docs/assets/v192_06_cut_pixi_color.png)
 
 ![Inspector Lateral Deslizante — BibleCinemaOS Studio Pro v1.2.0](docs/assets/inspector-drawer.png)
 
