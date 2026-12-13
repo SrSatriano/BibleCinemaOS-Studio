@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BibleCinemaOS Studio Pro v1.9.2 — Estación Pro NLE Multi-Ventana para Windows</title>
-  <meta name="description" content="Estación de escritorio nativa para Windows (Tauri 2.0 + Dockview) con 7 salas profesionales, proyectos aislados en SQLite, Palco 3D, Copiloto Director IA, Academia de Cine, Monitor WebGL PixiJS, Wavesurfer, OpenTimelineIO, FFmpeg embutido y 21 herramientas MCP." />
+  <title>BibleCinemaOS Studio Pro 1.10 — Estudio de cine completo con IA para Windows</title>
+  <meta name="description" content="Estudio de cine para Windows con 10 páginas, Autopilot con IA, automatizaciones y herramientas libres dentro del estudio (Krita, Pencil2D, OpenToonz, Natron, FreeMoCap, Blender), instaladas con un clic y verificadas por SHA-256." />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -781,6 +781,33 @@
     .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
     .foot-links a:hover { color: var(--ivory); }
 
+
+    /* ================= 1.10 · Ferramentas dentro do estúdio ================= */
+    .hero { background: radial-gradient(1100px 420px at 78% -10%, rgba(217, 155, 56, 0.13), transparent 60%), radial-gradient(900px 380px at 0% 0%, rgba(76, 130, 212, 0.10), transparent 60%), linear-gradient(180deg, #0e1117 0%, #0b0d11 100%); }
+    .kicker-dot { box-shadow: 0 0 0 4px rgba(46, 168, 110, 0.18); animation: kpulse 2.4s ease-in-out infinite; }
+    @keyframes kpulse { 50% { box-shadow: 0 0 0 7px rgba(46, 168, 110, 0.05); } }
+    .monitor-viewport img { transition: opacity 0.25s ease; }
+    .xstudio { background: linear-gradient(180deg, rgba(217, 155, 56, 0.045), transparent 38%); }
+    .xtools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .xtool-card { position: relative; background: var(--bg-elev); border: 1px solid var(--line); border-radius: 8px; padding: 15px 16px 14px; display: flex; flex-direction: column; gap: 7px; cursor: pointer; overflow: hidden; transition: transform 0.16s, border-color 0.16s, background 0.16s; }
+    .xtool-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: linear-gradient(90deg, var(--brass), var(--slate)); opacity: 0.75; }
+    .xtool-card:hover { transform: translateY(-2px); border-color: var(--brass); background: var(--bg-card); }
+    .xtool-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .xtool-head strong { color: var(--ivory); font-size: 15px; }
+    .xtool-lic { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+    .xtool-page { align-self: flex-start; font-family: var(--font-mono); font-size: 10.5px; font-weight: 600; color: var(--brass-bright); background: var(--brass-dim); padding: 2px 7px; border-radius: 3px; }
+    .xtool-card p { margin: 0; font-size: 12.6px; color: var(--muted); line-height: 1.5; }
+    .xfeats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 6px 0 16px; }
+    .xfeat { margin: 0; background: var(--bg-elev); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; cursor: pointer; transition: border-color 0.16s, transform 0.16s; }
+    .xfeat:hover { border-color: var(--slate); transform: translateY(-2px); }
+    .xfeat img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; border-bottom: 1px solid var(--line); }
+    .xfeat figcaption { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 5px; }
+    .xfeat strong { color: var(--ivory); font-size: 14px; }
+    .xfeat span { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+    .xsafe { margin: 0; padding: 11px 14px; border: 1px solid rgba(46, 168, 110, 0.35); background: var(--ok-dim); border-radius: 7px; font-size: 12.8px; color: var(--text); }
+    .xsafe strong { color: var(--ivory); }
+    @media (max-width: 980px) { .xfeats { grid-template-columns: 1fr; } }
+
     @media (max-width: 980px) {
       .nav { display: none; }
       .hero-grid, .sec-grid, .modes-grid, .feature-split, .specs-grid, .install-list, .tools-cols, .sim-grid, .packs-grid {
@@ -809,15 +836,16 @@
         <img src="assets/logo.svg" alt="BibleCinemaOS Studio Pro" />
         <div>
           <div class="brand-name">BIBLECINEMA</div>
-          <div class="brand-sub">STUDIO PRO · v1.9.2</div>
+          <div class="brand-sub">STUDIO PRO · v1.10.0</div>
         </div>
       </a>
 
       <nav class="nav" id="main-nav">
-        <a href="#rooms" data-i="nav.rooms">7 Salas &amp; Estilos</a>
+        <a href="#studio" data-i="nav.studio">Herramientas</a>
+        <a href="#rooms" data-i="nav.rooms">10 Páginas</a>
         <a href="#stage3d" data-i="nav.stage3d">Palco 3D &amp; Academia</a>
         <a href="#engines" data-i="nav.engines">Motores &amp; Costes</a>
-        <a href="#mcp" data-i="nav.mcp">MCP (21)</a>
+        <a href="#mcp" data-i="nav.mcp">MCP (25)</a>
         <a href="#manual" data-i="nav.manual">Manual PDF</a>
         <a href="#changelog" data-i="nav.changelog">Novedades</a>
         <a href="#install" data-i="nav.install">Instalación</a>
@@ -829,7 +857,7 @@
           <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
           <button type="button" class="lang-btn" data-lang="pt" onclick="setLang('pt')">PT</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-Setup-1.9.2.exe" download data-i="nav.download">Descargar (.exe)</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-Setup-1.10.0.exe" download data-i="nav.download">Descargar (.exe)</a>
       </div>
     </div>
     <div class="read-rail" id="read-rail"></div>
@@ -843,42 +871,43 @@
           <div>
             <div class="kicker">
               <span class="kicker-dot"></span>
-              <span data-i="hero.kicker">Estación Pro NLE Nativa · Windows 10/11 · Tauri 2.0 + Dockview</span>
+              <span data-i="hero.kicker">Nuevo 1.10 · Estudio completo · Windows 10/11</span>
             </div>
-            <h1 data-i="hero.title">Estación de producción cinematográfica, <em>del Palco 3D al montaje multipista.</em></h1>
+            <h1 data-i="hero.title">Todo tu estudio de cine en una ventana, <em>con una IA que trabaja por ti.</em></h1>
           </div>
           <div class="hero-right">
             <p data-i="hero.desc">
-              BibleCinemaOS Studio Pro v1.9.2 organiza todo tu estudio en 7 salas profesionales con paneles reorganizables, ventanas Pop-Out para segunda pantalla, proyectos aislados en SQLite, Palco 3D con Copiloto Director y Academia de Cine, Monitor WebGL PixiJS, ondas Wavesurfer, exportación OpenTimelineIO y FFmpeg embutido de fábrica.
+              BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, del guion a la entrega, y trae dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender: se instalan, actualizan y quitan con un clic, con descarga oficial verificada por SHA-256. El Autopilot hace el trabajo repetitivo con topes de gasto y aprobaciones, y las automatizaciones lo ponen en marcha solas.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-Setup-1.9.2.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.9.2</a>
-              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-v1.9.2-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.9.2)</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-Setup-1.10.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.10.0</a>
+              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-v1.10.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.10.0)</a>
               <a class="btn btn-slate" href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener" data-i="hero.cta_manual">Manual Oficial (PDF)</a>
             </div>
             <div class="telemetry-strip">
-              <span><strong>Tauri 2.0</strong> · Multi-Ventana</span>
-              <span><strong>FFmpeg/FFprobe</strong> · Embutidos</span>
-              <span><strong>SQLite</strong> · Proyectos Aislados</span>
-              <span><strong>OTIO / EDL</strong> · DaVinci &amp; Vegas 15</span>
-              <span><strong>MCP</strong> · 21 Herramientas</span>
+              <span><strong>10</strong> · Páginas</span>
+              <span><strong>7</strong> · Herramientas libres</span>
+              <span><strong>Autopilot</strong> · IA con topes</span>
+              <span><strong>SHA-256</strong> · Descargas</span>
+              <span><strong>MCP</strong> · 25 Herramientas</span>
             </div>
           </div>
         </div>
 
-        <!-- 9-View Interactive Studio Reference Monitor (Real v1.9.2 Captures) -->
+        <!-- Monitor com capturas reais da 1.10 -->
         <div class="monitor" id="studio-monitor">
           <div class="monitor-bar">
             <div class="monitor-tabs" role="tablist">
-              <button type="button" class="m-tab active" data-shot="stage3d" onclick="showShot('stage3d')" data-i="mon.t_stage3d">01 · Palco 3D + Copiloto</button>
-              <button type="button" class="m-tab" data-shot="academy" onclick="showShot('academy')" data-i="mon.t_academy">02 · Academia Pro</button>
-              <button type="button" class="m-tab" data-shot="cut" onclick="showShot('cut')" data-i="mon.t_cut">03 · Corte WebGL + 24fps</button>
-              <button type="button" class="m-tab" data-shot="popout" onclick="showShot('popout')" data-i="mon.t_popout">04 · 2ª Pantalla Pop-Out</button>
-              <button type="button" class="m-tab" data-shot="hub" onclick="showShot('hub')" data-i="mon.t_hub">05 · Hub SQLite</button>
-              <button type="button" class="m-tab" data-shot="world" onclick="showShot('world')" data-i="mon.t_world">06 · Mundo</button>
-              <button type="button" class="m-tab" data-shot="script" onclick="showShot('script')" data-i="mon.t_script">07 · Guion</button>
-              <button type="button" class="m-tab" data-shot="sound" onclick="showShot('sound')" data-i="mon.t_sound">08 · Sonido</button>
-              <button type="button" class="m-tab" data-shot="deliver" onclick="showShot('deliver')" data-i="mon.t_deliver">09 · Entrega &amp; OTIO</button>
+              <button type="button" class="m-tab active" data-shot="tools" onclick="showShot('tools')" data-i="mon.t_tools">01 · Herramientas (1 clic)</button>
+              <button type="button" class="m-tab" data-shot="art" onclick="showShot('art')" data-i="mon.t_art">02 · Arte 2D</button>
+              <button type="button" class="m-tab" data-shot="motion" onclick="showShot('motion')" data-i="mon.t_motion">03 · Movimiento (MoCap)</button>
+              <button type="button" class="m-tab" data-shot="vfx" onclick="showShot('vfx')" data-i="mon.t_vfx">04 · VFX por nodos</button>
+              <button type="button" class="m-tab" data-shot="render" onclick="showShot('render')" data-i="mon.t_render">05 · Render 3D</button>
+              <button type="button" class="m-tab" data-shot="autopilot" onclick="showShot('autopilot')" data-i="mon.t_autopilot">06 · Autopilot</button>
+              <button type="button" class="m-tab" data-shot="automations" onclick="showShot('automations')" data-i="mon.t_automations">07 · Automatizaciones</button>
+              <button type="button" class="m-tab" data-shot="inspector" onclick="showShot('inspector')" data-i="mon.t_inspector">08 · Inspector F4</button>
+              <button type="button" class="m-tab" data-shot="stage3d" onclick="showShot('stage3d')" data-i="mon.t_stage3d">09 · Escenario 3D + Copiloto</button>
+              <button type="button" class="m-tab" data-shot="cut" onclick="showShot('cut')" data-i="mon.t_cut">10 · Corte WebGL</button>
             </div>
             <div class="monitor-controls">
               <button type="button" class="mon-nav-btn" onclick="stepShot(-1)" aria-label="Anterior">←</button>
@@ -887,7 +916,7 @@
             </div>
           </div>
           <div class="monitor-viewport" onclick="openLightbox()">
-            <img id="mon-img" src="assets/v192_04_stage3d_copilot.png" alt="BibleCinemaOS Studio Pro v1.9.2" />
+            <img id="mon-img" src="assets/v110_01_tools_hub.webp" alt="BibleCinemaOS Studio Pro 1.10 · Hub de herramientas" />
           </div>
           <div class="monitor-caption">
             <span id="mon-cap"></span>
@@ -897,52 +926,135 @@
       </div>
     </section>
 
-    <!-- ================= 01 · 7 SALAS, 2ª PANTALLA Y 6 PAQUETES DE ESTILO ================= -->
+    <!-- ================= NOVO NA 1.10 · FERRAMENTAS DENTRO DO ESTÚDIO ================= -->
+    <section id="studio" class="xstudio">
+      <div class="wrap">
+        <div class="sec-grid">
+          <div class="sec-index">
+            <div class="sec-num" data-i="s0.num">NUEVO EN 1.10 / ESTUDIO COMPLETO</div>
+            <h2 data-i="s0.title">Las herramientas viven dentro del estudio</h2>
+            <p data-i="s0.sub">No hace falta saber instalar nada. En el Hub, un clic descarga la versión oficial, verifica la firma SHA-256 y la deja lista. Cada herramienta aparece en la página donde se usa.</p>
+          </div>
+
+          <div>
+            <div class="xtools-grid">
+              <div class="xtool-card" onclick="jumpToShot('art')">
+                <div class="xtool-head"><strong>Krita</strong><span class="xtool-lic">GPL-3.0</span></div>
+                <span class="xtool-page" data-i="xt.krita.page">Arte</span>
+                <p data-i="xt.krita.p">Retoque por lotes: marca los planos, píntalos y el estudio recoge solo las imágenes que cambiaste.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('art')">
+                <div class="xtool-head"><strong>Pencil2D</strong><span class="xtool-lic">GPL-2.0</span></div>
+                <span class="xtool-page" data-i="xt.pencil2d.page">Arte</span>
+                <p data-i="xt.pencil2d.p">Animación dibujada a mano sobre el fotograma clave, ya preparado como capa de fondo.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('art')">
+                <div class="xtool-head"><strong>OpenToonz</strong><span class="xtool-lic">BSD-3</span></div>
+                <span class="xtool-page" data-i="xt.opentoonz.page">Arte</span>
+                <p data-i="xt.opentoonz.p">Animación 2D de producción (xsheet). Renderiza allí y aplica al plano con un clic.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('vfx')">
+                <div class="xtool-head"><strong>Natron</strong><span class="xtool-lic">GPL-2.0</span></div>
+                <span class="xtool-page" data-i="xt.natron.page">VFX</span>
+                <p data-i="xt.natron.p">La misma cadena de efectos del estudio se abre en Natron para el acabado fino.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('motion')">
+                <div class="xtool-head"><strong>FreeMoCap</strong><span class="xtool-lic">AGPL-3.0</span></div>
+                <span class="xtool-page" data-i="xt.freemocap.page">Movimiento</span>
+                <p data-i="xt.freemocap.p">Captura de movimiento con webcams comunes, convertida en esqueleto BVH para el plano.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('render')">
+                <div class="xtool-head"><strong>Blender</strong><span class="xtool-lic">GPL-3.0</span></div>
+                <span class="xtool-page" data-i="xt.blender.page">Render</span>
+                <p data-i="xt.blender.p">Giro 360° de modelos 3D con Eevee o Cycles, en segundo plano y sin abrir Blender.</p>
+              </div>
+              <div class="xtool-card" onclick="jumpToShot('render')">
+                <div class="xtool-head"><strong>MoonRay</strong><span class="xtool-lic">Apache-2.0</span></div>
+                <span class="xtool-page" data-i="xt.moonray.page">Render · opcional</span>
+                <p data-i="xt.moonray.p">Render de cine en un contenedor Docker sin internet. Para quien quiere ir más lejos.</p>
+              </div>
+            </div>
+            <div class="xfeats">
+              <figure class="xfeat" onclick="jumpToShot('autopilot')">
+                <img src="assets/v110_feat_autopilot.webp" alt="Autopilot con IA" loading="lazy" />
+                <figcaption><strong data-i="xf.autopilot.h">Autopilot con IA</strong><span data-i="xf.autopilot.p">Pide «anima el episodio con luz divina y exporta». La IA planifica, un guardián determinista revisa cada paso, y tú apruebas lo caro. Topes de US$ 5 por ejecución y US$ 20 por día.</span></figcaption>
+              </figure>
+              <figure class="xfeat" onclick="jumpToShot('automations')">
+                <img src="assets/v110_feat_automations.webp" alt="Automatizaciones" loading="lazy" />
+                <figcaption><strong data-i="xf.automations.h">Automatizaciones</strong><span data-i="xf.automations.p">Programa el estudio: cada mañana a las 8, cuando llega una grabación de FreeMoCap o al terminar un episodio. Nunca sube del nivel 2 de autonomía.</span></figcaption>
+              </figure>
+              <figure class="xfeat" onclick="jumpToShot('vfx')">
+                <img src="assets/v110_feat_vfx.webp" alt="Nada se pierde" loading="lazy" />
+                <figcaption><strong data-i="xf.vfx.h">Nada se pierde</strong><span data-i="xf.vfx.p">Cada animación, efecto o render crea una versión nueva del plano. El original nunca se borra y puedes volver atrás cuando quieras.</span></figcaption>
+              </figure>
+            </div>
+            <p class="xsafe" data-i="s0.safe"><strong>Seguridad:</strong> solo descargas oficiales con SHA-256, programas abiertos sin consola ni shell, MoonRay en Docker sin red y tus claves nunca salen del equipo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 01 · 10 PÁGINAS ================= -->
     <section id="rooms">
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
-            <div class="sec-num">01 / ARQUITECTURA DE ESTUDIO</div>
-            <h2 data-i="s1.title">7 salas dedicadas y paneles reorganizables</h2>
+            <div class="sec-num">01 / 10 PÁGINAS</div>
+            <h2 data-i="s1.title">10 páginas, del guion a la entrega</h2>
             <p data-i="s1.sub">Inspirado en estaciones de montaje de cine (DaVinci Resolve / ArtCraft Studio): cada fase tiene su propia sala, deshacer global (Ctrl+Z / Ctrl+Y) y ventanas independientes para un segundo monitor.</p>
           </div>
 
           <div>
             <div class="rooms-grid">
               <div class="room-card" onclick="jumpToShot('hub')">
-                <div class="room-card-head"><span class="room-num">SALA 01 · HUB</span><span class="room-tech">SQLite WAL</span></div>
-                <h3 data-i="r1.h">Gestor de Proyectos</h3>
-                <p data-i="r1.p">Crea proyectos 100 % aislados con su propio paquete de estilo y comprueba CPU, RAM, GPU CUDA y FFmpeg local.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg1.n">01 · HUB</span><span class="room-tech">SQLite WAL</span></div>
+                <h3 data-i="pg1.h">Gestor de Proyectos</h3>
+                <p data-i="pg1.p">Proyectos 100 % aislados con su paquete de estilo, diagnóstico de CPU/GPU/FFmpeg y el Hub de herramientas.</p>
               </div>
               <div class="room-card" onclick="jumpToShot('world')">
-                <div class="room-card-head"><span class="room-num">SALA 02 · MUNDO</span><span class="room-tech">Dockview 3x</span></div>
-                <h3 data-i="r2.h">Reparto, Sets y Props</h3>
-                <p data-i="r2.p">Fichas visuales con fotos de referencia, Soul ID, arquitectura, iluminación y objetos aislados por proyecto.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg2.n">02 · MUNDO</span><span class="room-tech">Dockview</span></div>
+                <h3 data-i="pg2.h">Reparto, Sets y Props</h3>
+                <p data-i="pg2.p">Fichas visuales con fotos de referencia, Soul ID, arquitectura, iluminación y objetos por proyecto.</p>
               </div>
               <div class="room-card" onclick="jumpToShot('script')">
-                <div class="room-card-head"><span class="room-num">SALA 03 · GUION</span><span class="room-tech">$0 + Multi-IA</span></div>
-                <h3 data-i="r3.h">Importador y Escaleta</h3>
-                <p data-i="r3.p">Importación instantánea $0 con casilla explícita «Sin narrador», escaleta plano a plano y salto directo al Palco 3D.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg3.n">03 · GUION</span><span class="room-tech">$0 + Multi-IA</span></div>
+                <h3 data-i="pg3.h">Importador y Escaleta</h3>
+                <p data-i="pg3.p">Importación $0, escaleta plano a plano y salto directo al Escenario 3D.</p>
               </div>
-              <div class="room-card" onclick="jumpToShot('stage3d')">
-                <div class="room-card-head"><span class="room-num">SALA 04 · PALCO 3D</span><span class="room-tech">Three.js + XYFlow</span></div>
-                <h3 data-i="r4.h">Cámara 3D y Dirección</h3>
-                <p data-i="r4.p">Lentes 24–85 mm, actores con cono de mirada, captura PNG, Copiloto Director IA, Academia 3 niveles y grafo de nodos.</p>
+              <div class="room-card" onclick="jumpToShot('art')">
+                <div class="room-card-head"><span class="room-num" data-i="pg4.n">04 · ARTE</span><span class="room-tech">Krita · Pencil2D · OpenToonz</span></div>
+                <h3 data-i="pg4.h">Arte 2D</h3>
+                <p data-i="pg4.p">Animación automática de un clic, animación a mano y retoque por lotes, siempre como versión nueva.</p>
+              </div>
+              <div class="room-card" onclick="jumpToShot('motion')">
+                <div class="room-card-head"><span class="room-num" data-i="pg5.n">05 · MOVIMIENTO</span><span class="room-tech">Three.js · FreeMoCap</span></div>
+                <h3 data-i="pg5.h">Escenario 3D y MoCap</h3>
+                <p data-i="pg5.p">Cámara virtual 24–85 mm, Copiloto Director, Academia y captura de movimiento a BVH.</p>
               </div>
               <div class="room-card" onclick="jumpToShot('cut')">
-                <div class="room-card-head"><span class="room-num">SALA 05 · CORTE</span><span class="room-tech">PixiJS v8 WebGL</span></div>
-                <h3 data-i="r5.h">Monitor, Color y Línea 24fps</h3>
-                <p data-i="r5.p">Etalonaje Lift/Gamma/Gain/LUTs en tiempo real, Chroma Key #00FF00, pistas V1–V3/A1–A3 y Pop-Out a 2ª pantalla.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg6.n">06 · CORTE</span><span class="room-tech">PixiJS WebGL</span></div>
+                <h3 data-i="pg6.h">Monitor, Color y Línea 24 fps</h3>
+                <p data-i="pg6.p">Etalonaje Lift/Gamma/Gain/LUTs, Chroma Key, pistas V1–V3/A1–A3 y 2ª pantalla.</p>
+              </div>
+              <div class="room-card" onclick="jumpToShot('vfx')">
+                <div class="room-card-head"><span class="room-num" data-i="pg7.n">07 · VFX</span><span class="room-tech">FFmpeg · Natron</span></div>
+                <h3 data-i="pg7.h">Efectos Visuales</h3>
+                <p data-i="pg7.p">5 preajustes bíblicos y cadena de nodos con vista previa antes/después; acabado en Natron.</p>
               </div>
               <div class="room-card" onclick="jumpToShot('sound')">
-                <div class="room-card-head"><span class="room-num">SALA 06 · SONIDO</span><span class="room-tech">Wavesurfer.js</span></div>
-                <h3 data-i="r6.h">Voces, Ondas y Música</h3>
-                <p data-i="r6.p">Formas de onda interactivas, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS y compositor instrumental -14 LUFS.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg8.n">08 · SONIDO</span><span class="room-tech">Wavesurfer.js</span></div>
+                <h3 data-i="pg8.h">Voces, Ondas y Música</h3>
+                <p data-i="pg8.p">Ondas interactivas, Fish.audio, ElevenLabs, Chatterbox offline, Edge-TTS y música -14 LUFS.</p>
+              </div>
+              <div class="room-card" onclick="jumpToShot('render')">
+                <div class="room-card-head"><span class="room-num" data-i="pg9.n">09 · RENDER</span><span class="room-tech">Blender · MoonRay</span></div>
+                <h3 data-i="pg9.h">Render 3D</h3>
+                <p data-i="pg9.p">Modelos .glb/.obj/.fbx/.usd, giro 360° en Blender y cuadro de cine opcional con MoonRay.</p>
               </div>
               <div class="room-card" onclick="jumpToShot('deliver')">
-                <div class="room-card-head"><span class="room-num">SALA 07 · ENTREGA</span><span class="room-tech">OTIO + Vegas 15</span></div>
-                <h3 data-i="r7.h">Render, Clips, OTIO y MCP</h3>
-                <p data-i="r7.p">Pipeline 2 fases con telemetría SSE, Clips Limpios para Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP y 21 MCP.</p>
+                <div class="room-card-head"><span class="room-num" data-i="pg10.n">00 · ENTREGA</span><span class="room-tech">OTIO · Vegas 15</span></div>
+                <h3 data-i="pg10.h">Render, Clips, OTIO y MCP</h3>
+                <p data-i="pg10.p">Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 25 herramientas MCP.</p>
               </div>
             </div>
 
@@ -1158,13 +1270,13 @@
       </div>
     </section>
 
-    <!-- ================= 04 · PROTOCOLO MCP (21 HERRAMIENTAS) ================= -->
+    <!-- ================= 04 · PROTOCOLO MCP (25 HERRAMIENTAS) ================= -->
     <section id="mcp">
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
             <div class="sec-num">04 / PROTOCOLO MCP</div>
-            <h2 data-i="s4.title">21 herramientas MCP para Claude, Gemini y ChatGPT</h2>
+            <h2 data-i="s4.title">25 herramientas MCP para Claude, Gemini y ChatGPT</h2>
             <p data-i="s4.sub">El ejecutable Tauri 2.0 reenvía automáticamente <code>--mcp-stdio</code> al motor integrado (sin instalar Python) y expone Streamable HTTP en <code>/mcp</code>.</p>
           </div>
 
@@ -1197,7 +1309,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
             </div>
 
             <details>
-              <summary data-i="mcp.sum">Ver las 21 herramientas MCP y 3 recursos incluidos</summary>
+              <summary data-i="mcp.sum">Ver las 25 herramientas MCP y 3 recursos incluidos</summary>
               <div class="det-body">
                 <div class="tools-cols">
                   <div class="tool-line"><code>biblecinema_health_status</code><span>Estado del motor, versión, FFmpeg, presupuesto y jobs.</span></div>
@@ -1221,6 +1333,10 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                   <div class="tool-line"><code>biblecinema_run_qa</code><span>Audita con ffprobe, sonoridad, Hoja 3×3 y Whisper.</span></div>
                   <div class="tool-line"><code>biblecinema_export_cut</code><span>Exporta cortes verticales 9:16 (Smart Face) o 16:9.</span></div>
                   <div class="tool-line"><code>biblecinema_export_davinci</code><span>Paquete DaVinci Resolve (XML FCP7, EDL, SRT y 4 pistas).</span></div>
+                  <div class="tool-line"><code>biblecinema_autopilot_start</code><span>Inicia el Autopilot con un objetivo (nivel ≤ 2, con topes de gasto).</span></div>
+                  <div class="tool-line"><code>biblecinema_autopilot_status</code><span>Estado, pasos y gasto de la ejecución del Autopilot.</span></div>
+                  <div class="tool-line"><code>biblecinema_autopilot_cancel</code><span>Detiene una ejecución del Autopilot de forma segura.</span></div>
+                  <div class="tool-line"><code>biblecinema_tools_status</code><span>Herramientas instaladas (Krita, Blender, Natron…) y versiones.</span></div>
                 </div>
               </div>
             </details>
@@ -1326,13 +1442,28 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
           <div class="sec-index">
             <div class="sec-num">07 / HISTORIAL DE VERSIONES</div>
             <h2 data-i="cl.title">Evolución continua del estudio</h2>
-            <p data-i="cl.sub">Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (21 herramientas), auditoría E2E y suma SHA-256 pública.</p>
+            <p data-i="cl.sub">Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (25 herramientas), auditoría E2E y suma SHA-256 pública.</p>
           </div>
 
           <div class="changelog-list">
             <article class="cl-item latest">
               <div class="cl-head">
-                <span class="cl-ver">v1.9.2 · ACTUAL</span>
+                <span class="cl-ver">v1.10.0 · ACTUAL</span>
+                <span style="font-family:var(--font-mono); font-size:11px; color:var(--muted);">2026-12-13</span>
+              </div>
+              <h3 data-i="cl.v110.h">Estudio completo: 10 páginas, herramientas dentro del estudio, Autopilot con IA y automatizaciones</h3>
+              <ul>
+                <li data-i="cl.v110.l1"><strong>Herramientas con un clic:</strong> el Hub instala, actualiza y quita Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender desde la descarga oficial con SHA-256; MoonRay opcional con Docker.</li>
+                <li data-i="cl.v110.l2"><strong>Páginas nuevas Arte 2D, Movimiento (MoCap), VFX y Render 3D:</strong> trabajos en segundo plano con progreso y cancelación; cada resultado es una versión nueva del plano.</li>
+                <li data-i="cl.v110.l3"><strong>Autopilot (Mission Control, Ctrl+Espacio):</strong> planifica y ejecuta pasos con topes de gasto, aprobaciones, Parada total y CLI; 4 herramientas MCP nuevas (25 en total).</li>
+                <li data-i="cl.v110.l4"><strong>Automatizaciones:</strong> cada día a la hora, nueva grabación de FreeMoCap o episodio listo → Autopilot (nivel ≤ 2) o importar la grabación.</li>
+                <li data-i="cl.v110.l5"><strong>Menú principal, paleta Ctrl+K, Configuraciones e Inspector F4</strong>, más seguridad: protección Host/Origin, actualizador que exige SHA-256 y procesos sin shell.</li>
+              </ul>
+            </article>
+
+            <article class="cl-item">
+              <div class="cl-head">
+                <span class="cl-ver">v1.9.2</span>
                 <span style="font-family:var(--font-mono); font-size:11px; color:var(--muted);">2026-12-10</span>
               </div>
               <h3 data-i="cl.v192.h">Estación Pro NLE Multi-Salas y Multi-Ventana (Tauri 2.0 + Dockview + Palco 3D + Copiloto + Academia + PixiJS + Wavesurfer + OTIO)</h3>
@@ -1403,7 +1534,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               <div class="inst-card">
                 <div class="inst-num">PASO 01</div>
                 <h4 data-i="in1.t">Descarga el instalador (.exe) o ZIP Portátil</h4>
-                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.9.2.exe</code> (209,6 MB) o el paquete portátil <code>BibleCinemaOS-Studio-v1.9.2-Windows.zip</code> (302,3 MB).</p>
+                <p data-i="in1.p">Descarga <code>BibleCinemaOS-Studio-Setup-1.10.0.exe</code> (219,1 MB) o el paquete portátil <code>BibleCinemaOS-Studio-v1.10.0-Windows.zip</code> (298,4 MB).</p>
               </div>
               <div class="inst-card">
                 <div class="inst-num">PASO 02</div>
@@ -1427,13 +1558,13 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                 <h3 style="margin:0;" data-i="sha.t">Verificación de Integridad (Windows PowerShell)</h3>
                 <button type="button" class="copy-btn" onclick="copyCodeBlock('sha-verify-block', this)" data-i="btn.copy">Copiar</button>
               </div>
-              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.9.2.exe -Algorithm SHA256
-# Esperado v1.9.2 Instalador (.exe · 209,6 MB):
-# d503a700c0d84997ffb6a017bb11a9e33aaecf1ae22c901b6224652bbe2ac0e0
+              <pre class="code-block" id="sha-verify-block">Get-FileHash .\BibleCinemaOS-Studio-Setup-1.10.0.exe -Algorithm SHA256
+# Esperado v1.10.0 Instalador (.exe · 219,1 MB):
+# 88231141caec06f86bb9beee3ce2cb0d5df70685dd035569657716f922c1f9e8
 
-Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
-# Esperado v1.9.2 Paquete Portátil (.zip · 302,3 MB):
-# 05eca6806f53ffd8c836a000365f51a321adf280163e4b0daf5e1b832cf0076d</pre>
+Get-FileHash .\BibleCinemaOS-Studio-v1.10.0-Windows.zip -Algorithm SHA256
+# Esperado v1.10.0 Paquete Portátil (.zip · 298,4 MB):
+# 22c6ac3486c1c85d8d0ff1f40ecb4774478b7d6f734b86e124bcf9bb257757fd</pre>
             </div>
 
             <details>
@@ -1441,8 +1572,8 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
               <div class="det-body" data-i="faq1.a">No. Puedes trabajar 100 % a $0 con Palco 3D, Copiloto Director, Academia, Google Flow (Edge CDP nativo), Edge-TTS, Fish.audio (plan gratuito), Chatterbox Offline, Cinema 2.5D, Compositor Musical Local y exportación OTIO / Vegas 15.</div>
             </details>
             <details>
-              <summary data-i="faq2.q">¿Al actualizar a v1.9.2 pierdo mi Biblia o mis proyectos anteriores?</summary>
-              <div class="det-body" data-i="faq2.a">No. El instalador y el Auto-Updater jamás borran <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> ni <code>output/</code>. Además, la v1.9.2 importa tu Biblia existente de forma automática y no destructiva en tu espacio principal de SQLite.</div>
+              <summary data-i="faq2.q">¿Al actualizar a v1.10.0 pierdo mi Biblia o mis proyectos anteriores?</summary>
+              <div class="det-body" data-i="faq2.a">No. El instalador y el Auto-Updater jamás borran <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> ni <code>output/</code>. Además, la v1.10.0 importa tu Biblia existente de forma automática y no destructiva en tu espacio principal de SQLite.</div>
             </details>
             <details>
               <summary data-i="faq3.q">¿Windows SmartScreen o Defender muestran un aviso al abrir el .exe?</summary>
@@ -1450,9 +1581,9 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
             </details>
 
             <div style="margin-top:24px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
-              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-Setup-1.9.2.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.9.2)</a>
-              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-v1.9.2-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.9.2)</a>
-              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.9.2" target="_blank" rel="noopener" data-i="foot.rel">Ver Release y SHA256SUMS.txt</a>
+              <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-Setup-1.10.0.exe" download data-i="foot.dl">Descargar Instalador Windows (.exe · v1.10.0)</a>
+              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-v1.10.0-Windows.zip" download data-i="hero.cta_zip">Paquete Portátil (.zip · v1.10.0)</a>
+              <a class="btn" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.10.0" target="_blank" rel="noopener" data-i="foot.rel">Ver Release y SHA256SUMS.txt</a>
             </div>
           </div>
         </div>
@@ -1462,7 +1593,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
 
   <footer>
     <div class="wrap foot-inner">
-      <div>BibleCinemaOS Studio Pro · v1.9.2 · © 2026 SrSatriano</div>
+      <div>BibleCinemaOS Studio Pro · v1.10.0 · © 2026 SrSatriano</div>
       <div class="foot-links">
         <a href="manual/Manual-Oficial-BibleCinemaOS-ES.pdf" target="_blank" rel="noopener">Manual PDF (ES)</a>
         <a href="manual/Manual-Oficial-BibleCinemaOS-PT.pdf" target="_blank" rel="noopener">Manual PDF (PT)</a>
@@ -1474,12 +1605,60 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
   </footer>
 
   <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-    <img id="lb-img" src="assets/v192_04_stage3d_copilot.png" alt="Vista ampliada" />
+    <img id="lb-img" src="assets/v110_01_tools_hub.webp" alt="Vista ampliada" />
   </div>
 
   <script>
-    const SHOT_ORDER = ["stage3d", "academy", "cut", "popout", "hub", "world", "script", "sound", "deliver"];
+    const SHOT_ORDER = ["tools", "art", "motion", "vfx", "render", "autopilot", "automations", "inspector", "stage3d", "cut"];
     const SHOTS = {
+      tools: {
+        src: "assets/v110_01_tools_hub.webp",
+        es: ["Hub de herramientas · todo queda dentro del estudio:", "un clic instala la versión oficial de Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender, verifica el SHA-256 y avisa cuando hay actualización."],
+        en: ["Tools Hub · everything stays inside the studio:", "one click installs the official Krita, Pencil2D, OpenToonz, Natron, FreeMoCap and Blender builds, checks SHA-256 and flags updates."],
+        pt: ["Hub de ferramentas · tudo fica dentro do estúdio:", "um clique instala a versão oficial de Krita, Pencil2D, OpenToonz, Natron, FreeMoCap e Blender, confere o SHA-256 e avisa quando há atualização."]
+      },
+      art: {
+        src: "assets/v110_02_art.webp",
+        es: ["Página Arte 2D · el plano cobra vida:", "animación automática de un clic, animación a mano en Pencil2D u OpenToonz y retoque por lotes en Krita. Cada resultado es una versión nueva."],
+        en: ["2D Art page · the shot comes alive:", "one-click automatic animation, hand animation in Pencil2D or OpenToonz, and batch retouching in Krita. Every result is a new version."],
+        pt: ["Página Arte 2D · o plano ganha vida:", "animação automática de um clique, animação à mão no Pencil2D ou OpenToonz e retoque em lote no Krita. Cada resultado é uma versão nova."]
+      },
+      motion: {
+        src: "assets/v110_08_motion.webp",
+        es: ["Movimiento · captura con una webcam:", "graba en FreeMoCap, importa la grabación y el estudio la convierte en esqueleto BVH con vista previa en Blender, lista para el plano."],
+        en: ["Motion · capture with a webcam:", "record in FreeMoCap, import the take and the studio turns it into a BVH skeleton with a Blender preview, ready for the shot."],
+        pt: ["Movimento · captura com uma webcam:", "grave no FreeMoCap, importe a gravação e o estúdio a converte em esqueleto BVH com prévia no Blender, pronta para o plano."]
+      },
+      vfx: {
+        src: "assets/v110_03_vfx.webp",
+        es: ["VFX por nodos · antes y después:", "preajustes como Luz divina o Cielo dorado y una cadena de nodos con controles. Mira la vista previa, aplica, o termina en Natron."],
+        en: ["Node VFX · before and after:", "presets like Divine light or Golden sky plus a node chain with sliders. Preview it, apply it, or finish in Natron."],
+        pt: ["VFX por nós · antes e depois:", "predefinições como Luz divina ou Céu dourado e uma cadeia de nós com controles. Veja a prévia, aplique ou finalize no Natron."]
+      },
+      render: {
+        src: "assets/v110_04_render.webp",
+        es: ["Render 3D · Blender en segundo plano:", "sube un modelo (.glb, .obj, .fbx…) y genera un giro 360° con Eevee o Cycles. MoonRay opcional para un cuadro de cine en Docker aislado."],
+        en: ["3D Render · Blender in the background:", "upload a model (.glb, .obj, .fbx…) and render a 360° turntable with Eevee or Cycles. Optional MoonRay for a cinema frame in isolated Docker."],
+        pt: ["Render 3D · Blender em segundo plano:", "envie um modelo (.glb, .obj, .fbx…) e gere um giro 360° com Eevee ou Cycles. MoonRay opcional para um quadro de cinema em Docker isolado."]
+      },
+      autopilot: {
+        src: "assets/v110_06_autopilot.webp",
+        es: ["Mission Control · Autopilot (Ctrl+Espacio):", "describe el objetivo y la IA planifica y ejecuta los pasos, con topes de gasto, aprobaciones en los pasos caros y Parada total."],
+        en: ["Mission Control · Autopilot (Ctrl+Space):", "describe the goal and the AI plans and runs the steps, with spending caps, approvals on costly steps and a full stop."],
+        pt: ["Mission Control · Autopilot (Ctrl+Espaço):", "descreva o objetivo e a IA planeja e executa os passos, com tetos de gasto, aprovações nos passos caros e Parada total."]
+      },
+      automations: {
+        src: "assets/v110_07_automations.webp",
+        es: ["Automatizaciones · el estudio trabaja solo:", "cada día a la hora, al llegar una grabación nueva o al terminar un episodio. Todo pasa por el Autopilot y sus límites."],
+        en: ["Automations · the studio works on its own:", "every day at a set time, when a new recording arrives or an episode finishes. Everything runs through the Autopilot and its limits."],
+        pt: ["Automações · o estúdio trabalha sozinho:", "todo dia no horário, ao chegar uma gravação nova ou ao terminar um episódio. Tudo passa pelo Autopilot e seus limites."]
+      },
+      inspector: {
+        src: "assets/v110_05_inspector.webp",
+        es: ["Inspector F4 · el plano a mano en cualquier página:", "imagen actual, versiones, efecto y render del plano, con acciones rápidas para animar o aplicar un efecto sin cambiar de página."],
+        en: ["F4 Inspector · the shot at hand on any page:", "current image, versions, effect and render of the shot, with quick actions to animate or apply an effect without leaving the page."],
+        pt: ["Inspector F4 · o plano à mão em qualquer página:", "imagem atual, versões, efeito e render do plano, com ações rápidas para animar ou aplicar efeito sem trocar de página."]
+      },
       stage3d: {
         src: "assets/v192_04_stage3d_copilot.png",
         es: ["Sala 4 · Palco 3D (Three.js) + Copiloto Director IA + Grafo de Nodos:", "cámara virtual 24–85 mm, actores con cono de mirada, captura PNG, consejo opcional de Cine Negro 1960 / Michael Caine y grafo XYFlow."],
@@ -1530,9 +1709,9 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
       },
       deliver: {
         src: "assets/v192_08_deliver_otio_clips.png",
-        es: ["Sala 7 · Entrega (Render 2 Etapas, Clips Vegas 15, OpenTimelineIO y MCP):", "telemetría SSE en vivo, exportación estándar .otio + _vegas.edl, Clips Limpios con barrido bokeh, Google Flow Edge CDP y 21 herramientas MCP."],
-        en: ["Room 7 · Deliver (2-Stage Render, Vegas 15 Clips, OpenTimelineIO & MCP):", "live SSE telemetry, Hollywood .otio + _vegas.edl export, Clean Clips with bokeh wipe, native Edge CDP Google Flow, and 21 MCP tools."],
-        pt: ["Sala 7 · Entrega (Render 2 Etapas, Clipes Vegas 15, OpenTimelineIO e MCP):", "telemetria SSE ao vivo, exportação padrão .otio + _vegas.edl, Clipes Limpos com barrido bokeh, Google Flow Edge CDP e 21 ferramentas MCP."]
+        es: ["Sala 7 · Entrega (Render 2 Etapas, Clips Vegas 15, OpenTimelineIO y MCP):", "telemetría SSE en vivo, exportación estándar .otio + _vegas.edl, Clips Limpios con barrido bokeh, Google Flow Edge CDP y 25 herramientas MCP."],
+        en: ["Room 7 · Deliver (2-Stage Render, Vegas 15 Clips, OpenTimelineIO & MCP):", "live SSE telemetry, Hollywood .otio + _vegas.edl export, Clean Clips with bokeh wipe, native Edge CDP Google Flow, and 25 MCP tools."],
+        pt: ["Sala 7 · Entrega (Render 2 Etapas, Clipes Vegas 15, OpenTimelineIO e MCP):", "telemetria SSE ao vivo, exportação padrão .otio + _vegas.edl, Clipes Limpos com barrido bokeh, Google Flow Edge CDP e 25 ferramentas MCP."]
       }
     };
 
@@ -1561,21 +1740,21 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
 
     const TEXT = {
       es: {
-        "nav.rooms": "7 Salas & Estilos", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Costes", "nav.mcp": "MCP (21)", "nav.manual": "Manual PDF", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
+        "nav.rooms": "10 Páginas", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Costes", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
-        "hero.kicker": "Estación Pro NLE Nativa · Windows 10/11 · Tauri 2.0 + Dockview",
-        "hero.title": "Estación de producción cinematográfica, <em>del Palco 3D al montaje multipista.</em>",
-        "hero.desc": "BibleCinemaOS Studio Pro v1.9.2 organiza todo tu estudio en 7 salas profesionales con paneles reorganizables, ventanas Pop-Out para segunda pantalla, proyectos aislados en SQLite, Palco 3D con Copiloto Director y Academia de Cine, Monitor WebGL PixiJS, ondas Wavesurfer, exportación OpenTimelineIO y FFmpeg embutido de fábrica.",
-        "hero.cta_dl": "Descargar Instalador Windows · v1.9.2", "hero.cta_zip": "Paquete Portátil (.zip · v1.9.2)", "hero.cta_manual": "Manual Oficial (PDF)",
-        "mon.t_stage3d": "01 · Palco 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "03 · Corte WebGL + 24fps", "mon.t_popout": "04 · 2ª Pantalla Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Guion", "mon.t_sound": "08 · Sonido", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clic para ampliar · Teclas ← / →",
-        "s1.title": "7 salas dedicadas y paneles reorganizables", "s1.sub": "Inspirado en estaciones de montaje de cine (DaVinci Resolve / ArtCraft Studio): cada fase tiene su propia sala, deshacer global (Ctrl+Z / Ctrl+Y) y ventanas independientes para un segundo monitor.",
+        "hero.kicker": "Nuevo 1.10 · Estudio completo · Windows 10/11",
+        "hero.title": "Todo tu estudio de cine en una ventana, <em>con una IA que trabaja por ti.</em>",
+        "hero.desc": "BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, del guion a la entrega, y trae dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender: se instalan, actualizan y quitan con un clic, con descarga oficial verificada por SHA-256. El Autopilot hace el trabajo repetitivo con topes de gasto y aprobaciones, y las automatizaciones lo ponen en marcha solas.",
+        "hero.cta_dl": "Descargar Instalador Windows · v1.10.0", "hero.cta_zip": "Paquete Portátil (.zip · v1.10.0)", "hero.cta_manual": "Manual Oficial (PDF)",
+        "mon.t_stage3d": "09 · Escenario 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "10 · Corte WebGL", "mon.t_popout": "04 · 2ª Pantalla Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Guion", "mon.t_sound": "08 · Sonido", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clic para ampliar · Teclas ← / →",
+        "s1.title": "10 páginas, del guion a la entrega", "s1.sub": "Cada fase tiene su página (Shift+1…0), con menú principal, paleta Ctrl+K, Configuraciones, Inspector F4, deshacer global y ventanas para un segundo monitor.",
         "r1.h": "Gestor de Proyectos", "r1.p": "Crea proyectos 100 % aislados con su propio paquete de estilo y comprueba CPU, RAM, GPU CUDA y FFmpeg local.",
         "r2.h": "Reparto, Sets y Props", "r2.p": "Fichas visuales con fotos de referencia, Soul ID, arquitectura, iluminación y objetos aislados por proyecto.",
         "r3.h": "Importador y Escaleta", "r3.p": "Importación instantánea $0 con casilla explícita «Sin narrador», escaleta plano a plano y salto directo al Palco 3D.",
         "r4.h": "Cámara 3D y Dirección", "r4.p": "Lentes 24–85 mm, actores con cono de mirada, captura PNG, Copiloto Director IA, Academia 3 niveles y grafo de nodos.",
         "r5.h": "Monitor, Color y Línea 24fps", "r5.p": "Etalonaje Lift/Gamma/Gain/LUTs en tiempo real, Chroma Key #00FF00, pistas V1–V3/A1–A3 y Pop-Out a 2ª pantalla.",
         "r6.h": "Voces, Ondas y Música", "r6.p": "Formas de onda interactivas, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS y compositor instrumental -14 LUFS.",
-        "r7.h": "Render, Clips, OTIO y MCP", "r7.p": "Pipeline 2 fases con telemetría SSE, Clips Limpios para Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP y 21 MCP.",
+        "r7.h": "Render, Clips, OTIO y MCP", "r7.p": "Pipeline 2 fases con telemetría SSE, Clips Limpios para Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP y 25 MCP.",
         "cmp.left": "← Sala 4 · Palco 3D + Copiloto", "cmp.t": "Del Bloqueo 3D a la Sala de Corte WebGL", "cmp.s": "Arrastra la barra vertical para ver cómo la guía 3D pasa directa al Monitor PixiJS y la línea 24 fps.", "cmp.right": "Sala 5 · Corte WebGL + 24fps →",
         "packs.title": "6 Paquetes de Estilo Visual (Proyectos Aislados en SQLite)",
         "pk1.p": "Drama histórico realista, lentes anamórficas 35 mm, luz mediterránea dorada y texturas orgánicas.",
@@ -1600,15 +1779,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "tb.mode": "Modo / Preset", "tb.img": "Fotogramas (Imagen)", "tb.vid": "Vídeo y Movimiento", "tb.vox": "Voces y Música", "tb.cost": "Coste", "tb.r1.m": "Modo Gratuito Local", "tb.r2.c": "Tope <code>max_budget_usd</code>", "tb.r3.c": "RTX fija o alquiler/h",
         "sim.h": "Simulador Interactivo de Enrutamiento por Plano (24 fps)", "sim.sub": "Haz clic en cualquier bloque de la línea de tiempo", "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Entrega OTIO / DaVinci",
         "calc.h": "Calculadora Orientativa de Episodio y Presupuesto", "calc.dur": "Duración (1 a 30 min):", "calc.m1": "Gratuito ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Planos Estimados", "calc.k2": "Enrutamiento", "calc.k3": "Fase 1 (Audio + KF)", "calc.k4": "Total Estimado",
-        "s4.title": "21 herramientas MCP para Claude, Gemini y ChatGPT", "s4.sub": "El ejecutable Tauri 2.0 reenvía automáticamente <code>--mcp-stdio</code> al motor integrado (sin instalar Python) y expone Streamable HTTP en <code>/mcp</code>.",
-        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT y Remotos)", "mcp.sum": "Ver las 21 herramientas MCP y 3 recursos incluidos",
+        "s4.title": "25 herramientas MCP para Claude, Gemini y ChatGPT", "s4.sub": "El ejecutable Tauri 2.0 reenvía automáticamente <code>--mcp-stdio</code> al motor integrado (sin instalar Python) y expone Streamable HTTP en <code>/mcp</code>.",
+        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT y Remotos)", "mcp.sum": "Ver las 25 herramientas MCP y 3 recursos incluidos",
         "s5.title": "Estándares de imagen, sonido y postproducción", "s5.sub": "Construido exclusivamente con librerías de licencia comercial segura (MIT / Apache-2.0 / BSD-3) y binarios FFmpeg integrados.",
         "sp.v": "Vídeo, Color y 3D", "sp.a": "Audio, Voces y Música", "sp.nle": "Intercambio NLE (Hollywood)", "sp.arch": "Arquitectura y Privacidad",
         "man.title": "Manual paso a paso de cero al 100 %", "man.sub": "Incluido en el Menú Inicio tras instalar y listo para descargar en PDF editorial de 12 páginas (Español y Português).",
         "man.c1.p": "12 páginas ilustradas sin tecnicismos: requisitos del PC, instalación en Windows, Modo $0, canales YouTube, Vegas 15, clonación vocal y MCP.",
         "man.c2.p": "Guia completo do zero ao 100%: requisitos de hardware, GPU alugada vs física, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15 e referência rápida.",
         "man.open_es": "Leer PDF (ES)", "man.open_pt": "Ler PDF (PT)", "man.dl": "Descargar", "man.c3.tag": "COMPATIBILIDAD WINDOWS", "man.c3.h": "Requisitos Mínimos",
-        "cl.title": "Evolución continua del estudio", "cl.sub": "Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (21 herramientas), auditoría E2E y suma SHA-256 pública.",
+        "cl.title": "Evolución continua del estudio", "cl.sub": "Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (25 herramientas), auditoría E2E y suma SHA-256 pública.",
         "cl.v192.h": "Estación Pro NLE Multi-Salas y Multi-Ventana (Tauri 2.0 + Dockview + Palco 3D + Copiloto + Academia + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Nueva Estación Nativa Multi-Ventana (Tauri 2.0 + Dockview + 7 Salas):</strong> paneles reorganizables estilo DaVinci Resolve + ventanas Pop-Out para 2ª pantalla (<code>Monitor WebGL</code>, <code>Palco 3D</code>, <code>Academia</code>, <code>Nodos</code> y <code>Sonido</code>), <code>Ctrl+Z/Y</code> global y proyectos 100 % aislados en <code>SQLite</code> con 6 Paquetes de Estilo.",
         "cl.v192.l2": "<strong>Palco 3D Interactivo (Three.js) + Copiloto Director IA + Academia (3 Niveles) + Grafo XYFlow:</strong> lentes <code>24/35/50/85 mm</code>, actores con cono de mirada, captura PNG como guía visual, consejos opcionales de dirección y Academia <em>Básico / Avanzado / Pro</em> (<em>Mirada Michael Caine</em> y <em>Noir 1960</em> cargables directo en 3D).",
@@ -1622,32 +1801,101 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "cl.older.l1": "Compositor cinematográfico local <code>$0</code> + ElevenLabs Music, Manual Oficial de 12 páginas (ES/PT), Clips Limpios con barrido óptico bokeh para Sony Vegas 15, Estudio de Voces (Chatterbox / VoiceStudio / ElevenLabs) y servidor MCP STDIO/HTTP.",
         "s8.title": "Instalación en Windows y verificación SHA-256", "s8.sub": "Listo en Windows 10 y Windows 11 64-bit con Edge WebView2. No requiere Python, no requiere winget ni permisos de administrador.",
         "tr1.t": "Tauri 2.0 Nativo", "tr1.s": "Multi-ventana real sin consola CMD ni Python externo.", "tr2.t": "Claves 100 % Locales", "tr2.s": "Aisladas en .env en tu PC y saneadas en diagnósticos.", "tr3.t": "Proyectos Protegidos", "tr3.s": "Actualizar jamás borra workspaces/, bible/, .env ni output/.", "tr4.t": "Integridad SHA-256", "tr4.s": "Instalador .exe y Paquete Portátil .zip verificables.",
-        "in1.t": "Descarga el instalador (.exe) o ZIP Portátil", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.9.2.exe</code> (209,6 MB) o el paquete portátil <code>BibleCinemaOS-Studio-v1.9.2-Windows.zip</code> (302,3 MB).",
+        "in1.t": "Descarga el instalador (.exe) o ZIP Portátil", "in1.p": "Descarga <code>BibleCinemaOS-Studio-Setup-1.10.0.exe</code> (219,1 MB) o el paquete portátil <code>BibleCinemaOS-Studio-v1.10.0-Windows.zip</code> (298,4 MB).",
         "in2.t": "Elige idioma y acepta los Términos de Uso", "in2.p": "Asistente disponible en Español, English y Português (Brasil), instalación por usuario sin requerir contraseña de administrador.",
         "in3.t": "FFmpeg y FFprobe ya embutidos en bin/", "in3.p": "No necesita descargar códecs ni usar <code>winget</code>. Funciona nada más terminar incluso en Windows 10 limpio.",
         "in4.t": "Abre las 7 Salas y crea tu primer proyecto", "in4.p": "Tus proyectos previos se migran automáticamente a SQLite sin borrar nada. Empieza a $0 o añade tus APIs en <strong>Sala 7 · Entrega</strong>.",
         "sha.t": "Verificación de Integridad (Windows PowerShell)",
         "faq1.q": "¿Necesito pagar APIs para usar el estudio?", "faq1.a": "No. Puedes trabajar 100 % a $0 con Palco 3D, Copiloto Director, Academia, Google Flow (Edge CDP nativo), Edge-TTS, Fish.audio (plan gratuito), Chatterbox Offline, Cinema 2.5D, Compositor Musical Local y exportación OTIO / Vegas 15.",
-        "faq2.q": "¿Al actualizar a v1.9.2 pierdo mi Biblia o mis proyectos anteriores?", "faq2.a": "No. El instalador y el Auto-Updater jamás borran <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> ni <code>output/</code>. Además, la v1.9.2 importa tu Biblia existente de forma automática y no destructiva en tu espacio principal de SQLite.",
+        "faq2.q": "¿Al actualizar a v1.10.0 pierdo mi Biblia o mis proyectos anteriores?", "faq2.a": "No. El instalador y el Auto-Updater jamás borran <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> ni <code>output/</code>. Además, la v1.10.0 importa tu Biblia existente de forma automática y no destructiva en tu espacio principal de SQLite.",
         "faq3.q": "¿Windows SmartScreen o Defender muestran un aviso al abrir el .exe?", "faq3.a": "Es habitual en software independiente antes de añadir certificado EV comercial. Pulsa <strong>Más información → Ejecutar de todas formas</strong> y añade <code>%LOCALAPPDATA%\\BibleCinemaOS</code> a las exclusiones de Windows Defender para un arranque instantáneo. Si prefieres no usar instalador, usa el <strong>Paquete Portátil (.zip)</strong>.",
-        "foot.dl": "Descargar Instalador Windows (.exe · v1.9.2)", "foot.rel": "Ver Release y SHA256SUMS.txt"
+        "foot.dl": "Descargar Instalador Windows (.exe · v1.10.0)", "foot.rel": "Ver Release y SHA256SUMS.txt",
+        "nav.studio": "Herramientas",
+        "mon.t_tools": "01 · Herramientas (1 clic)",
+        "mon.t_art": "02 · Arte 2D",
+        "mon.t_motion": "03 · Movimiento (MoCap)",
+        "mon.t_vfx": "04 · VFX por nodos",
+        "mon.t_render": "05 · Render 3D",
+        "mon.t_autopilot": "06 · Autopilot",
+        "mon.t_automations": "07 · Automatizaciones",
+        "mon.t_inspector": "08 · Inspector F4",
+        "xt.krita.page": "Arte",
+        "xt.krita.p": "Retoque por lotes: marca los planos, píntalos y el estudio recoge solo las imágenes que cambiaste.",
+        "xt.pencil2d.page": "Arte",
+        "xt.pencil2d.p": "Animación dibujada a mano sobre el fotograma clave, ya preparado como capa de fondo.",
+        "xt.opentoonz.page": "Arte",
+        "xt.opentoonz.p": "Animación 2D de producción (xsheet). Renderiza allí y aplica al plano con un clic.",
+        "xt.natron.page": "VFX",
+        "xt.natron.p": "La misma cadena de efectos del estudio se abre en Natron para el acabado fino.",
+        "xt.freemocap.page": "Movimiento",
+        "xt.freemocap.p": "Captura de movimiento con webcams comunes, convertida en esqueleto BVH para el plano.",
+        "xt.blender.page": "Render",
+        "xt.blender.p": "Giro 360° de modelos 3D con Eevee o Cycles, en segundo plano y sin abrir Blender.",
+        "xt.moonray.page": "Render · opcional",
+        "xt.moonray.p": "Render de cine en un contenedor Docker sin internet. Para quien quiere ir más lejos.",
+        "xf.autopilot.h": "Autopilot con IA",
+        "xf.autopilot.p": "Pide «anima el episodio con luz divina y exporta». La IA planifica, un guardián determinista revisa cada paso, y tú apruebas lo caro. Topes de US$ 5 por ejecución y US$ 20 por día.",
+        "xf.automations.h": "Automatizaciones",
+        "xf.automations.p": "Programa el estudio: cada mañana a las 8, cuando llega una grabación de FreeMoCap o al terminar un episodio. Nunca sube del nivel 2 de autonomía.",
+        "xf.vfx.h": "Nada se pierde",
+        "xf.vfx.p": "Cada animación, efecto o render crea una versión nueva del plano. El original nunca se borra y puedes volver atrás cuando quieras.",
+        "s0.num": "NUEVO EN 1.10 / ESTUDIO COMPLETO",
+        "s0.title": "Las herramientas viven dentro del estudio",
+        "s0.sub": "No hace falta saber instalar nada. En el Hub, un clic descarga la versión oficial, verifica la firma SHA-256 y la deja lista. Cada herramienta aparece en la página donde se usa.",
+        "s0.safe": "<strong>Seguridad:</strong> solo descargas oficiales con SHA-256, programas abiertos sin consola ni shell, MoonRay en Docker sin red y tus claves nunca salen del equipo.",
+        "pg1.h": "Gestor de Proyectos",
+        "pg1.p": "Proyectos 100 % aislados con su paquete de estilo, diagnóstico de CPU/GPU/FFmpeg y el Hub de herramientas.",
+        "pg1.n": "01 · HUB",
+        "pg2.h": "Reparto, Sets y Props",
+        "pg2.p": "Fichas visuales con fotos de referencia, Soul ID, arquitectura, iluminación y objetos por proyecto.",
+        "pg2.n": "02 · MUNDO",
+        "pg3.h": "Importador y Escaleta",
+        "pg3.p": "Importación $0, escaleta plano a plano y salto directo al Escenario 3D.",
+        "pg3.n": "03 · GUION",
+        "pg4.h": "Arte 2D",
+        "pg4.p": "Animación automática de un clic, animación a mano y retoque por lotes, siempre como versión nueva.",
+        "pg4.n": "04 · ARTE",
+        "pg5.h": "Escenario 3D y MoCap",
+        "pg5.p": "Cámara virtual 24–85 mm, Copiloto Director, Academia y captura de movimiento a BVH.",
+        "pg5.n": "05 · MOVIMIENTO",
+        "pg6.h": "Monitor, Color y Línea 24 fps",
+        "pg6.p": "Etalonaje Lift/Gamma/Gain/LUTs, Chroma Key, pistas V1–V3/A1–A3 y 2ª pantalla.",
+        "pg6.n": "06 · CORTE",
+        "pg7.h": "Efectos Visuales",
+        "pg7.p": "5 preajustes bíblicos y cadena de nodos con vista previa antes/después; acabado en Natron.",
+        "pg7.n": "07 · VFX",
+        "pg8.h": "Voces, Ondas y Música",
+        "pg8.p": "Ondas interactivas, Fish.audio, ElevenLabs, Chatterbox offline, Edge-TTS y música -14 LUFS.",
+        "pg8.n": "08 · SONIDO",
+        "pg9.h": "Render 3D",
+        "pg9.p": "Modelos .glb/.obj/.fbx/.usd, giro 360° en Blender y cuadro de cine opcional con MoonRay.",
+        "pg9.n": "09 · RENDER",
+        "pg10.h": "Render, Clips, OTIO y MCP",
+        "pg10.p": "Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 25 herramientas MCP.",
+        "pg10.n": "00 · ENTREGA",
+        "cl.v110.h": "Estudio completo: 10 páginas, herramientas dentro del estudio, Autopilot con IA y automatizaciones",
+        "cl.v110.l1": "<strong>Herramientas con un clic:</strong> el Hub instala, actualiza y quita Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender desde la descarga oficial con SHA-256; MoonRay opcional con Docker.",
+        "cl.v110.l2": "<strong>Páginas nuevas Arte 2D, Movimiento (MoCap), VFX y Render 3D:</strong> trabajos en segundo plano con progreso y cancelación; cada resultado es una versión nueva del plano.",
+        "cl.v110.l3": "<strong>Autopilot (Mission Control, Ctrl+Espacio):</strong> planifica y ejecuta pasos con topes de gasto, aprobaciones, Parada total y CLI; 4 herramientas MCP nuevas (25 en total).",
+        "cl.v110.l4": "<strong>Automatizaciones:</strong> cada día a la hora, nueva grabación de FreeMoCap o episodio listo → Autopilot (nivel ≤ 2) o importar la grabación.",
+        "cl.v110.l5": "<strong>Menú principal, paleta Ctrl+K, Configuraciones e Inspector F4</strong>, más seguridad: protección Host/Origin, actualizador que exige SHA-256 y procesos sin shell."
       },
       en: {
-        "nav.rooms": "7 Rooms & Styles", "nav.stage3d": "3D Stage & Academy", "nav.engines": "Engines & Cost", "nav.mcp": "MCP (21)", "nav.manual": "Manual PDF", "nav.changelog": "Changelog", "nav.install": "Install", "nav.download": "Download (.exe)",
+        "nav.rooms": "10 Pages", "nav.stage3d": "3D Stage & Academy", "nav.engines": "Engines & Cost", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Changelog", "nav.install": "Install", "nav.download": "Download (.exe)",
         "btn.copy": "Copy", "btn.copied": "Copied ✓",
-        "hero.kicker": "Native Pro NLE Workstation · Windows 10/11 · Tauri 2.0 + Dockview",
-        "hero.title": "Cinematic production suite, <em>from 3D Stage to multi-track cut.</em>",
-        "hero.desc": "BibleCinemaOS Studio Pro v1.9.2 organizes your entire studio into 7 dedicated rooms with dockable panels, native 2nd-monitor Pop-Out windows, isolated SQLite workspaces, interactive 3D Stage with AI Director Copilot & Academy, PixiJS WebGL Monitor, Wavesurfer waveforms, OpenTimelineIO export, and embedded FFmpeg.",
-        "hero.cta_dl": "Download Windows Installer · v1.9.2", "hero.cta_zip": "Portable Package (.zip · v1.9.2)", "hero.cta_manual": "Official Manual (PDF)",
-        "mon.t_stage3d": "01 · 3D Stage + Copilot", "mon.t_academy": "02 · Pro Academy", "mon.t_cut": "03 · WebGL Cut + 24fps", "mon.t_popout": "04 · 2nd Screen Pop-Out", "mon.t_hub": "05 · SQLite Hub", "mon.t_world": "06 · World", "mon.t_script": "07 · Script", "mon.t_sound": "08 · Sound", "mon.t_deliver": "09 · Deliver & OTIO", "mon.zoom": "Click to zoom · Keys ← / →",
-        "s1.title": "7 dedicated rooms & dockable panels", "s1.sub": "Modeled after cinema NLE workstations (DaVinci Resolve / ArtCraft Studio): each production phase owns a dedicated room with global Undo/Redo (Ctrl+Z/Y) and native multi-monitor pop-out windows.",
+        "hero.kicker": "New 1.10 · Complete studio · Windows 10/11",
+        "hero.title": "Your whole film studio in one window, <em>with an AI that does the work.</em>",
+        "hero.desc": "BibleCinemaOS Studio Pro 1.10 brings 10 pages, from script to delivery, and ships Krita, Pencil2D, OpenToonz, Natron, FreeMoCap and Blender inside: install, update and remove each with one click, from the official download checked by SHA-256. The Autopilot handles repetitive work under spending caps and approvals, and automations start it on their own.",
+        "hero.cta_dl": "Download Windows Installer · v1.10.0", "hero.cta_zip": "Portable Package (.zip · v1.10.0)", "hero.cta_manual": "Official Manual (PDF)",
+        "mon.t_stage3d": "09 · 3D Stage + Copilot", "mon.t_academy": "02 · Pro Academy", "mon.t_cut": "10 · WebGL Cut", "mon.t_popout": "04 · 2nd Screen Pop-Out", "mon.t_hub": "05 · SQLite Hub", "mon.t_world": "06 · World", "mon.t_script": "07 · Script", "mon.t_sound": "08 · Sound", "mon.t_deliver": "09 · Deliver & OTIO", "mon.zoom": "Click to zoom · Keys ← / →",
+        "s1.title": "10 pages, from script to delivery", "s1.sub": "Every phase has its own page (Shift+1…0), with a main menu, Ctrl+K palette, Settings, F4 Inspector, global undo and windows for a second monitor.",
         "r1.h": "Project Manager", "r1.p": "Create strictly isolated SQLite projects with decoupled Style Packs and check local CPU, RAM, CUDA GPU, and FFmpeg.",
         "r2.h": "Cast, Sets & Props", "r2.p": "Visual cards with reference photos, Soul IDs, architecture, base lighting, and props isolated per project.",
         "r3.h": "Importer & Shot List", "r3.p": "Instant $0 script import with explicit «No narrator» toggle, shot-by-shot list, and 1-click jump to 3D Stage.",
         "r4.h": "3D Camera & Blocking", "r4.p": "24–85mm lenses, actors with gaze cones, PNG guide capture, AI Director Copilot, 3-tier Academy, and Node Graph.",
         "r5.h": "Monitor, Color & 24fps", "r5.p": "Real-time Lift/Gamma/Gain/LUTs, #00FF00 Chroma Key, V1–V3 / A1–A3 tracks, and 2nd-monitor pop-out.",
         "r6.h": "Voices, Waves & Music", "r6.p": "Interactive waveforms, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS, and -14 LUFS instrumental studio.",
-        "r7.h": "Render, Clips, OTIO & MCP", "r7.p": "2-stage SSE render pipeline, Clean Clips for Vegas 15, OpenTimelineIO (.otio), native Edge CDP Flow, and 21 MCP tools.",
+        "r7.h": "Render, Clips, OTIO & MCP", "r7.p": "2-stage SSE render pipeline, Clean Clips for Vegas 15, OpenTimelineIO (.otio), native Edge CDP Flow, and 25 MCP tools.",
         "cmp.left": "← Room 4 · 3D Stage + Copilot", "cmp.t": "From 3D Blocking to WebGL Cut Room", "cmp.s": "Drag the vertical handle to compare the 3D Stage capture flowing straight into the PixiJS WebGL Monitor & 24fps timeline.", "cmp.right": "Room 5 · WebGL Cut + 24fps →",
         "packs.title": "6 Visual Style Packs (Isolated SQLite Workspaces)",
         "pk1.p": "Grounded historical drama, 35mm anamorphic lenses, Mediterranean golden hour, and organic textures.",
@@ -1672,15 +1920,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "tb.mode": "Mode / Preset", "tb.img": "Keyframes (Image)", "tb.vid": "Video & Motion", "tb.vox": "Voices & Music", "tb.cost": "Cost", "tb.r1.m": "Free Local Mode", "tb.r2.c": "Capped by <code>max_budget_usd</code>", "tb.r3.c": "Owned RTX or hourly rent",
         "sim.h": "Interactive Per-Shot Routing Simulator (24 fps)", "sim.sub": "Click any segment along the timeline", "sim.k_free": "Free Mode ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "Local GPU (ComfyUI)", "sim.k_nle": "OTIO / DaVinci Delivery",
         "calc.h": "Episode Duration & Budget Estimator", "calc.dur": "Duration (1 to 30 min):", "calc.m1": "Free ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Est. Shots", "calc.k2": "Smart Routing", "calc.k3": "Stage 1 (Audio+KF)", "calc.k4": "Estimated Total",
-        "s4.title": "21 MCP tools for Claude, Gemini & ChatGPT", "s4.sub": "The Tauri 2.0 binary forwards <code>--mcp-stdio</code> cleanly to the embedded engine (no Python required) and exposes Streamable HTTP on <code>/mcp</code>.",
-        "mcp.b1": "Local STDIO (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT & Remote)", "mcp.sum": "Inspect all 21 MCP tools & 3 resources",
+        "s4.title": "25 MCP tools for Claude, Gemini & ChatGPT", "s4.sub": "The Tauri 2.0 binary forwards <code>--mcp-stdio</code> cleanly to the embedded engine (no Python required) and exposes Streamable HTTP on <code>/mcp</code>.",
+        "mcp.b1": "Local STDIO (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT & Remote)", "mcp.sum": "Inspect all 25 MCP tools & 3 resources",
         "s5.title": "Broadcast image, audio & NLE standards", "s5.sub": "Built strictly on commercial-safe open-source libraries (MIT / Apache-2.0 / BSD-3) with embedded FFmpeg binaries.",
         "sp.v": "Video, Color & 3D", "sp.a": "Audio, Voices & Music", "sp.nle": "Hollywood NLE Exchange", "sp.arch": "Architecture & Privacy",
         "man.title": "Zero-to-100% Official Manual (PDF)", "man.sub": "Bundled in the Windows Start Menu and ready to read or download as a 12-page illustrated handbook (ES & PT).",
         "man.c1.p": "12 illustrated plain-language pages: PC specs, Windows setup, $0 Mode, YouTube workflows, Sony Vegas 15, voice cloning, and MCP.",
         "man.c2.p": "Complete Portuguese handbook: hardware specs, cloud GPU vs owned GPU, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15, and quick reference.",
         "man.open_es": "Open PDF (ES)", "man.open_pt": "Open PDF (PT)", "man.dl": "Download", "man.c3.tag": "WINDOWS COMPATIBILITY", "man.c3.h": "Minimum Requirements",
-        "cl.title": "Continuous studio evolution", "cl.sub": "Every build passes automated startup smoke-tests, 21-tool MCP STDIO verification, E2E browser audits, and public SHA-256 verification.",
+        "cl.title": "Continuous studio evolution", "cl.sub": "Every build passes automated startup smoke-tests, 25-tool MCP STDIO verification, E2E browser audits, and public SHA-256 verification.",
         "cl.v192.h": "Multi-Room & Multi-Window Pro NLE (Tauri 2.0 + Dockview + 3D Stage + Copilot + Academy + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Native Multi-Window Workstation (Tauri 2.0 + Dockview + 7 Rooms):</strong> DaVinci-style dockable panels + 2nd-screen Pop-Out windows (<code>WebGL Monitor</code>, <code>3D Stage</code>, <code>Academy</code>, <code>Nodes</code>, <code>Sound</code>), global <code>Ctrl+Z/Y</code>, and isolated <code>SQLite</code> projects with 6 Style Packs.",
         "cl.v192.l2": "<strong>Interactive 3D Stage (Three.js) + AI Director Copilot + 3-Tier Academy + XYFlow Graph:</strong> <code>24/35/50/85mm</code> lenses, gaze cones, PNG guide capture, advisory direction tips, and <em>Basic / Advanced / Pro</em> Academy (<em>Michael Caine Gaze</em> & <em>1960s Noir</em> loadable in 3D).",
@@ -1694,32 +1942,101 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "cl.older.l1": "Offline <code>$0</code> cinematic composer + ElevenLabs Music, 12-page PDF manuals (ES/PT), Clean Clips with optical bokeh wipe for Sony Vegas 15, Voice Studio, and STDIO/HTTP MCP server.",
         "s8.title": "Windows installation & SHA-256 checksums", "s8.sub": "Ready on Windows 10 and Windows 11 64-bit with Edge WebView2. Zero Python, zero winget, and no admin password required.",
         "tr1.t": "Native Tauri 2.0", "tr1.s": "True multi-window workstation without CMD or Python.", "tr2.t": "100% Local Keys", "tr2.s": "Stored only in local .env and scrubbed from logs.", "tr3.t": "Protected Projects", "tr3.s": "Updates never touch workspaces/, bible/, .env, or output/.", "tr4.t": "SHA-256 Verified", "tr4.s": "Verifiable .exe installer and portable .zip archive.",
-        "in1.t": "Download installer (.exe) or Portable ZIP", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.9.2.exe</code> (209.6 MB) or portable <code>BibleCinemaOS-Studio-v1.9.2-Windows.zip</code> (302.3 MB).",
+        "in1.t": "Download installer (.exe) or Portable ZIP", "in1.p": "Download <code>BibleCinemaOS-Studio-Setup-1.10.0.exe</code> (219,1 MB) or portable <code>BibleCinemaOS-Studio-v1.10.0-Windows.zip</code> (298,4 MB).",
         "in2.t": "Pick language & accept EULA", "in2.p": "Wizard supports Español, English, and Português (Brasil) with per-user install (no admin rights needed).",
         "in3.t": "FFmpeg & FFprobe bundled in bin/", "in3.p": "Zero codec downloads or <code>winget</code> dependencies — works right out of the box even on fresh Windows 10.",
         "in4.t": "Launch the 7 Rooms & start creating", "in4.p": "Existing Series Bibles migrate non-destructively into SQLite. Run at $0 or configure APIs in <strong>Room 7 · Deliver</strong>.",
         "sha.t": "Integrity Verification (Windows PowerShell)",
         "faq1.q": "Do I need paid AI subscriptions to start?", "faq1.a": "No. You can work 100% at $0 using 3D Stage, Director Copilot, Academy, Google Flow (native Edge CDP), Edge-TTS, Fish.audio free tier, Chatterbox Offline, Cinema 2.5D, Local Music Composer, and OTIO / Vegas 15 exports.",
-        "faq2.q": "Will updating to v1.9.2 erase my Bible or projects?", "faq2.a": "Never. Both the installer and Auto-Updater preserve <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code>, and <code>output/</code>, auto-migrating legacy data safely into SQLite.",
+        "faq2.q": "Will updating to v1.10.0 erase my Bible or projects?", "faq2.a": "Never. Both the installer and Auto-Updater preserve <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code>, and <code>output/</code>, auto-migrating legacy data safely into SQLite.",
         "faq3.q": "Why does Windows SmartScreen / Defender show a prompt?", "faq3.a": "Standard for independent Windows software prior to commercial EV signing. Click <strong>More info → Run anyway</strong> and optionally add <code>%LOCALAPPDATA%\\BibleCinemaOS</code> to Windows Defender exclusions, or use the <strong>Portable ZIP</strong>.",
-        "foot.dl": "Download Windows Installer (.exe · v1.9.2)", "foot.rel": "View Release & SHA256SUMS.txt"
+        "foot.dl": "Download Windows Installer (.exe · v1.10.0)", "foot.rel": "View Release & SHA256SUMS.txt",
+        "nav.studio": "Tools",
+        "mon.t_tools": "01 · Tools (1 click)",
+        "mon.t_art": "02 · 2D Art",
+        "mon.t_motion": "03 · Motion (MoCap)",
+        "mon.t_vfx": "04 · Node VFX",
+        "mon.t_render": "05 · 3D Render",
+        "mon.t_autopilot": "06 · Autopilot",
+        "mon.t_automations": "07 · Automations",
+        "mon.t_inspector": "08 · F4 Inspector",
+        "xt.krita.page": "Art",
+        "xt.krita.p": "Batch retouching: tick the shots, paint them, and the studio collects only the images you changed.",
+        "xt.pencil2d.page": "Art",
+        "xt.pencil2d.p": "Hand-drawn animation over the keyframe, already set up as the background layer.",
+        "xt.opentoonz.page": "Art",
+        "xt.opentoonz.p": "Production 2D animation (xsheet). Render there and apply to the shot in one click.",
+        "xt.natron.page": "VFX",
+        "xt.natron.p": "The studio's own effect chain opens in Natron for fine finishing.",
+        "xt.freemocap.page": "Motion",
+        "xt.freemocap.p": "Motion capture with ordinary webcams, turned into a BVH skeleton for the shot.",
+        "xt.blender.page": "Render",
+        "xt.blender.p": "360° turntables of 3D models with Eevee or Cycles, in the background, without opening Blender.",
+        "xt.moonray.page": "Render · optional",
+        "xt.moonray.p": "Cinema rendering in an offline Docker container. For those who want to go further.",
+        "xf.autopilot.h": "AI Autopilot",
+        "xf.autopilot.p": "Ask for “animate the episode with divine light and export”. The AI plans, a deterministic guard checks every step, and you approve the costly ones. Caps of US$ 5 per run and US$ 20 per day.",
+        "xf.automations.h": "Automations",
+        "xf.automations.p": "Schedule the studio: every morning at 8, when a FreeMoCap recording arrives, or when an episode finishes. Never above autonomy level 2.",
+        "xf.vfx.h": "Nothing gets lost",
+        "xf.vfx.p": "Every animation, effect or render creates a new version of the shot. The original is never deleted and you can go back anytime.",
+        "s0.num": "NEW IN 1.10 / COMPLETE STUDIO",
+        "s0.title": "The tools live inside the studio",
+        "s0.sub": "No setup skills needed. In the Hub, one click downloads the official build, checks its SHA-256 signature and gets it ready. Each tool shows up on the page where it is used.",
+        "s0.safe": "<strong>Security:</strong> official downloads only, checked by SHA-256; tools launched without a console or shell; MoonRay in network-less Docker; your keys never leave the machine.",
+        "pg1.h": "Project Manager",
+        "pg1.p": "Fully isolated projects with their own style pack, CPU/GPU/FFmpeg diagnostics and the Tools Hub.",
+        "pg1.n": "01 · HUB",
+        "pg2.h": "Cast, Sets & Props",
+        "pg2.p": "Visual sheets with reference photos, Soul ID, architecture, lighting and props per project.",
+        "pg2.n": "02 · WORLD",
+        "pg3.h": "Importer & Breakdown",
+        "pg3.p": "$0 import, shot-by-shot breakdown and a direct jump to the 3D Stage.",
+        "pg3.n": "03 · SCRIPT",
+        "pg4.h": "2D Art",
+        "pg4.p": "One-click automatic animation, hand animation and batch retouching, always as a new version.",
+        "pg4.n": "04 · ART",
+        "pg5.h": "3D Stage & MoCap",
+        "pg5.p": "24–85mm virtual camera, Director Copilot, Academy and motion capture to BVH.",
+        "pg5.n": "05 · MOTION",
+        "pg6.h": "Monitor, Color & 24fps Timeline",
+        "pg6.p": "Lift/Gamma/Gain/LUT grading, chroma key, V1–V3/A1–A3 tracks and a second screen.",
+        "pg6.n": "06 · CUT",
+        "pg7.h": "Visual Effects",
+        "pg7.p": "5 biblical presets and a node chain with before/after preview; finish in Natron.",
+        "pg7.n": "07 · VFX",
+        "pg8.h": "Voices, Waves & Music",
+        "pg8.p": "Interactive waveforms, Fish.audio, ElevenLabs, offline Chatterbox, Edge-TTS and -14 LUFS music.",
+        "pg8.n": "08 · SOUND",
+        "pg9.h": "3D Render",
+        "pg9.p": ".glb/.obj/.fbx/.usd models, 360° Blender turntables and an optional MoonRay cinema frame.",
+        "pg9.n": "09 · RENDER",
+        "pg10.h": "Render, Clips, OTIO & MCP",
+        "pg10.p": "2-stage pipeline, Clean Clips for Vegas 15, OpenTimelineIO and 25 MCP tools.",
+        "pg10.n": "00 · DELIVER",
+        "cl.v110.h": "Complete studio: 10 pages, tools inside the studio, AI Autopilot and automations",
+        "cl.v110.l1": "<strong>One-click tools:</strong> the Hub installs, updates and removes Krita, Pencil2D, OpenToonz, Natron, FreeMoCap and Blender from the official download, checked by SHA-256; optional MoonRay via Docker.",
+        "cl.v110.l2": "<strong>New 2D Art, Motion (MoCap), VFX and 3D Render pages:</strong> background jobs with progress and cancel; every result is a new version of the shot.",
+        "cl.v110.l3": "<strong>Autopilot (Mission Control, Ctrl+Space):</strong> plans and runs steps with spending caps, approvals, full stop and a CLI; 4 new MCP tools (25 in total).",
+        "cl.v110.l4": "<strong>Automations:</strong> daily at a set time, a new FreeMoCap recording or a finished episode → Autopilot (level ≤ 2) or import the recording.",
+        "cl.v110.l5": "<strong>Main menu, Ctrl+K palette, Settings and F4 Inspector</strong>, plus security: Host/Origin guard, an updater that requires SHA-256, and shell-free processes."
       },
       pt: {
-        "nav.rooms": "7 Salas & Estilos", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Custos", "nav.mcp": "MCP (21)", "nav.manual": "Manual PDF", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
+        "nav.rooms": "10 Páginas", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Custos", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
-        "hero.kicker": "Estação Pro NLE Nativa · Windows 10/11 · Tauri 2.0 + Dockview",
-        "hero.title": "Estação de produção cinematográfica, <em>do Palco 3D ao corte multipista.</em>",
-        "hero.desc": "O BibleCinemaOS Studio Pro v1.9.2 organiza todo o estúdio em 7 salas profissionais com painéis encaixáveis, janelas Pop-Out para 2ª tela, projetos isolados em SQLite, Palco 3D com Copiloto Diretor e Academia de Cinema, Monitor WebGL PixiJS, ondas Wavesurfer, exportação OpenTimelineIO e FFmpeg embutido de fábrica.",
-        "hero.cta_dl": "Baixar Instalador Windows · v1.9.2", "hero.cta_zip": "Pacote Portátil (.zip · v1.9.2)", "hero.cta_manual": "Manual Oficial (PDF)",
-        "mon.t_stage3d": "01 · Palco 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "03 · Corte WebGL + 24fps", "mon.t_popout": "04 · 2ª Tela Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Roteiro", "mon.t_sound": "08 · Som", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clique para ampliar · Setas ← / →",
-        "s1.title": "7 salas dedicadas e painéis reorganizáveis", "s1.sub": "Inspirado em estações profissionais de cinema (DaVinci Resolve / ArtCraft Studio): cada etapa tem sua sala própria, desfazer global (Ctrl+Z / Ctrl+Y) e janelas independentes para um segundo monitor.",
+        "hero.kicker": "Novo 1.10 · Estúdio completo · Windows 10/11",
+        "hero.title": "Todo o seu estúdio de cinema numa janela, <em>com uma IA que trabalha por você.</em>",
+        "hero.desc": "O BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, do roteiro à entrega, e traz dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap e Blender: instalam, atualizam e saem com um clique, com download oficial conferido por SHA-256. O Autopilot faz o trabalho repetitivo com tetos de gasto e aprovações, e as automações o colocam para rodar sozinhas.",
+        "hero.cta_dl": "Baixar Instalador Windows · v1.10.0", "hero.cta_zip": "Pacote Portátil (.zip · v1.10.0)", "hero.cta_manual": "Manual Oficial (PDF)",
+        "mon.t_stage3d": "09 · Palco 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "10 · Corte WebGL", "mon.t_popout": "04 · 2ª Tela Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Roteiro", "mon.t_sound": "08 · Som", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clique para ampliar · Setas ← / →",
+        "s1.title": "10 páginas, do roteiro à entrega", "s1.sub": "Cada fase tem sua página (Shift+1…0), com menu principal, paleta Ctrl+K, Configurações, Inspector F4, desfazer global e janelas para um segundo monitor.",
         "r1.h": "Gerenciador de Projetos", "r1.p": "Crie projetos 100 % isolados com pacote de estilo próprio e verifique CPU, RAM, GPU CUDA e FFmpeg local.",
         "r2.h": "Elenco, Locações e Props", "r2.p": "Fichas visuais com fotos de referência, Soul ID, arquitetura, iluminação e objetos isolados por projeto.",
         "r3.h": "Importador e Escaleta", "r3.p": "Importação instantânea $0 com caixa «Sem narrador», escaleta plano a plano e salto direto para o Palco 3D.",
         "r4.h": "Câmera 3D e Direção", "r4.p": "Lentes 24–85 mm, atores com cone de olhar, captura PNG, Copiloto Diretor IA, Academia 3 níveis e grafo de nós.",
         "r5.h": "Monitor, Cor e Timeline 24fps", "r5.p": "Colorização Lift/Gamma/Gain/LUTs em tempo real, Chroma Key #00FF00, trilhas V1–V3/A1–A3 e Pop-Out para 2ª tela.",
         "r6.h": "Vozes, Ondas e Música", "r6.p": "Formas de onda interativas, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS e estúdio musical -14 LUFS.",
-        "r7.h": "Render, Clipes, OTIO e MCP", "r7.p": "Pipeline 2 etapas com telemetria SSE, Clipes Limpos Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP e 21 MCP.",
+        "r7.h": "Render, Clipes, OTIO e MCP", "r7.p": "Pipeline 2 etapas com telemetria SSE, Clipes Limpos Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP e 25 MCP.",
         "cmp.left": "← Sala 4 · Palco 3D + Copiloto", "cmp.t": "Do Bloqueio 3D à Sala de Corte WebGL", "cmp.s": "Arraste a barra vertical para ver a guia 3D fluindo direto para o Monitor PixiJS e a timeline 24 fps.", "cmp.right": "Sala 5 · Corte WebGL + 24fps →",
         "packs.title": "6 Pacotes de Estilo Visual (Projetos Isolados em SQLite)",
         "pk1.p": "Drama histórico realista, lentes anamórficas 35 mm, luz mediterrânea dourada e texturas orgânicas.",
@@ -1744,15 +2061,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "tb.mode": "Modo / Preset", "tb.img": "Keyframes (Imagem)", "tb.vid": "Vídeo e Movimento", "tb.vox": "Vozes e Música", "tb.cost": "Custo", "tb.r1.m": "Modo Gratuito Local", "tb.r2.c": "Teto <code>max_budget_usd</code>", "tb.r3.c": "RTX própria ou aluguel/h",
         "sim.h": "Simulador Interativo de Roteamento por Plano (24 fps)", "sim.sub": "Clique em qualquer segmento da linha do tempo", "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Entrega OTIO / DaVinci",
         "calc.h": "Calculadora Orientativa de Episódio e Orçamento", "calc.dur": "Duração (1 a 30 min):", "calc.m1": "Gratuito ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Planos Estimados", "calc.k2": "Roteamento", "calc.k3": "Etapa 1 (Áudio + KF)", "calc.k4": "Total Estimado",
-        "s4.title": "21 ferramentas MCP para Claude, Gemini e ChatGPT", "s4.sub": "O executável Tauri 2.0 encaminha automaticamente <code>--mcp-stdio</code> para o motor interno (dispensa Python) e expõe Streamable HTTP em <code>/mcp</code>.",
-        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT e Remotos)", "mcp.sum": "Ver todas as 21 ferramentas MCP e 3 recursos",
+        "s4.title": "25 ferramentas MCP para Claude, Gemini e ChatGPT", "s4.sub": "O executável Tauri 2.0 encaminha automaticamente <code>--mcp-stdio</code> para o motor interno (dispensa Python) e expõe Streamable HTTP em <code>/mcp</code>.",
+        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT e Remotos)", "mcp.sum": "Ver todas as 25 ferramentas MCP e 3 recursos",
         "s5.title": "Padrões broadcast de imagem, som e pós", "s5.sub": "Construído exclusivamente com bibliotecas de licença comercial segura (MIT / Apache-2.0 / BSD-3) e binários FFmpeg embutidos.",
         "sp.v": "Vídeo, Cor e 3D", "sp.a": "Áudio, Vozes e Música", "sp.nle": "Intercâmbio NLE (Hollywood)", "sp.arch": "Arquitetura e Privacidade",
         "man.title": "Manual passo a passo do zero ao 100%", "man.sub": "Incluído no Menu Iniciar após instalar e pronto para baixar em PDF editorial de 12 páginas (Espanhol e Português).",
         "man.c1.p": "12 páginas ilustradas em espanhol sem tecnês: requisitos do PC, instalação no Windows, Modo $0, YouTube, Vegas 15, clonagem vocal e MCP.",
         "man.c2.p": "Guia completo do zero ao 100%: requisitos de hardware, GPU alugada vs física, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15 e referência rápida.",
         "man.open_es": "Abrir PDF (ES)", "man.open_pt": "Abrir PDF (PT)", "man.dl": "Baixar", "man.c3.tag": "COMPATIBILIDADE WINDOWS", "man.c3.h": "Requisitos Mínimos",
-        "cl.title": "Evolução contínua do estúdio", "cl.sub": "Cada build passa por smoke-test automatizado, validação MCP STDIO (21 ferramentas), auditoria E2E e checksum SHA-256 público.",
+        "cl.title": "Evolução contínua do estúdio", "cl.sub": "Cada build passa por smoke-test automatizado, validação MCP STDIO (25 ferramentas), auditoria E2E e checksum SHA-256 público.",
         "cl.v192.h": "Estação Pro NLE Multi-Salas & Multi-Janela (Tauri 2.0 + Dockview + Palco 3D + Copiloto + Academia + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Nova Estação Nativa Multi-Janela (Tauri 2.0 + Dockview + 7 Salas):</strong> painéis reorganizáveis estilo DaVinci Resolve + janelas Pop-Out para 2ª tela (<code>Monitor WebGL</code>, <code>Palco 3D</code>, <code>Academia</code>, <code>Nós</code> e <code>Som</code>), <code>Ctrl+Z/Y</code> global e projetos 100 % isolados em <code>SQLite</code> com 6 Pacotes de Estilo.",
         "cl.v192.l2": "<strong>Palco 3D Interativo (Three.js) + Copiloto Diretor IA + Academia (3 Níveis) + Grafo XYFlow:</strong> lentes <code>24/35/50/85 mm</code>, atores com cone de olhar, captura PNG como guia visual, conselhos opcionais de direção e Academia <em>Básico / Avançado / Pro</em> (<em>Olhar Michael Caine</em> e <em>Noir 1960</em> testáveis em 3D).",
@@ -1766,25 +2083,94 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.9.2-Windows.zip -Algorithm SHA256
         "cl.older.l1": "Compositor cinematográfico local <code>$0</code> + ElevenLabs Music, Manual Oficial de 12 páginas (ES/PT), Clipes Limpos com barrido óptico bokeh para Sony Vegas 15, Estúdio de Vozes e servidor MCP STDIO/HTTP.",
         "s8.title": "Instalação no Windows e verificação SHA-256", "s8.sub": "Pronto no Windows 10 e Windows 11 64-bit com Edge WebView2. Sem Python, sem winget e sem exigir senha de administrador.",
         "tr1.t": "Tauri 2.0 Nativo", "tr1.s": "Multi-janela real sem console CMD nem Python externo.", "tr2.t": "Chaves 100 % Locais", "tr2.s": "Salvas só no .env local e mascaradas nos logs.", "tr3.t": "Projetos Protegidos", "tr3.s": "Atualizar nunca apaga workspaces/, bible/, .env nem output/.", "tr4.t": "Integridade SHA-256", "tr4.s": "Instalador .exe e Pacote Portátil .zip verificáveis.",
-        "in1.t": "Baixe o instalador (.exe) ou ZIP Portátil", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.9.2.exe</code> (209,6 MB) ou o pacote portátil <code>BibleCinemaOS-Studio-v1.9.2-Windows.zip</code> (302,3 MB).",
+        "in1.t": "Baixe o instalador (.exe) ou ZIP Portátil", "in1.p": "Baixe o <code>BibleCinemaOS-Studio-Setup-1.10.0.exe</code> (219,1 MB) ou o pacote portátil <code>BibleCinemaOS-Studio-v1.10.0-Windows.zip</code> (298,4 MB).",
         "in2.t": "Escolha o idioma e aceite os Termos", "in2.p": "Assistente em Español, English e Português (Brasil), instalação no perfil do usuário sem senha de administrador.",
         "in3.t": "FFmpeg e FFprobe já embutidos em bin/", "in3.p": "Não precisa baixar codecs nem depender do <code>winget</code>. Funciona na hora até em Windows 10 limpo.",
         "in4.t": "Abra as 7 Salas e comece a produzir", "in4.p": "Sua Bíblia anterior migra automaticamente para o SQLite sem apagar nada. Comece em $0 ou adicione APIs na <strong>Sala 7 · Entrega</strong>.",
         "sha.t": "Verificação de Integridade (Windows PowerShell)",
         "faq1.q": "Preciso pagar APIs para começar a usar?", "faq1.a": "Não. Você pode trabalhar 100 % a $0 com Palco 3D, Copiloto Diretor, Academia, Google Flow (Edge CDP nativo), Edge-TTS, Fish.audio (plano gratuito), Chatterbox Offline, Cinema 2.5D, Compositor Musical Local e exportação OTIO / Vegas 15.",
-        "faq2.q": "Atualizar para v1.9.2 apaga minha Bíblia ou projetos?", "faq2.a": "Nunca. Tanto o instalador quanto o Auto-Updater preservam <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> e <code>output/</code>, migrando seus dados com segurança para o SQLite.",
+        "faq2.q": "Atualizar para v1.10.0 apaga minha Bíblia ou projetos?", "faq2.a": "Nunca. Tanto o instalador quanto o Auto-Updater preservam <code>.env</code>, <code>bible/</code>, <code>projects/</code>, <code>workspaces/</code>, <code>assets/</code> e <code>output/</code>, migrando seus dados com segurança para o SQLite.",
         "faq3.q": "O Windows SmartScreen ou Defender exibe aviso no .exe?", "faq3.a": "Normal em softwares independentes antes do certificado digital EV comercial. Clique em <strong>Mais informações → Executar assim mesmo</strong> e adicione <code>%LOCALAPPDATA%\\BibleCinemaOS</code> às exclusões do Defender, ou use o <strong>Pacote Portátil (.zip)</strong>.",
-        "foot.dl": "Baixar Instalador Windows (.exe · v1.9.2)", "foot.rel": "Ver Release e SHA256SUMS.txt"
+        "foot.dl": "Baixar Instalador Windows (.exe · v1.10.0)", "foot.rel": "Ver Release e SHA256SUMS.txt",
+        "nav.studio": "Ferramentas",
+        "mon.t_tools": "01 · Ferramentas (1 clique)",
+        "mon.t_art": "02 · Arte 2D",
+        "mon.t_motion": "03 · Movimento (MoCap)",
+        "mon.t_vfx": "04 · VFX por nós",
+        "mon.t_render": "05 · Render 3D",
+        "mon.t_autopilot": "06 · Autopilot",
+        "mon.t_automations": "07 · Automações",
+        "mon.t_inspector": "08 · Inspector F4",
+        "xt.krita.page": "Arte",
+        "xt.krita.p": "Retoque em lote: marque os planos, pinte e o estúdio recolhe só as imagens que você mudou.",
+        "xt.pencil2d.page": "Arte",
+        "xt.pencil2d.p": "Animação desenhada à mão sobre o quadro-chave, já preparado como camada de fundo.",
+        "xt.opentoonz.page": "Arte",
+        "xt.opentoonz.p": "Animação 2D de produção (xsheet). Renderize lá e aplique ao plano com um clique.",
+        "xt.natron.page": "VFX",
+        "xt.natron.p": "A mesma cadeia de efeitos do estúdio abre no Natron para o acabamento fino.",
+        "xt.freemocap.page": "Movimento",
+        "xt.freemocap.p": "Captura de movimento com webcams comuns, convertida em esqueleto BVH para o plano.",
+        "xt.blender.page": "Render",
+        "xt.blender.p": "Giro 360° de modelos 3D com Eevee ou Cycles, em segundo plano e sem abrir o Blender.",
+        "xt.moonray.page": "Render · opcional",
+        "xt.moonray.p": "Render de cinema num contêiner Docker sem internet. Para quem quer ir além.",
+        "xf.autopilot.h": "Autopilot com IA",
+        "xf.autopilot.p": "Peça «anime o episódio com luz divina e exporte». A IA planeja, um guardião determinístico confere cada passo e você aprova os caros. Tetos de US$ 5 por execução e US$ 20 por dia.",
+        "xf.automations.h": "Automações",
+        "xf.automations.p": "Programe o estúdio: toda manhã às 8, quando chega uma gravação do FreeMoCap ou ao terminar um episódio. Nunca passa do nível 2 de autonomia.",
+        "xf.vfx.h": "Nada se perde",
+        "xf.vfx.p": "Cada animação, efeito ou render cria uma versão nova do plano. O original nunca é apagado e você pode voltar quando quiser.",
+        "s0.num": "NOVO NA 1.10 / ESTÚDIO COMPLETO",
+        "s0.title": "As ferramentas moram dentro do estúdio",
+        "s0.sub": "Não precisa saber instalar nada. No Hub, um clique baixa a versão oficial, confere a assinatura SHA-256 e deixa pronta. Cada ferramenta aparece na página onde é usada.",
+        "s0.safe": "<strong>Segurança:</strong> só downloads oficiais com SHA-256, programas abertos sem console nem shell, MoonRay em Docker sem rede e suas chaves nunca saem do computador.",
+        "pg1.h": "Gestor de Projetos",
+        "pg1.p": "Projetos 100 % isolados com pacote de estilo, diagnóstico de CPU/GPU/FFmpeg e o Hub de ferramentas.",
+        "pg1.n": "01 · HUB",
+        "pg2.h": "Elenco, Cenários e Props",
+        "pg2.p": "Fichas visuais com fotos de referência, Soul ID, arquitetura, iluminação e objetos por projeto.",
+        "pg2.n": "02 · MUNDO",
+        "pg3.h": "Importador e Decupagem",
+        "pg3.p": "Importação $0, decupagem plano a plano e salto direto para o Palco 3D.",
+        "pg3.n": "03 · ROTEIRO",
+        "pg4.h": "Arte 2D",
+        "pg4.p": "Animação automática de um clique, animação à mão e retoque em lote, sempre como versão nova.",
+        "pg4.n": "04 · ARTE",
+        "pg5.h": "Palco 3D e MoCap",
+        "pg5.p": "Câmera virtual 24–85 mm, Copiloto Diretor, Academia e captura de movimento para BVH.",
+        "pg5.n": "05 · MOVIMENTO",
+        "pg6.h": "Monitor, Cor e Timeline 24 fps",
+        "pg6.p": "Correção Lift/Gamma/Gain/LUTs, Chroma Key, trilhas V1–V3/A1–A3 e 2ª tela.",
+        "pg6.n": "06 · CORTE",
+        "pg7.h": "Efeitos Visuais",
+        "pg7.p": "5 predefinições bíblicas e cadeia de nós com prévia antes/depois; acabamento no Natron.",
+        "pg7.n": "07 · VFX",
+        "pg8.h": "Vozes, Ondas e Música",
+        "pg8.p": "Ondas interativas, Fish.audio, ElevenLabs, Chatterbox offline, Edge-TTS e música -14 LUFS.",
+        "pg8.n": "08 · SOM",
+        "pg9.h": "Render 3D",
+        "pg9.p": "Modelos .glb/.obj/.fbx/.usd, giro 360° no Blender e quadro de cinema opcional com MoonRay.",
+        "pg9.n": "09 · RENDER",
+        "pg10.h": "Render, Clipes, OTIO e MCP",
+        "pg10.p": "Pipeline em 2 fases, Clipes Limpos para Vegas 15, OpenTimelineIO e 25 ferramentas MCP.",
+        "pg10.n": "00 · ENTREGA",
+        "cl.v110.h": "Estúdio completo: 10 páginas, ferramentas dentro do estúdio, Autopilot com IA e automações",
+        "cl.v110.l1": "<strong>Ferramentas com um clique:</strong> o Hub instala, atualiza e remove Krita, Pencil2D, OpenToonz, Natron, FreeMoCap e Blender a partir do download oficial com SHA-256; MoonRay opcional com Docker.",
+        "cl.v110.l2": "<strong>Páginas novas Arte 2D, Movimento (MoCap), VFX e Render 3D:</strong> trabalhos em segundo plano com progresso e cancelamento; cada resultado é uma versão nova do plano.",
+        "cl.v110.l3": "<strong>Autopilot (Mission Control, Ctrl+Espaço):</strong> planeja e executa passos com tetos de gasto, aprovações, Parada total e CLI; 4 ferramentas MCP novas (25 no total).",
+        "cl.v110.l4": "<strong>Automações:</strong> todo dia no horário, gravação nova do FreeMoCap ou episódio pronto → Autopilot (nível ≤ 2) ou importar a gravação.",
+        "cl.v110.l5": "<strong>Menu principal, paleta Ctrl+K, Configurações e Inspector F4</strong>, mais segurança: proteção Host/Origin, atualizador que exige SHA-256 e processos sem shell."
       }
     };
 
     let currentLang = "es";
-    let currentShot = "stage3d";
+    let currentShot = "tools";
     let currentSim = "lip";
     let calcMode = "free";
 
     function showShot(id) {
-      const s = SHOTS[id] || SHOTS.stage3d;
+      const s = SHOTS[id] || SHOTS.tools;
       currentShot = id;
       document.getElementById("mon-img").src = s.src;
       document.getElementById("lb-img").src = s.src;

@@ -3,20 +3,20 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.9.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-Setup-1.9.2.exe
-- **Paquete Portátil Windows (`.zip` · v1.9.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.9.2/BibleCinemaOS-Studio-v1.9.2-Windows.zip
-- **Manual Oficial Paso a Paso (PDF · Español, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
-- **Manual Oficial Passo a Passo (PDF · Português, 12 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.9.2
+- **Descarga directa del Instalador Windows (`.exe` · v1.10.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-Setup-1.10.0.exe
+- **Paquete Portátil Windows (`.zip` · v1.10.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.0/BibleCinemaOS-Studio-v1.10.0-Windows.zip
+- **Manual Oficial Paso a Paso (PDF · Español, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
+- **Manual Oficial Passo a Passo (PDF · Português, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.10.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
-![Palco 3D, Copiloto Director y Grafo de Nodos — BibleCinemaOS Studio Pro v1.9.2](docs/assets/v192_04_stage3d_copilot.png)
+![Hub de herramientas — BibleCinemaOS Studio Pro 1.10](docs/assets/v110_01_tools_hub.webp)
 
-> **Novedades v1.9.2:** Nueva estación nativa **Tauri 2.0 + Dockview (7 Salas Pro NLE + Ventanas Pop-Out para 2ª Pantalla)**, proyectos 100 % aislados en **SQLite** con 6 paquetes de estilo, **Palco 3D interactivo (Three.js)** con lentes 24–85 mm y captura PNG, **Copiloto Director IA**, **Academia de Cine en 3 niveles**, monitor WebGL **PixiJS v8** con color y línea de tiempo 24 fps, **Wavesurfer.js** + Fish.audio, **OpenTimelineIO (`.otio` + Vegas `.edl`)** y **FFmpeg/FFprobe embutidos** de fábrica.
+> **Novedades v1.10.0 — Estudio completo:** las herramientas libres viven **dentro del estudio** (Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender se instalan, actualizan y quitan con **un clic**, desde la descarga oficial verificada por **SHA-256**; MoonRay opcional vía Docker), **10 páginas** del guion a la entrega con las nuevas **Arte 2D**, **Movimiento (MoCap)**, **VFX por nodos** y **Render 3D**, **Autopilot con IA** (Mission Control `Ctrl+Espacio`, topes de gasto US$ 5/20, aprobaciones y Parada total), **automatizaciones** (horario, nueva grabación, episodio listo), menú principal, paleta `Ctrl+K`, Configuración, Inspector `F4` y **25 herramientas MCP**.
 
-![Sala de Corte WebGL + Línea de Tiempo 24 fps — BibleCinemaOS Studio Pro v1.9.2](docs/assets/v192_06_cut_pixi_color.png)
+![VFX por nodos con vista previa antes/después — BibleCinemaOS Studio Pro 1.10](docs/assets/v110_03_vfx.webp)
 
 ![Inspector Lateral Deslizante — BibleCinemaOS Studio Pro v1.2.0](docs/assets/inspector-drawer.png)
 
@@ -29,7 +29,7 @@ BibleCinemaOS Studio Pro está diseñado para resolver los cuatro problemas habi
 3. **Tres formas de operar según el momento:**
    - **Manual:** edición inline de diálogos, prompts, cámara y subtítulos, con aprobación y regeneración individual por plano.
    - **Pipeline del sistema:** guionista Multi-IA por actos (OpenAI + auditoría histórica/teológica con Claude), mezcla a `-14 LUFS`, quemado de subtítulos `.ass` y auditoría con Whisper.
-   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con 20 herramientas para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
+   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con 25 herramientas para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
 4. **Entrega profesional:** cortes verticales `9:16` con reencuadre facial por plano, cortes `16:9` con subtítulos sin colisión y paquetes completos para **DaVinci Resolve** (`FCP7 xmeml v5`, `CMX 3600 .edl`, `.srt` y 4 pistas separadas `V1 / A1 / A2 / A3`).
 
 ---
