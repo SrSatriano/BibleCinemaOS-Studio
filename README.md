@@ -3,17 +3,19 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.10.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.2/BibleCinemaOS-Studio-Setup-1.10.2.exe
-- **Paquete Portátil Windows (`.zip` · v1.10.2):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.10.2/BibleCinemaOS-Studio-v1.10.2-Windows.zip
+- **Descarga directa del Instalador Windows (`.exe` · v1.11.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-Setup-1.11.0.exe
+- **Paquete Portátil Windows (`.zip` · v1.11.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-v1.11.0-Windows.zip
 - **Manual Oficial Paso a Paso (PDF · Español, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
 - **Manual Oficial Passo a Passo (PDF · Português, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.10.2
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.11.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
 ![Hub de herramientas — BibleCinemaOS Studio Pro 1.10](docs/assets/v110_01_tools_hub.webp)
 
+> **Novedades v1.11.0 — Modo Simple y cine sin clave:** estudio universal con 8 mundos y Modo Simple (historia → propuesta → película, aprobando el costo una vez); sin clave de IA vía tu asistente por MCP, copiar y pegar en cualquier IA, Ollama o la clave gratis de Google; imágenes gratis (Google Flow con consentimiento o servicio sin cuenta); Flow sin `PROFILE_LOCKED`, claves cifradas por Windows, interfaz 100 % es/en/pt, Guía rápida (F1) y banda sonora compuesta en el PC.
+>
 > **Novedades v1.10.2 — Segunda auditoría:** la herramienta MCP de configuración pasa por la misma validación que la pantalla de Configuración (URLs solo http/https, proveedores de la lista, tope de gasto acotado, Google Flow solo en `labs.google`) y la clave de Gemini va en la cabecera `x-goog-api-key`, no en la URL.
 >
 > **Novedades v1.10.1 — Auditoría:** ids de proyecto y de plano validados (un proyecto importado ya no escribe ni borra fuera de `work/`), vista previa del plano cerrada a `../`, subida de medios solo imagen/vídeo/audio con `nosniff` y sandbox para HTML/SVG, arranque del backend ~4x más rápido (~13,8 s → ~3,6 s) y accesibilidad (contraste 4,5:1 y nombres accesibles en 35 campos).
