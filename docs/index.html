@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BibleCinemaOS Studio Pro 1.10 — Estudio de cine completo con IA para Windows</title>
-  <meta name="description" content="Estudio de cine para Windows con 10 páginas, Autopilot con IA, automatizaciones y herramientas libres dentro del estudio (Krita, Pencil2D, OpenToonz, Natron, FreeMoCap, Blender), instaladas con un clic y verificadas por SHA-256." />
+  <title>BibleCinemaOS Studio Pro v1.12.0 — Estudio de cine completo con IA para Windows</title>
+  <meta name="description" content="Estudio de cine de escritorio para Windows en 6 pasos (Proyecto, Guion Fountain, Storyboard, Montaje, Producción y Entrega), 35 herramientas MCP con tokens por alcance, Seedance API directa, Google Flow, Autopilot SSE y herramientas libres instalables en 1 clic." />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -842,10 +842,10 @@
 
       <nav class="nav" id="main-nav">
         <a href="#studio" data-i="nav.studio">Herramientas</a>
-        <a href="#rooms" data-i="nav.rooms">10 Páginas</a>
+        <a href="#rooms" data-i="nav.rooms">6 Pasos NLE</a>
         <a href="#stage3d" data-i="nav.stage3d">Palco 3D &amp; Academia</a>
         <a href="#engines" data-i="nav.engines">Motores &amp; Costes</a>
-        <a href="#mcp" data-i="nav.mcp">MCP (25)</a>
+        <a href="#mcp" data-i="nav.mcp">MCP (35)</a>
         <a href="#manual" data-i="nav.manual">Manual PDF</a>
         <a href="#changelog" data-i="nav.changelog">Novedades</a>
         <a href="#install" data-i="nav.install">Instalación</a>
@@ -871,13 +871,13 @@
           <div>
             <div class="kicker">
               <span class="kicker-dot"></span>
-              <span data-i="hero.kicker">Nuevo 1.10 · Estudio completo · Windows 10/11</span>
+              <span data-i="hero.kicker">Nuevo v1.12.0 · Flujo NLE en 6 pasos · Windows 10/11</span>
             </div>
             <h1 data-i="hero.title">Todo tu estudio de cine en una ventana, <em>con una IA que trabaja por ti.</em></h1>
           </div>
           <div class="hero-right">
             <p data-i="hero.desc">
-              BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, del guion a la entrega, y trae dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender: se instalan, actualizan y quitan con un clic, con descarga oficial verificada por SHA-256. El Autopilot hace el trabajo repetitivo con topes de gasto y aprobaciones, y las automatizaciones lo ponen en marcha solas.
+              BibleCinemaOS Studio Pro v1.12.0 organiza toda la producción en 6 pasos (Proyecto, Guion Fountain, Storyboard, Montaje, Producción y Entrega) e integra Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender en 1 clic con SHA-256. Incluye Seedance API directa, Google Flow, 35 herramientas MCP con tokens por alcance y Autopilot SSE con topes de gasto.
             </p>
             <div class="hero-ctas">
               <a class="btn btn-primary" href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.12.0/BibleCinemaOS-Studio-Setup-1.12.0.exe" download data-i="hero.cta_dl">Descargar Instalador Windows · v1.12.0</a>
@@ -931,7 +931,7 @@
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
-            <div class="sec-num" data-i="s0.num">NUEVO EN 1.10 / ESTUDIO COMPLETO</div>
+            <div class="sec-num" data-i="s0.num">ESTUDIO COMPLETO · v1.12.0</div>
             <h2 data-i="s0.title">Las herramientas viven dentro del estudio</h2>
             <p data-i="s0.sub">No hace falta saber instalar nada. En el Hub, un clic descarga la versión oficial, verifica la firma SHA-256 y la deja lista. Cada herramienta aparece en la página donde se usa.</p>
           </div>
@@ -1054,7 +1054,7 @@
               <div class="room-card" onclick="jumpToShot('deliver')">
                 <div class="room-card-head"><span class="room-num" data-i="pg10.n">00 · ENTREGA</span><span class="room-tech">OTIO · Vegas 15</span></div>
                 <h3 data-i="pg10.h">Render, Clips, OTIO y MCP</h3>
-                <p data-i="pg10.p">Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 25 herramientas MCP.</p>
+                <p data-i="pg10.p">Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 35 herramientas MCP.</p>
               </div>
             </div>
 
@@ -1270,14 +1270,14 @@
       </div>
     </section>
 
-    <!-- ================= 04 · PROTOCOLO MCP (25 HERRAMIENTAS) ================= -->
+    <!-- ================= 04 · PROTOCOLO MCP (35 HERRAMIENTAS) ================= -->
     <section id="mcp">
       <div class="wrap">
         <div class="sec-grid">
           <div class="sec-index">
             <div class="sec-num">04 / PROTOCOLO MCP</div>
-            <h2 data-i="s4.title">25 herramientas MCP para Claude, Gemini y ChatGPT</h2>
-            <p data-i="s4.sub">El ejecutable Tauri 2.0 reenvía automáticamente <code>--mcp-stdio</code> al motor integrado (sin instalar Python) y expone Streamable HTTP en <code>/mcp</code>.</p>
+            <h2 data-i="s4.title">35 herramientas MCP para Claude, Gemini y ChatGPT</h2>
+            <p data-i="s4.sub">El ejecutable Tauri 2.0 reutiliza el motor ya abierto (sin duplicar instancias) para <code>--mcp-stdio</code> y expone Streamable HTTP en <code>/mcp</code> con tokens por alcance y caducidad.</p>
           </div>
 
           <div>
@@ -1303,13 +1303,13 @@
                 </div>
                 <pre class="code-block" id="code-mcp-http">Endpoint local:  http://127.0.0.1:8765/mcp
 Protocolo:       MCP JSON-RPC 2.0 (2025-03-26)
-Seguridad:       Bearer MCP_AUTH_TOKEN (.env)
+Seguridad:       Tokens Bearer con alcance (read_only / production / admin) y caducidad
 Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
               </div>
             </div>
 
             <details>
-              <summary data-i="mcp.sum">Ver las 25 herramientas MCP y 3 recursos incluidos</summary>
+              <summary data-i="mcp.sum">Ver las 35 herramientas MCP y 3 recursos incluidos</summary>
               <div class="det-body">
                 <div class="tools-cols">
                   <div class="tool-line"><code>biblecinema_health_status</code><span>Estado del motor, versión, FFmpeg, presupuesto y jobs.</span></div>
@@ -1337,6 +1337,16 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
                   <div class="tool-line"><code>biblecinema_autopilot_status</code><span>Estado, pasos y gasto de la ejecución del Autopilot.</span></div>
                   <div class="tool-line"><code>biblecinema_autopilot_cancel</code><span>Detiene una ejecución del Autopilot de forma segura.</span></div>
                   <div class="tool-line"><code>biblecinema_tools_status</code><span>Herramientas instaladas (Krita, Blender, Natron…) y versiones.</span></div>
+                  <div class="tool-line"><code>biblecinema_import_script</code><span>Importa guion estándar o Fountain con modo vista previa.</span></div>
+                  <div class="tool-line"><code>biblecinema_delete_shot</code><span>Elimina un plano del episodio manteniendo SQLite y JSON en sincronía.</span></div>
+                  <div class="tool-line"><code>biblecinema_reorder_shots</code><span>Reordena los planos del storyboard en un paso.</span></div>
+                  <div class="tool-line"><code>biblecinema_upsert_location</code><span>Crea o actualiza localizaciones e iluminación en la Biblia.</span></div>
+                  <div class="tool-line"><code>biblecinema_get_render_status</code><span>Consulta el progreso en vivo del pipeline o render activo.</span></div>
+                  <div class="tool-line"><code>biblecinema_simple_hello</code><span>Conecta un asistente IA externo al flujo de Modo Simple.</span></div>
+                  <div class="tool-line"><code>biblecinema_simple_next_task</code><span>Recoge la siguiente tarea de guion o propuesta pendiente.</span></div>
+                  <div class="tool-line"><code>biblecinema_simple_submit_pitch</code><span>Envía la propuesta creativa estructurada para aprobación.</span></div>
+                  <div class="tool-line"><code>biblecinema_simple_submit_act</code><span>Entrega un acto redactado del episodio en Modo Simple.</span></div>
+                  <div class="tool-line"><code>biblecinema_simple_release_task</code><span>Libera la tarea activa del Modo Simple de forma segura.</span></div>
                 </div>
               </div>
             </details>
@@ -1442,7 +1452,7 @@ Túnel HTTPS:     cloudflared tunnel --url http://127.0.0.1:8765</pre>
           <div class="sec-index">
             <div class="sec-num">07 / HISTORIAL DE VERSIONES</div>
             <h2 data-i="cl.title">Evolución continua del estudio</h2>
-            <p data-i="cl.sub">Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (25 herramientas), auditoría E2E y suma SHA-256 pública.</p>
+            <p data-i="cl.sub">Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (35 herramientas), auditoría E2E y suma SHA-256 pública.</p>
           </div>
 
           <div class="changelog-list">
@@ -1766,9 +1776,9 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
       },
       deliver: {
         src: "assets/v192_08_deliver_otio_clips.png",
-        es: ["Sala 7 · Entrega (Render 2 Etapas, Clips Vegas 15, OpenTimelineIO y MCP):", "telemetría SSE en vivo, exportación estándar .otio + _vegas.edl, Clips Limpios con barrido bokeh, Google Flow Edge CDP y 25 herramientas MCP."],
-        en: ["Room 7 · Deliver (2-Stage Render, Vegas 15 Clips, OpenTimelineIO & MCP):", "live SSE telemetry, Hollywood .otio + _vegas.edl export, Clean Clips with bokeh wipe, native Edge CDP Google Flow, and 25 MCP tools."],
-        pt: ["Sala 7 · Entrega (Render 2 Etapas, Clipes Vegas 15, OpenTimelineIO e MCP):", "telemetria SSE ao vivo, exportação padrão .otio + _vegas.edl, Clipes Limpos com barrido bokeh, Google Flow Edge CDP e 25 ferramentas MCP."]
+        es: ["Entrega (Máster 16:9, Short 9:16, Clips Vegas 15, OpenTimelineIO y MCP):", "telemetría SSE en vivo, exportación estándar .otio + _vegas.edl, Clips Limpios con barrido bokeh, Google Flow Edge CDP y 35 herramientas MCP."],
+        en: ["Deliver (16:9 Master, 9:16 Short, Vegas 15 Clips, OpenTimelineIO & MCP):", "live SSE telemetry, Hollywood .otio + _vegas.edl export, Clean Clips with bokeh wipe, native Edge CDP Google Flow, and 35 MCP tools."],
+        pt: ["Entrega (Master 16:9, Short 9:16, Clipes Vegas 15, OpenTimelineIO e MCP):", "telemetria SSE ao vivo, exportação padrão .otio + _vegas.edl, Clipes Limpos com barrido bokeh, Google Flow Edge CDP e 35 ferramentas MCP."]
       }
     };
 
@@ -1797,21 +1807,21 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
 
     const TEXT = {
       es: {
-        "nav.rooms": "10 Páginas", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Costes", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
+        "nav.rooms": "6 Pasos NLE", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Costes", "nav.mcp": "MCP (35)", "nav.manual": "Manual PDF", "nav.changelog": "Novedades", "nav.install": "Instalación", "nav.download": "Descargar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
-        "hero.kicker": "Nuevo 1.10 · Estudio completo · Windows 10/11",
+        "hero.kicker": "Nuevo v1.12.0 · Flujo NLE en 6 pasos · Windows 10/11",
         "hero.title": "Todo tu estudio de cine en una ventana, <em>con una IA que trabaja por ti.</em>",
-        "hero.desc": "BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, del guion a la entrega, y trae dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender: se instalan, actualizan y quitan con un clic, con descarga oficial verificada por SHA-256. El Autopilot hace el trabajo repetitivo con topes de gasto y aprobaciones, y las automatizaciones lo ponen en marcha solas.",
+        "hero.desc": "BibleCinemaOS Studio Pro v1.12.0 organiza toda la producción en 6 pasos (Proyecto, Guion Fountain, Storyboard, Montaje, Producción y Entrega) e integra Krita, Pencil2D, OpenToonz, Natron, FreeMoCap y Blender en 1 clic con SHA-256. Incluye Seedance API directa, Google Flow, 35 herramientas MCP con tokens por alcance y Autopilot SSE con topes de gasto.",
         "hero.cta_dl": "Descargar Instalador Windows · v1.12.0", "hero.cta_zip": "Paquete Portátil (.zip · v1.12.0)", "hero.cta_manual": "Manual Oficial (PDF)",
         "mon.t_stage3d": "09 · Escenario 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "10 · Corte WebGL", "mon.t_popout": "04 · 2ª Pantalla Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Guion", "mon.t_sound": "08 · Sonido", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clic para ampliar · Teclas ← / →",
-        "s1.title": "10 páginas, del guion a la entrega", "s1.sub": "Cada fase tiene su página (Shift+1…0), con menú principal, paleta Ctrl+K, Configuraciones, Inspector F4, deshacer global y ventanas para un segundo monitor.",
+        "s1.title": "6 pasos principales, del guion a la entrega", "s1.sub": "Inicio + Proyecto, Guion Fountain, Storyboard, Montaje (con Arte 2D, 3D, VFX y Sonido), Producción y Entrega — con paleta global Ctrl+K, deshacer global y ventanas para un segundo monitor.",
         "r1.h": "Gestor de Proyectos", "r1.p": "Crea proyectos 100 % aislados con su propio paquete de estilo y comprueba CPU, RAM, GPU CUDA y FFmpeg local.",
         "r2.h": "Reparto, Sets y Props", "r2.p": "Fichas visuales con fotos de referencia, Soul ID, arquitectura, iluminación y objetos aislados por proyecto.",
         "r3.h": "Importador y Escaleta", "r3.p": "Importación instantánea $0 con casilla explícita «Sin narrador», escaleta plano a plano y salto directo al Palco 3D.",
         "r4.h": "Cámara 3D y Dirección", "r4.p": "Lentes 24–85 mm, actores con cono de mirada, captura PNG, Copiloto Director IA, Academia 3 niveles y grafo de nodos.",
         "r5.h": "Monitor, Color y Línea 24fps", "r5.p": "Etalonaje Lift/Gamma/Gain/LUTs en tiempo real, Chroma Key #00FF00, pistas V1–V3/A1–A3 y Pop-Out a 2ª pantalla.",
         "r6.h": "Voces, Ondas y Música", "r6.p": "Formas de onda interactivas, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS y compositor instrumental -14 LUFS.",
-        "r7.h": "Render, Clips, OTIO y MCP", "r7.p": "Pipeline 2 fases con telemetría SSE, Clips Limpios para Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP y 25 MCP.",
+        "r7.h": "Render, Clips, OTIO y MCP", "r7.p": "Pipeline 2 fases con telemetría SSE, Clips Limpios para Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP y 35 MCP.",
         "cmp.left": "← Sala 4 · Palco 3D + Copiloto", "cmp.t": "Del Bloqueo 3D a la Sala de Corte WebGL", "cmp.s": "Arrastra la barra vertical para ver cómo la guía 3D pasa directa al Monitor PixiJS y la línea 24 fps.", "cmp.right": "Sala 5 · Corte WebGL + 24fps →",
         "packs.title": "6 Paquetes de Estilo Visual (Proyectos Aislados en SQLite)",
         "pk1.p": "Drama histórico realista, lentes anamórficas 35 mm, luz mediterránea dorada y texturas orgánicas.",
@@ -1836,15 +1846,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "tb.mode": "Modo / Preset", "tb.img": "Fotogramas (Imagen)", "tb.vid": "Vídeo y Movimiento", "tb.vox": "Voces y Música", "tb.cost": "Coste", "tb.r1.m": "Modo Gratuito Local", "tb.r2.c": "Tope <code>max_budget_usd</code>", "tb.r3.c": "RTX fija o alquiler/h",
         "sim.h": "Simulador Interactivo de Enrutamiento por Plano (24 fps)", "sim.sub": "Haz clic en cualquier bloque de la línea de tiempo", "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Entrega OTIO / DaVinci",
         "calc.h": "Calculadora Orientativa de Episodio y Presupuesto", "calc.dur": "Duración (1 a 30 min):", "calc.m1": "Gratuito ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Planos Estimados", "calc.k2": "Enrutamiento", "calc.k3": "Fase 1 (Audio + KF)", "calc.k4": "Total Estimado",
-        "s4.title": "25 herramientas MCP para Claude, Gemini y ChatGPT", "s4.sub": "El ejecutable Tauri 2.0 reenvía automáticamente <code>--mcp-stdio</code> al motor integrado (sin instalar Python) y expone Streamable HTTP en <code>/mcp</code>.",
-        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT y Remotos)", "mcp.sum": "Ver las 25 herramientas MCP y 3 recursos incluidos",
+        "s4.title": "35 herramientas MCP para Claude, Gemini y ChatGPT", "s4.sub": "El ejecutable Tauri 2.0 reutiliza el motor ya abierto (sin duplicar instancias) para <code>--mcp-stdio</code> y expone Streamable HTTP en <code>/mcp</code> con tokens por alcance y caducidad.",
+        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT y Remotos)", "mcp.sum": "Ver las 35 herramientas MCP y 3 recursos incluidos",
         "s5.title": "Estándares de imagen, sonido y postproducción", "s5.sub": "Construido exclusivamente con librerías de licencia comercial segura (MIT / Apache-2.0 / BSD-3) y binarios FFmpeg integrados.",
         "sp.v": "Vídeo, Color y 3D", "sp.a": "Audio, Voces y Música", "sp.nle": "Intercambio NLE (Hollywood)", "sp.arch": "Arquitectura y Privacidad",
         "man.title": "Manual paso a paso de cero al 100 %", "man.sub": "Incluido en el Menú Inicio tras instalar y listo para descargar en PDF editorial de 12 páginas (Español y Português).",
         "man.c1.p": "12 páginas ilustradas sin tecnicismos: requisitos del PC, instalación en Windows, Modo $0, canales YouTube, Vegas 15, clonación vocal y MCP.",
         "man.c2.p": "Guia completo do zero ao 100%: requisitos de hardware, GPU alugada vs física, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15 e referência rápida.",
         "man.open_es": "Leer PDF (ES)", "man.open_pt": "Ler PDF (PT)", "man.dl": "Descargar", "man.c3.tag": "COMPATIBILIDAD WINDOWS", "man.c3.h": "Requisitos Mínimos",
-        "cl.title": "Evolución continua del estudio", "cl.sub": "Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (25 herramientas), auditoría E2E y suma SHA-256 pública.",
+        "cl.title": "Evolución continua del estudio", "cl.sub": "Cada versión se compila con prueba automatizada de arranque, validación MCP STDIO (35 herramientas), auditoría E2E y suma SHA-256 pública.",
         "cl.v192.h": "Estación Pro NLE Multi-Salas y Multi-Ventana (Tauri 2.0 + Dockview + Palco 3D + Copiloto + Academia + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Nueva Estación Nativa Multi-Ventana (Tauri 2.0 + Dockview + 7 Salas):</strong> paneles reorganizables estilo DaVinci Resolve + ventanas Pop-Out para 2ª pantalla (<code>Monitor WebGL</code>, <code>Palco 3D</code>, <code>Academia</code>, <code>Nodos</code> y <code>Sonido</code>), <code>Ctrl+Z/Y</code> global y proyectos 100 % aislados en <code>SQLite</code> con 6 Paquetes de Estilo.",
         "cl.v192.l2": "<strong>Palco 3D Interactivo (Three.js) + Copiloto Director IA + Academia (3 Niveles) + Grafo XYFlow:</strong> lentes <code>24/35/50/85 mm</code>, actores con cono de mirada, captura PNG como guía visual, consejos opcionales de dirección y Academia <em>Básico / Avanzado / Pro</em> (<em>Mirada Michael Caine</em> y <em>Noir 1960</em> cargables directo en 3D).",
@@ -1896,7 +1906,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "xf.automations.p": "Programa el estudio: cada mañana a las 8, cuando llega una grabación de FreeMoCap o al terminar un episodio. Nunca sube del nivel 2 de autonomía.",
         "xf.vfx.h": "Nada se pierde",
         "xf.vfx.p": "Cada animación, efecto o render crea una versión nueva del plano. El original nunca se borra y puedes volver atrás cuando quieras.",
-        "s0.num": "NUEVO EN 1.10 / ESTUDIO COMPLETO",
+        "s0.num": "ESTUDIO COMPLETO · v1.12.0",
         "s0.title": "Las herramientas viven dentro del estudio",
         "s0.sub": "No hace falta saber instalar nada. En el Hub, un clic descarga la versión oficial, verifica la firma SHA-256 y la deja lista. Cada herramienta aparece en la página donde se usa.",
         "s0.safe": "<strong>Seguridad:</strong> solo descargas oficiales con SHA-256, programas abiertos sin consola ni shell, MoonRay en Docker sin red y tus claves nunca salen del equipo.",
@@ -1928,7 +1938,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "pg9.p": "Modelos .glb/.obj/.fbx/.usd, giro 360° en Blender y cuadro de cine opcional con MoonRay.",
         "pg9.n": "09 · RENDER",
         "pg10.h": "Render, Clips, OTIO y MCP",
-        "pg10.p": "Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 25 herramientas MCP.",
+        "pg10.p": "Pipeline en 2 fases, Clips Limpios para Vegas 15, OpenTimelineIO y 35 herramientas MCP.",
         "pg10.n": "00 · ENTREGA",
         "cl.v1120.h": "Rediseño de escritorio en 6 pasos, Seedance API directa y backlog BC-01..BC-44", "cl.v1120.l1": "<strong>Nueva interfaz NLE en 6 pasos:</strong> pantalla de <em>Inicio</em> + 6 pestañas (<strong>Proyecto · Guion · Storyboard · Montaje · Producción · Entrega</strong>), subbarra integrada en Montaje, selector de episodio siempre visible y <code>Ver → Restaurar paneles</code>.", "cl.v1120.l2": "<strong>Base única + 35 herramientas MCP y tokens con alcance:</strong> episodios, planos y aprobaciones sincronizados entre SQLite, interfaz y MCP; motor único compartido (sin duplicar procesos) y tokens <code>read_only</code> / <code>production</code> / <code>admin</code> con caducidad.", "cl.v1120.l3": "<strong>Guion Fountain y Storyboard:</strong> importador estándar y Fountain (<code>INT./EXT.</code>, personajes, diálogos y acotaciones) con vista previa antes de importar, validación de reparto/lugares y aprobación individual o en lote en Storyboard.", "cl.v1120.l4": "<strong>Seedance API directa, Google Flow y Pollinations:</strong> integración nativa con <code>SEEDANCE_API_KEY</code> (BytePlus), Google Flow actualizado a <code>flow.google.com</code> con prueba de sesión real y diagnóstico, y Pollinations corregido con seed estable, pausas y registros estructurados.", "cl.v1120.l5": "<strong>Control de gasto, Autopilot SSE, voces unificadas y actualizador en 1 clic:</strong> tope <code>0</code> bloquea cualquier proveedor de pago, voces y prueba <code>▶</code> unificadas en <em>Mundo → Personajes</em>, Autopilot nivel 1 en tiempo real (SSE), actualizador en 1 clic y datos/claves protegidos en <code>%APPDATA%\\BibleCinemaOS</code> (<code>asInvoker</code>).",
         "cl.v1110.h": "Modo Simple, cine sin clave y lote de correcciones", "cl.v1110.l1": "<strong>Estudio universal y Modo Simple:</strong> cuenta tu historia en pocas frases, elige uno de los 8 mundos (el bíblico es uno de ellos), el formato, la duración y el idioma, aprueba el costo una sola vez y el estudio hace el resto.", "cl.v1110.l2": "<strong>Sin clave de IA:</strong> tu asistente (Claude, Codex, Antigravity) escribe por MCP, o copias y pegas el pedido en <em>cualquier</em> IA, o usas la IA de tu computadora (Ollama), o la clave gratis de Google con una guía. Presupuesto de US$ 0 aceptado.", "cl.v1110.l3": "<strong>Imágenes gratis:</strong> tu cuenta de Google (Flow) con aviso y confirmación, o el servicio gratis sin cuenta. Si Google pide inicio de sesión, la producción pausa y te espera.", "cl.v1110.l4": "<strong>Correcciones:</strong> Google Flow sin <code>PROFILE_LOCKED</code> (una sola ventana gestionada), Monitor 2.ª Pantalla como ventana de la app (no pestaña), claves pegadas en el campo y cifradas por Windows, interfaz 100 % en es/en/pt, actualizador que avisa si el instalador no abre.", "cl.v1110.l5": "<strong>Ayuda y música:</strong> Guía rápida (F1), panel «Conectar tu IA», soporte en el navegador y una banda sonora compuesta en tu PC para cada clima de escena.", 
@@ -1942,21 +1952,21 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "cl.v110.l5": "<strong>Menú principal, paleta Ctrl+K, Configuraciones e Inspector F4</strong>, más seguridad: protección Host/Origin, actualizador que exige SHA-256 y procesos sin shell."
       },
       en: {
-        "nav.rooms": "10 Pages", "nav.stage3d": "3D Stage & Academy", "nav.engines": "Engines & Cost", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Changelog", "nav.install": "Install", "nav.download": "Download (.exe)",
+        "nav.rooms": "6 NLE Steps", "nav.stage3d": "3D Stage & Academy", "nav.engines": "Engines & Cost", "nav.mcp": "MCP (35)", "nav.manual": "Manual PDF", "nav.changelog": "Changelog", "nav.install": "Install", "nav.download": "Download (.exe)",
         "btn.copy": "Copy", "btn.copied": "Copied ✓",
-        "hero.kicker": "New 1.10 · Complete studio · Windows 10/11",
+        "hero.kicker": "New v1.12.0 · 6-Step NLE Workflow · Windows 10/11",
         "hero.title": "Your whole film studio in one window, <em>with an AI that does the work.</em>",
-        "hero.desc": "BibleCinemaOS Studio Pro 1.10 brings 10 pages, from script to delivery, and ships Krita, Pencil2D, OpenToonz, Natron, FreeMoCap and Blender inside: install, update and remove each with one click, from the official download checked by SHA-256. The Autopilot handles repetitive work under spending caps and approvals, and automations start it on their own.",
+        "hero.desc": "BibleCinemaOS Studio Pro v1.12.0 streamlines filmmaking into 6 steps (Project, Fountain Script, Storyboard, Edit, Production, and Deliver) and ships Krita, Pencil2D, OpenToonz, Natron, FreeMoCap, and Blender inside with 1-click SHA-256 installs. Includes direct Seedance API, Google Flow, 35 MCP tools with scoped tokens, and real-time SSE Autopilot under strict spend caps.",
         "hero.cta_dl": "Download Windows Installer · v1.12.0", "hero.cta_zip": "Portable Package (.zip · v1.12.0)", "hero.cta_manual": "Official Manual (PDF)",
         "mon.t_stage3d": "09 · 3D Stage + Copilot", "mon.t_academy": "02 · Pro Academy", "mon.t_cut": "10 · WebGL Cut", "mon.t_popout": "04 · 2nd Screen Pop-Out", "mon.t_hub": "05 · SQLite Hub", "mon.t_world": "06 · World", "mon.t_script": "07 · Script", "mon.t_sound": "08 · Sound", "mon.t_deliver": "09 · Deliver & OTIO", "mon.zoom": "Click to zoom · Keys ← / →",
-        "s1.title": "10 pages, from script to delivery", "s1.sub": "Every phase has its own page (Shift+1…0), with a main menu, Ctrl+K palette, Settings, F4 Inspector, global undo and windows for a second monitor.",
+        "s1.title": "6 core steps, from script to delivery", "s1.sub": "Home + Project, Fountain Script, Storyboard, Edit (with 2D Art, 3D, VFX & Sound), Production, and Deliver — with global Ctrl+K search, global undo, and multi-monitor windows.",
         "r1.h": "Project Manager", "r1.p": "Create strictly isolated SQLite projects with decoupled Style Packs and check local CPU, RAM, CUDA GPU, and FFmpeg.",
         "r2.h": "Cast, Sets & Props", "r2.p": "Visual cards with reference photos, Soul IDs, architecture, base lighting, and props isolated per project.",
         "r3.h": "Importer & Shot List", "r3.p": "Instant $0 script import with explicit «No narrator» toggle, shot-by-shot list, and 1-click jump to 3D Stage.",
         "r4.h": "3D Camera & Blocking", "r4.p": "24–85mm lenses, actors with gaze cones, PNG guide capture, AI Director Copilot, 3-tier Academy, and Node Graph.",
         "r5.h": "Monitor, Color & 24fps", "r5.p": "Real-time Lift/Gamma/Gain/LUTs, #00FF00 Chroma Key, V1–V3 / A1–A3 tracks, and 2nd-monitor pop-out.",
         "r6.h": "Voices, Waves & Music", "r6.p": "Interactive waveforms, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS, and -14 LUFS instrumental studio.",
-        "r7.h": "Render, Clips, OTIO & MCP", "r7.p": "2-stage SSE render pipeline, Clean Clips for Vegas 15, OpenTimelineIO (.otio), native Edge CDP Flow, and 25 MCP tools.",
+        "r7.h": "Render, Clips, OTIO & MCP", "r7.p": "2-stage SSE render pipeline, Clean Clips for Vegas 15, OpenTimelineIO (.otio), native Edge CDP Flow, and 35 MCP tools.",
         "cmp.left": "← Room 4 · 3D Stage + Copilot", "cmp.t": "From 3D Blocking to WebGL Cut Room", "cmp.s": "Drag the vertical handle to compare the 3D Stage capture flowing straight into the PixiJS WebGL Monitor & 24fps timeline.", "cmp.right": "Room 5 · WebGL Cut + 24fps →",
         "packs.title": "6 Visual Style Packs (Isolated SQLite Workspaces)",
         "pk1.p": "Grounded historical drama, 35mm anamorphic lenses, Mediterranean golden hour, and organic textures.",
@@ -1981,15 +1991,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "tb.mode": "Mode / Preset", "tb.img": "Keyframes (Image)", "tb.vid": "Video & Motion", "tb.vox": "Voices & Music", "tb.cost": "Cost", "tb.r1.m": "Free Local Mode", "tb.r2.c": "Capped by <code>max_budget_usd</code>", "tb.r3.c": "Owned RTX or hourly rent",
         "sim.h": "Interactive Per-Shot Routing Simulator (24 fps)", "sim.sub": "Click any segment along the timeline", "sim.k_free": "Free Mode ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "Local GPU (ComfyUI)", "sim.k_nle": "OTIO / DaVinci Delivery",
         "calc.h": "Episode Duration & Budget Estimator", "calc.dur": "Duration (1 to 30 min):", "calc.m1": "Free ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Est. Shots", "calc.k2": "Smart Routing", "calc.k3": "Stage 1 (Audio+KF)", "calc.k4": "Estimated Total",
-        "s4.title": "25 MCP tools for Claude, Gemini & ChatGPT", "s4.sub": "The Tauri 2.0 binary forwards <code>--mcp-stdio</code> cleanly to the embedded engine (no Python required) and exposes Streamable HTTP on <code>/mcp</code>.",
-        "mcp.b1": "Local STDIO (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT & Remote)", "mcp.sum": "Inspect all 25 MCP tools & 3 resources",
+        "s4.title": "35 MCP tools for Claude, Gemini & ChatGPT", "s4.sub": "The Tauri 2.0 binary shares the live studio engine (no duplicate instances) for <code>--mcp-stdio</code> and exposes Streamable HTTP on <code>/mcp</code> with scoped expiring tokens.",
+        "mcp.b1": "Local STDIO (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT & Remote)", "mcp.sum": "Inspect all 35 MCP tools & 3 resources",
         "s5.title": "Broadcast image, audio & NLE standards", "s5.sub": "Built strictly on commercial-safe open-source libraries (MIT / Apache-2.0 / BSD-3) with embedded FFmpeg binaries.",
         "sp.v": "Video, Color & 3D", "sp.a": "Audio, Voices & Music", "sp.nle": "Hollywood NLE Exchange", "sp.arch": "Architecture & Privacy",
         "man.title": "Zero-to-100% Official Manual (PDF)", "man.sub": "Bundled in the Windows Start Menu and ready to read or download as a 12-page illustrated handbook (ES & PT).",
         "man.c1.p": "12 illustrated plain-language pages: PC specs, Windows setup, $0 Mode, YouTube workflows, Sony Vegas 15, voice cloning, and MCP.",
         "man.c2.p": "Complete Portuguese handbook: hardware specs, cloud GPU vs owned GPU, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15, and quick reference.",
         "man.open_es": "Open PDF (ES)", "man.open_pt": "Open PDF (PT)", "man.dl": "Download", "man.c3.tag": "WINDOWS COMPATIBILITY", "man.c3.h": "Minimum Requirements",
-        "cl.title": "Continuous studio evolution", "cl.sub": "Every build passes automated startup smoke-tests, 25-tool MCP STDIO verification, E2E browser audits, and public SHA-256 verification.",
+        "cl.title": "Continuous studio evolution", "cl.sub": "Every build passes automated startup smoke-tests, 35-tool MCP STDIO verification, E2E browser audits, and public SHA-256 verification.",
         "cl.v192.h": "Multi-Room & Multi-Window Pro NLE (Tauri 2.0 + Dockview + 3D Stage + Copilot + Academy + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Native Multi-Window Workstation (Tauri 2.0 + Dockview + 7 Rooms):</strong> DaVinci-style dockable panels + 2nd-screen Pop-Out windows (<code>WebGL Monitor</code>, <code>3D Stage</code>, <code>Academy</code>, <code>Nodes</code>, <code>Sound</code>), global <code>Ctrl+Z/Y</code>, and isolated <code>SQLite</code> projects with 6 Style Packs.",
         "cl.v192.l2": "<strong>Interactive 3D Stage (Three.js) + AI Director Copilot + 3-Tier Academy + XYFlow Graph:</strong> <code>24/35/50/85mm</code> lenses, gaze cones, PNG guide capture, advisory direction tips, and <em>Basic / Advanced / Pro</em> Academy (<em>Michael Caine Gaze</em> & <em>1960s Noir</em> loadable in 3D).",
@@ -2041,7 +2051,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "xf.automations.p": "Schedule the studio: every morning at 8, when a FreeMoCap recording arrives, or when an episode finishes. Never above autonomy level 2.",
         "xf.vfx.h": "Nothing gets lost",
         "xf.vfx.p": "Every animation, effect or render creates a new version of the shot. The original is never deleted and you can go back anytime.",
-        "s0.num": "NEW IN 1.10 / COMPLETE STUDIO",
+        "s0.num": "COMPLETE STUDIO · v1.12.0",
         "s0.title": "The tools live inside the studio",
         "s0.sub": "No setup skills needed. In the Hub, one click downloads the official build, checks its SHA-256 signature and gets it ready. Each tool shows up on the page where it is used.",
         "s0.safe": "<strong>Security:</strong> official downloads only, checked by SHA-256; tools launched without a console or shell; MoonRay in network-less Docker; your keys never leave the machine.",
@@ -2073,7 +2083,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "pg9.p": ".glb/.obj/.fbx/.usd models, 360° Blender turntables and an optional MoonRay cinema frame.",
         "pg9.n": "09 · RENDER",
         "pg10.h": "Render, Clips, OTIO & MCP",
-        "pg10.p": "2-stage pipeline, Clean Clips for Vegas 15, OpenTimelineIO and 25 MCP tools.",
+        "pg10.p": "2-stage pipeline, Clean Clips for Vegas 15, OpenTimelineIO and 35 MCP tools.",
         "pg10.n": "00 · DELIVER",
         "cl.v1120.h": "6-step desktop redesign, direct Seedance API & full BC-01..BC-44 backlog", "cl.v1120.l1": "<strong>New 6-step NLE interface:</strong> <em>Home</em> screen + 6 main tabs (<strong>Project · Script · Storyboard · Edit · Production · Deliver</strong>), integrated Edit sub-bar, always-visible episode selector, and <code>View → Restore panels</code>.", "cl.v1120.l2": "<strong>Single source of truth + 35 MCP tools & scoped tokens:</strong> episodes, shots, and approvals stay synced across SQLite, UI, and MCP; shared single engine (no duplicate instances) plus expiring <code>read_only</code> / <code>production</code> / <code>admin</code> tokens.", "cl.v1120.l3": "<strong>Fountain scripts & Storyboard:</strong> standard and Fountain importer (<code>INT./EXT.</code>, characters, dialogue, action) with live preview before saving, cast/location validation, and individual or batch shot approval.", "cl.v1120.l4": "<strong>Direct Seedance API, Google Flow & Pollinations:</strong> native <code>SEEDANCE_API_KEY</code> (BytePlus) integration, Google Flow updated to <code>flow.google.com</code> with real session testing and diagnostics, and Pollinations fixed with deterministic seeds, backoff, and structured call logs.", "cl.v1120.l5": "<strong>Spend cap, SSE Autopilot, unified voices & 1-click updater:</strong> cap <code>0</code> blocks all paid calls, unified character voices + inline <code>▶</code> preview in <em>World → Cast</em>, Level 1 Autopilot over SSE, working 1-click updater, and user data/keys isolated in <code>%APPDATA%\\BibleCinemaOS</code> (<code>asInvoker</code>).",
         "cl.v1110.h": "Simple Mode, keyless filmmaking and fixes", "cl.v1110.l1": "<strong>Universal studio and Simple Mode:</strong> tell your story in a few sentences, pick one of 8 worlds (biblical is one of them), the format, length and language, approve the cost once and the studio does the rest.", "cl.v1110.l2": "<strong>No AI key needed:</strong> your assistant (Claude, Codex, Antigravity) writes over MCP, or copy and paste the request into <em>any</em> AI, or use the AI on your computer (Ollama), or a free Google key with a guide. A US$ 0 budget is accepted.", "cl.v1110.l3": "<strong>Free images:</strong> your Google account (Flow) after a notice you confirm, or the free no-account service. If Google asks you to sign in, production pauses and waits for you.", "cl.v1110.l4": "<strong>Fixes:</strong> Google Flow without <code>PROFILE_LOCKED</code> (one managed window), 2nd Monitor as an app window (not a browser tab), keys pasted into the field and encrypted by Windows, interface 100% in es/en/pt, updater that tells you when the installer did not open.", "cl.v1110.l5": "<strong>Help and music:</strong> Quick guide (F1), “Connect your AI” panel, support in the browser and a soundtrack composed on your PC for each scene mood.", 
@@ -2087,21 +2097,21 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "cl.v110.l5": "<strong>Main menu, Ctrl+K palette, Settings and F4 Inspector</strong>, plus security: Host/Origin guard, an updater that requires SHA-256, and shell-free processes."
       },
       pt: {
-        "nav.rooms": "10 Páginas", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Custos", "nav.mcp": "MCP (25)", "nav.manual": "Manual PDF", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
+        "nav.rooms": "6 Passos NLE", "nav.stage3d": "Palco 3D & Academia", "nav.engines": "Motores & Custos", "nav.mcp": "MCP (35)", "nav.manual": "Manual PDF", "nav.changelog": "Novidades", "nav.install": "Instalação", "nav.download": "Baixar (.exe)",
         "btn.copy": "Copiar", "btn.copied": "Copiado ✓",
-        "hero.kicker": "Novo 1.10 · Estúdio completo · Windows 10/11",
+        "hero.kicker": "Novo v1.12.0 · Fluxo NLE em 6 passos · Windows 10/11",
         "hero.title": "Todo o seu estúdio de cinema numa janela, <em>com uma IA que trabalha por você.</em>",
-        "hero.desc": "O BibleCinemaOS Studio Pro 1.10 reúne 10 páginas, do roteiro à entrega, e traz dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap e Blender: instalam, atualizam e saem com um clique, com download oficial conferido por SHA-256. O Autopilot faz o trabalho repetitivo com tetos de gasto e aprovações, e as automações o colocam para rodar sozinhas.",
+        "hero.desc": "O BibleCinemaOS Studio Pro v1.12.0 organiza toda a produção em 6 passos (Projeto, Roteiro Fountain, Storyboard, Montagem, Produção e Entrega) e traz dentro Krita, Pencil2D, OpenToonz, Natron, FreeMoCap e Blender em 1 clique com SHA-256. Inclui Seedance API direta, Google Flow, 35 ferramentas MCP com tokens por escopo e Autopilot SSE com tetos de gasto.",
         "hero.cta_dl": "Baixar Instalador Windows · v1.12.0", "hero.cta_zip": "Pacote Portátil (.zip · v1.12.0)", "hero.cta_manual": "Manual Oficial (PDF)",
         "mon.t_stage3d": "09 · Palco 3D + Copiloto", "mon.t_academy": "02 · Academia Pro", "mon.t_cut": "10 · Corte WebGL", "mon.t_popout": "04 · 2ª Tela Pop-Out", "mon.t_hub": "05 · Hub SQLite", "mon.t_world": "06 · Mundo", "mon.t_script": "07 · Roteiro", "mon.t_sound": "08 · Som", "mon.t_deliver": "09 · Entrega & OTIO", "mon.zoom": "Clique para ampliar · Setas ← / →",
-        "s1.title": "10 páginas, do roteiro à entrega", "s1.sub": "Cada fase tem sua página (Shift+1…0), com menu principal, paleta Ctrl+K, Configurações, Inspector F4, desfazer global e janelas para um segundo monitor.",
+        "s1.title": "6 passos principais, do roteiro à entrega", "s1.sub": "Início + Projeto, Roteiro Fountain, Storyboard, Montagem (com Arte 2D, 3D, VFX e Som), Produção e Entrega — com busca global Ctrl+K, desfazer global e janelas para segundo monitor.",
         "r1.h": "Gerenciador de Projetos", "r1.p": "Crie projetos 100 % isolados com pacote de estilo próprio e verifique CPU, RAM, GPU CUDA e FFmpeg local.",
         "r2.h": "Elenco, Locações e Props", "r2.p": "Fichas visuais com fotos de referência, Soul ID, arquitetura, iluminação e objetos isolados por projeto.",
         "r3.h": "Importador e Escaleta", "r3.p": "Importação instantânea $0 com caixa «Sem narrador», escaleta plano a plano e salto direto para o Palco 3D.",
         "r4.h": "Câmera 3D e Direção", "r4.p": "Lentes 24–85 mm, atores com cone de olhar, captura PNG, Copiloto Diretor IA, Academia 3 níveis e grafo de nós.",
         "r5.h": "Monitor, Cor e Timeline 24fps", "r5.p": "Colorização Lift/Gamma/Gain/LUTs em tempo real, Chroma Key #00FF00, trilhas V1–V3/A1–A3 e Pop-Out para 2ª tela.",
         "r6.h": "Vozes, Ondas e Música", "r6.p": "Formas de onda interativas, Fish.audio, ElevenLabs, Chatterbox Offline, Edge-TTS e estúdio musical -14 LUFS.",
-        "r7.h": "Render, Clipes, OTIO e MCP", "r7.p": "Pipeline 2 etapas com telemetria SSE, Clipes Limpos Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP e 25 MCP.",
+        "r7.h": "Render, Clipes, OTIO e MCP", "r7.p": "Pipeline 2 etapas com telemetria SSE, Clipes Limpos Vegas 15, OpenTimelineIO (.otio), Google Flow Edge CDP e 35 MCP.",
         "cmp.left": "← Sala 4 · Palco 3D + Copiloto", "cmp.t": "Do Bloqueio 3D à Sala de Corte WebGL", "cmp.s": "Arraste a barra vertical para ver a guia 3D fluindo direto para o Monitor PixiJS e a timeline 24 fps.", "cmp.right": "Sala 5 · Corte WebGL + 24fps →",
         "packs.title": "6 Pacotes de Estilo Visual (Projetos Isolados em SQLite)",
         "pk1.p": "Drama histórico realista, lentes anamórficas 35 mm, luz mediterrânea dourada e texturas orgânicas.",
@@ -2126,15 +2136,15 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "tb.mode": "Modo / Preset", "tb.img": "Keyframes (Imagem)", "tb.vid": "Vídeo e Movimento", "tb.vox": "Vozes e Música", "tb.cost": "Custo", "tb.r1.m": "Modo Gratuito Local", "tb.r2.c": "Teto <code>max_budget_usd</code>", "tb.r3.c": "RTX própria ou aluguel/h",
         "sim.h": "Simulador Interativo de Roteamento por Plano (24 fps)", "sim.sub": "Clique em qualquer segmento da linha do tempo", "sim.k_free": "Modo Gratuito ($0)", "sim.k_cloud": "Higgsfield + ElevenLabs", "sim.k_gpu": "GPU Local (ComfyUI)", "sim.k_nle": "Entrega OTIO / DaVinci",
         "calc.h": "Calculadora Orientativa de Episódio e Orçamento", "calc.dur": "Duração (1 a 30 min):", "calc.m1": "Gratuito ($0)", "calc.m2": "Cloud Pro", "calc.m3": "GPU / RunPod", "calc.k1": "Planos Estimados", "calc.k2": "Roteamento", "calc.k3": "Etapa 1 (Áudio + KF)", "calc.k4": "Total Estimado",
-        "s4.title": "25 ferramentas MCP para Claude, Gemini e ChatGPT", "s4.sub": "O executável Tauri 2.0 encaminha automaticamente <code>--mcp-stdio</code> para o motor interno (dispensa Python) e expõe Streamable HTTP em <code>/mcp</code>.",
-        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT e Remotos)", "mcp.sum": "Ver todas as 25 ferramentas MCP e 3 recursos",
+        "s4.title": "35 ferramentas MCP para Claude, Gemini e ChatGPT", "s4.sub": "O executável Tauri 2.0 compartilha o motor já aberto (sem duplicar instâncias) no <code>--mcp-stdio</code> e expõe Streamable HTTP em <code>/mcp</code> com tokens por escopo e expiração.",
+        "mcp.b1": "STDIO Local (Claude · Gemini · Antigravity)", "mcp.b2": "Streamable HTTP /mcp (ChatGPT e Remotos)", "mcp.sum": "Ver todas as 35 ferramentas MCP e 3 recursos",
         "s5.title": "Padrões broadcast de imagem, som e pós", "s5.sub": "Construído exclusivamente com bibliotecas de licença comercial segura (MIT / Apache-2.0 / BSD-3) e binários FFmpeg embutidos.",
         "sp.v": "Vídeo, Cor e 3D", "sp.a": "Áudio, Vozes e Música", "sp.nle": "Intercâmbio NLE (Hollywood)", "sp.arch": "Arquitetura e Privacidade",
         "man.title": "Manual passo a passo do zero ao 100%", "man.sub": "Incluído no Menu Iniciar após instalar e pronto para baixar em PDF editorial de 12 páginas (Espanhol e Português).",
         "man.c1.p": "12 páginas ilustradas em espanhol sem tecnês: requisitos do PC, instalação no Windows, Modo $0, YouTube, Vegas 15, clonagem vocal e MCP.",
         "man.c2.p": "Guia completo do zero ao 100%: requisitos de hardware, GPU alugada vs física, Google Flow $0, ElevenLabs, Fish.audio, Vegas 15 e referência rápida.",
         "man.open_es": "Abrir PDF (ES)", "man.open_pt": "Abrir PDF (PT)", "man.dl": "Baixar", "man.c3.tag": "COMPATIBILIDADE WINDOWS", "man.c3.h": "Requisitos Mínimos",
-        "cl.title": "Evolução contínua do estúdio", "cl.sub": "Cada build passa por smoke-test automatizado, validação MCP STDIO (25 ferramentas), auditoria E2E e checksum SHA-256 público.",
+        "cl.title": "Evolução contínua do estúdio", "cl.sub": "Cada build passa por smoke-test automatizado, validação MCP STDIO (35 ferramentas), auditoria E2E e checksum SHA-256 público.",
         "cl.v192.h": "Estação Pro NLE Multi-Salas & Multi-Janela (Tauri 2.0 + Dockview + Palco 3D + Copiloto + Academia + PixiJS + Wavesurfer + OTIO)",
         "cl.v192.l1": "<strong>Nova Estação Nativa Multi-Janela (Tauri 2.0 + Dockview + 7 Salas):</strong> painéis reorganizáveis estilo DaVinci Resolve + janelas Pop-Out para 2ª tela (<code>Monitor WebGL</code>, <code>Palco 3D</code>, <code>Academia</code>, <code>Nós</code> e <code>Som</code>), <code>Ctrl+Z/Y</code> global e projetos 100 % isolados em <code>SQLite</code> com 6 Pacotes de Estilo.",
         "cl.v192.l2": "<strong>Palco 3D Interativo (Three.js) + Copiloto Diretor IA + Academia (3 Níveis) + Grafo XYFlow:</strong> lentes <code>24/35/50/85 mm</code>, atores com cone de olhar, captura PNG como guia visual, conselhos opcionais de direção e Academia <em>Básico / Avançado / Pro</em> (<em>Olhar Michael Caine</em> e <em>Noir 1960</em> testáveis em 3D).",
@@ -2186,7 +2196,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "xf.automations.p": "Programe o estúdio: toda manhã às 8, quando chega uma gravação do FreeMoCap ou ao terminar um episódio. Nunca passa do nível 2 de autonomia.",
         "xf.vfx.h": "Nada se perde",
         "xf.vfx.p": "Cada animação, efeito ou render cria uma versão nova do plano. O original nunca é apagado e você pode voltar quando quiser.",
-        "s0.num": "NOVO NA 1.10 / ESTÚDIO COMPLETO",
+        "s0.num": "ESTÚDIO COMPLETO · v1.12.0",
         "s0.title": "As ferramentas moram dentro do estúdio",
         "s0.sub": "Não precisa saber instalar nada. No Hub, um clique baixa a versão oficial, confere a assinatura SHA-256 e deixa pronta. Cada ferramenta aparece na página onde é usada.",
         "s0.safe": "<strong>Segurança:</strong> só downloads oficiais com SHA-256, programas abertos sem console nem shell, MoonRay em Docker sem rede e suas chaves nunca saem do computador.",
@@ -2218,7 +2228,7 @@ Get-FileHash .\BibleCinemaOS-Studio-v1.12.0-Windows.zip -Algorithm SHA256
         "pg9.p": "Modelos .glb/.obj/.fbx/.usd, giro 360° no Blender e quadro de cinema opcional com MoonRay.",
         "pg9.n": "09 · RENDER",
         "pg10.h": "Render, Clipes, OTIO e MCP",
-        "pg10.p": "Pipeline em 2 fases, Clipes Limpos para Vegas 15, OpenTimelineIO e 25 ferramentas MCP.",
+        "pg10.p": "Pipeline em 2 fases, Clipes Limpos para Vegas 15, OpenTimelineIO e 35 ferramentas MCP.",
         "pg10.n": "00 · ENTREGA",
         "cl.v1120.h": "Redesign desktop em 6 passos, Seedance API direta e backlog BC-01..BC-44", "cl.v1120.l1": "<strong>Nova interface NLE em 6 passos:</strong> tela de <em>Início</em> + 6 abas (<strong>Projeto · Roteiro · Storyboard · Montagem · Produção · Entrega</strong>), subbarra integrada na Montagem, seletor de episódio sempre visível e <code>Ver → Restaurar painéis</code>.", "cl.v1120.l2": "<strong>Base única + 35 ferramentas MCP e tokens com escopo:</strong> episódios, planos e aprovações sincronizados entre SQLite, interface e MCP; motor único compartilhado (sem duplicar processos) e tokens <code>read_only</code> / <code>production</code> / <code>admin</code> com expiração.", "cl.v1120.l3": "<strong>Roteiro Fountain e Storyboard:</strong> importador padrão e Fountain (<code>INT./EXT.</code>, personagens, diálogos e rubricas) com prévia antes de importar, validação de elenco/locais e aprovação individual ou em lote no Storyboard.", "cl.v1120.l4": "<strong>Seedance API direta, Google Flow e Pollinations:</strong> integração nativa com <code>SEEDANCE_API_KEY</code> (BytePlus), Google Flow atualizado para <code>flow.google.com</code> com teste real de sessão e diagnóstico, e Pollinations corrigido com seed estável, pausas e logs estruturados.", "cl.v1120.l5": "<strong>Teto de gasto, Autopilot SSE, vozes unificadas e atualizador em 1 clique:</strong> teto <code>0</code> bloqueia qualquer chamada paga, vozes e preview <code>▶</code> unificados em <em>Mundo → Personagens</em>, Autopilot nível 1 em tempo real (SSE), atualizador em 1 clique e dados/chaves protegidos em <code>%APPDATA%\\BibleCinemaOS</code> (<code>asInvoker</code>).",
         "cl.v1110.h": "Modo Simples, cinema sem chave e lote de correções", "cl.v1110.l1": "<strong>Estúdio universal e Modo Simples:</strong> conte a sua história em poucas frases, escolha um dos 8 mundos (o bíblico é um deles), o formato, a duração e o idioma, aprove o custo uma vez e o estúdio faz o resto.", "cl.v1110.l2": "<strong>Sem chave de IA:</strong> o seu assistente (Claude, Codex, Antigravity) escreve pelo MCP, ou copie e cole o pedido em <em>qualquer</em> IA, ou use a IA do seu computador (Ollama), ou a chave grátis do Google com um guia. Orçamento de US$ 0 aceito.", "cl.v1110.l3": "<strong>Imagens grátis:</strong> a sua conta Google (Flow) depois de um aviso que você confirma, ou o serviço grátis sem conta. Se o Google pedir login, a produção pausa e espera você.", "cl.v1110.l4": "<strong>Correções:</strong> Google Flow sem <code>PROFILE_LOCKED</code> (uma janela gerenciada), Monitor 2ª Tela como janela do app (não aba), chaves coladas no campo e cifradas pelo Windows, interface 100% em pt/es/en, atualizador que avisa quando o instalador não abre.", "cl.v1110.l5": "<strong>Ajuda e música:</strong> Guia rápido (F1), painel “Conectar sua IA”, suporte no navegador e trilha composta no seu PC para cada clima de cena.", 

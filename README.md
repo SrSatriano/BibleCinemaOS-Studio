@@ -37,7 +37,7 @@ BibleCinemaOS Studio Pro está diseñado para resolver los cuatro problemas habi
 3. **Tres formas de operar según el momento:**
    - **Manual:** edición inline de diálogos, prompts, cámara y subtítulos, con aprobación y regeneración individual por plano.
    - **Pipeline del sistema:** guionista Multi-IA por actos (OpenAI + auditoría histórica/teológica con Claude), mezcla a `-14 LUFS`, quemado de subtítulos `.ass` y auditoría con Whisper.
-   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con 25 herramientas para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
+   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con **35 herramientas** y tokens Bearer con alcance (`read_only` / `production` / `admin`) para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
 4. **Entrega profesional:** cortes verticales `9:16` con reencuadre facial por plano, cortes `16:9` con subtítulos sin colisión y paquetes completos para **DaVinci Resolve** (`FCP7 xmeml v5`, `CMX 3600 .edl`, `.srt` y 4 pistas separadas `V1 / A1 / A2 / A3`).
 
 ---
@@ -47,7 +47,7 @@ BibleCinemaOS Studio Pro está diseñado para resolver los cuatro problemas habi
 | Modo / Preset | Imagen (Keyframes) | Vídeo / Animación | Voces | Coste Operativo |
 |---|---|---|---|---|
 | **Modo Gratuito Local** | Carpeta local / Clips propios / Pollinations | Motor Cinema 2.5D (OpenCV + paralaje) o clips nativos | Edge-TTS (`es-ES`) | **$0.00 / episodio** |
-| **Nube Cinema Pro** | Higgsfield Soul (`higgsfield-ai/soul/standard`) | Híbrido: Higgsfield Speak v2 (Lipsync) + Seedance/Kling (I2V) + 2.5D en detalles | ElevenLabs `eleven_v3` | Por uso (con límite `max_budget_usd`) |
+| **Nube Cinema Pro** | Higgsfield Soul (`higgsfield-ai/soul/standard`) / Google Flow | Híbrido: Seedance API directa (BytePlus), Higgsfield Speak v2 (Lipsync), Kling (I2V) + 2.5D | ElevenLabs `eleven_v3` | Por uso (con límite `max_budget_usd`) |
 | **GPU Local / RunPod** | ComfyUI (`flux_keyframe.json`) | ComfyUI (`wan22_i2v.json` / `ltx25_i2v.json`) | Chatterbox Multilingual TTS | Coste fijo en RTX local o alquiler por hora |
 
 ---
