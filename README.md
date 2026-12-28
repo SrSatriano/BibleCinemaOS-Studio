@@ -3,17 +3,19 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.11.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-Setup-1.11.0.exe
-- **Paquete Portátil Windows (`.zip` · v1.11.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-v1.11.0-Windows.zip
+- **Descarga directa del Instalador Windows (`.exe` · v1.12.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.12.0/BibleCinemaOS-Studio-Setup-1.12.0.exe
+- **Paquete Portátil Windows (`.zip` · v1.12.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.12.0/BibleCinemaOS-Studio-v1.12.0-Windows.zip
 - **Manual Oficial Paso a Paso (PDF · Español, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
 - **Manual Oficial Passo a Passo (PDF · Português, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.11.0
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.12.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
 ![Hub de herramientas — BibleCinemaOS Studio Pro 1.10](docs/assets/v110_01_tools_hub.webp)
 
+> **Novedades v1.12.0 — Rediseño de escritorio en 6 pasos, Seedance API directa y backlog BC-01..BC-44:** nueva estación NLE nativa (**Inicio** + **Proyecto · Guion · Storyboard · Montaje · Producción · Entrega**), selector de episodio siempre visible, base unificada SQLite/JSON/MCP con motor único compartido, **35 herramientas MCP** y tokens con alcance/caducidad, importador **Fountain** con vista previa, **Storyboard** con aprobación en lote, **Seedance API directa** (BytePlus), **Google Flow** en `flow.google.com`, **Pollinations** corregido con logs, **Autopilot** nivel 1 vía SSE, actualizador en 1 clic y datos/claves protegidos en `%APPDATA%\BibleCinemaOS` (`asInvoker`).
+>
 > **Novedades v1.11.0 — Modo Simple y cine sin clave:** estudio universal con 8 mundos y Modo Simple (historia → propuesta → película, aprobando el costo una vez); sin clave de IA vía tu asistente por MCP, copiar y pegar en cualquier IA, Ollama o la clave gratis de Google; imágenes gratis (Google Flow con consentimiento o servicio sin cuenta); Flow sin `PROFILE_LOCKED`, claves cifradas por Windows, interfaz 100 % es/en/pt, Guía rápida (F1) y banda sonora compuesta en el PC.
 >
 > **Novedades v1.10.2 — Segunda auditoría:** la herramienta MCP de configuración pasa por la misma validación que la pantalla de Configuración (URLs solo http/https, proveedores de la lista, tope de gasto acotado, Google Flow solo en `labs.google`) y la clave de Gemini va en la cabecera `x-goog-api-key`, no en la URL.
@@ -77,14 +79,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.7.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.7.0/BibleCinemaOS-Studio-Setup-1.7.0.exe)** (160,2 MB).
-2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.7.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.7.0):
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.12.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.12.0/BibleCinemaOS-Studio-Setup-1.12.0.exe)** (223,8 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.12.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.12.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.7.0.exe -Algorithm SHA256
-   # Esperado v1.7.0:
-   # b0c03cf5033859050b2f1fe52dbd7427ba12c62acfb84a0d83347b24998ee531
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.12.0.exe -Algorithm SHA256
+   # Esperado v1.12.0:
+   # a02f1e5cca7e55687eceea3ab5064704e37dd5282af2a2523147e2daab500137
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.7.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos al programa y al Manual Oficial PDF en el Menú Inicio, registra el desinstalador de Windows y ofrece instalar FFmpeg vía `winget` automáticamente).
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.12.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos al programa y al Manual Oficial PDF en el Menú Inicio, conserva proyectos y claves en `%APPDATA%\BibleCinemaOS` y trae FFmpeg/FFprobe integrados sin requerir `winget`).
 
 ---
 
