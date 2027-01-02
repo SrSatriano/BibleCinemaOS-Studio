@@ -3,17 +3,19 @@
 **Software de escritorio nativo para Windows (10/11) orientado a la producción de series y episodios de cine bíblico — del guion estructurado a la entrega en 16:9, 9:16 y DaVinci Resolve.**
 
 - **Página oficial (ES / EN / PT):** https://srsatriano.github.io/BibleCinemaOS-Studio/
-- **Descarga directa del Instalador Windows (`.exe` · v1.13.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.13.0/BibleCinemaOS-Studio-Setup-1.13.0.exe
-- **Paquete Portátil Windows (`.zip` · v1.13.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.13.0/BibleCinemaOS-Studio-v1.13.0-Windows.zip
+- **Descarga directa del Instalador Windows (`.exe` · v1.14.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.14.0/BibleCinemaOS-Studio-Setup-1.14.0.exe
+- **Paquete Portátil Windows (`.zip` · v1.14.0):** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.14.0/BibleCinemaOS-Studio-v1.14.0-Windows.zip
 - **Manual Oficial Paso a Paso (PDF · Español, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf
 - **Manual Oficial Passo a Passo (PDF · Português, 22 págs.):** https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf
-- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.13.0
+- **Notas de la versión y SHA-256:** https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.14.0
 - **Idiomas de la interfaz:** Español de España (`es-ES`, nativo) · English (`en-US`) · Português do Brasil (`pt-BR`)
 
 ---
 
 ![Hub de herramientas — BibleCinemaOS Studio Pro 1.10](docs/assets/v110_01_tools_hub.webp)
 
+> **Novedades v1.14.0 — Director Realista (`Still + Motion`), Linter Anti-IA (`0–100`), Economía `480p → 1080p` y 38 herramientas MCP:** nuevo módulo **Director Realista (`Still + Motion`)** integrado en Storyboard → *Dirección* y como opción en el Guionista Multi-IA, con **6 perfiles ópticos/película** (Eastmancolor 5247 Daylight/Tungsten, Kodak Double-X 5222, Kodak 500T Night, Ilford HP5 16mm y *Cine Digital 35mm Limpio*), **6 arquetipos estructurales**, **Linter Anti-IA (`0–100 · A–D`)** con auto-revisión offline, bloqueo de identidad (*Identity Lock*) con ficha de personaje, audio diegético seguro para `-14 LUFS`, Modo Puente (*Primer + Último Fotograma*), controles de economía de créditos (**Still QA** + **Draft `480p` → Final `1080p`**) y **38 herramientas MCP**.
+>
 > **Novedades v1.13.0 — Monid API multi-modelo, ADN Visual / Anti-Cliché, 12 Paquetes de Estilo y Demucs (MIT):** nuevo proveedor unificado **Monid API** (`seedance-2.5` por defecto, `kling-4.0`, `wan-3.0`, `minimax-h3`, `seedance-1.5-pro`; anti-SSRF, clave `MONID_API_KEY` cifrada por Windows DPAPI, tope de gasto obligatorio `US$ 0` y coste de referencia **estimado** `~US$ 0,04/s`), motor **ADN Visual JSON + Guardia Anti-Cliché** en la pestaña *Dirección* del Storyboard (separa fotograma clave de *Motion-Only* con bloqueo facial), **4 nuevos Paquetes de Estilo** (*Mapa Histórico Animado*, *Grabado Clásico y Silueta*, *Película Analógica 35mm* y *Retro 8-Bit / 16-Bit Educativo*, 12 en total en ES/EN/PT) y **aislamiento vocal opcional con Demucs (MIT)** más respaldo automático FFmpeg `afftdn` en Voice Studio.
 >
 > **Novedades v1.12.0 — Rediseño de escritorio en 6 pasos, Seedance API directa y backlog BC-01..BC-44:** nueva estación NLE nativa (**Inicio** + **Proyecto · Guion · Storyboard · Montaje · Producción · Entrega**), selector de episodio siempre visible, base unificada SQLite/JSON/MCP con motor único compartido, **35 herramientas MCP** y tokens con alcance/caducidad, importador **Fountain** con vista previa, **Storyboard** con aprobación en lote, **Seedance API directa** (BytePlus), **Google Flow** en `flow.google.com`, **Pollinations** corregido con logs, **Autopilot** nivel 1 vía SSE, actualizador en 1 clic y datos/claves protegidos en `%APPDATA%\BibleCinemaOS` (`asInvoker`).
@@ -39,7 +41,7 @@ BibleCinemaOS Studio Pro está diseñado para resolver los cuatro problemas habi
 3. **Tres formas de operar según el momento:**
    - **Manual:** edición inline de diálogos, prompts, cámara y subtítulos, con aprobación y regeneración individual por plano.
    - **Pipeline del sistema:** guionista Multi-IA por actos (OpenAI + auditoría histórica/teológica con Claude), mezcla a `-14 LUFS`, quemado de subtítulos `.ass` y auditoría con Whisper.
-   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con **35 herramientas** y tokens Bearer con alcance (`read_only` / `production` / `admin`) para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
+   - **Control por chat vía MCP:** servidor oficial JSON-RPC 2.0 (`STDIO` integrado en `BibleCinemaOS.exe --mcp-stdio` y `Streamable HTTP /mcp`) con **38 herramientas** y tokens Bearer con alcance (`read_only` / `production` / `admin`) para dirigir el estudio desde **Claude**, **Gemini** o **ChatGPT**.
 4. **Entrega profesional:** cortes verticales `9:16` con reencuadre facial por plano, cortes `16:9` con subtítulos sin colisión y paquetes completos para **DaVinci Resolve** (`FCP7 xmeml v5`, `CMX 3600 .edl`, `.srt` y 4 pistas separadas `V1 / A1 / A2 / A3`).
 
 ---
@@ -81,14 +83,14 @@ La pestaña **Configuración** organiza cada parámetro en seis apartados con ex
 
 ## 5. Instalación en Windows y Verificación SHA-256
 
-1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.13.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.13.0/BibleCinemaOS-Studio-Setup-1.13.0.exe)** (226,7 MB).
-2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.13.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.13.0):
+1. Descarga directamente el instalador oficial **[`BibleCinemaOS-Studio-Setup-1.14.0.exe`](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.14.0/BibleCinemaOS-Studio-Setup-1.14.0.exe)** (226,7 MB).
+2. *(Opcional)* Verifica el hash en PowerShell comparándolo con el archivo `SHA256SUMS.txt` de la [Release v1.14.0](https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.14.0):
    ```powershell
-   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.13.0.exe -Algorithm SHA256
-   # Esperado v1.13.0:
-   # 57507e157b90eea1e3a635af4fc8517496645153a56942c05d8326514c99bf36
+   Get-FileHash .\BibleCinemaOS-Studio-Setup-1.14.0.exe -Algorithm SHA256
+   # Esperado v1.14.0:
+   # d547ff9d195dd888e11be881ab4ac09d2374cf65793713fd9c8313c076ef0af3
    ```
-3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.13.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos al programa y al Manual Oficial PDF en el Menú Inicio, conserva proyectos y claves en `%APPDATA%\BibleCinemaOS` y trae FFmpeg/FFprobe integrados sin requerir `winget`).
+3. Ejecuta **`BibleCinemaOS-Studio-Setup-1.14.0.exe`**, elige tu idioma (**Español**, **English** o **Português**), acepta los **Términos de Uso (EULA)** y sigue el asistente (crea accesos directos al programa y al Manual Oficial PDF en el Menú Inicio, conserva proyectos y claves en `%APPDATA%\BibleCinemaOS` y trae FFmpeg/FFprobe integrados sin requerir `winget`).
 
 ---
 
